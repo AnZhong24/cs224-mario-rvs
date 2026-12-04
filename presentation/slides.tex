@@ -1,0 +1,68 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage{booktabs,graphicx,amsmath}
+\definecolor{forest}{HTML}{155E57}
+\setbeamercolor{structure}{fg=forest}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\setbeamersize{text margin left=1cm,text margin right=1cm}
+\graphicspath{{../reports/source/}}
+\begin{document}
+\begin{frame}
+{\small CS224 Super Mario RL Project}\par\bigskip
+{\LARGE\bfseries Can Mario learn a jump from its outcome?}\par\medskip
+\textbf{Selected paper}\quad Emmons et al., \emph{RvS: What is Essential for Offline RL via Supervised Learning?} ICLR 2022.\par\bigskip
+On two training-excluded levels, requesting a future flag improved final mean distance over matched double Q. Both agents finished with zero flags.\par\medskip
+\href{https://github.com/AnZhong24/cs224-mario-rvs}{Code, data and reproduction commands}
+\end{frame}
+\begin{frame}{The flag provides a training label for an earlier jump}
+\[
+  \max_\theta \sum_{\tau,t}\log\pi_\theta(a_t\mid h_t,g_t)
+\]
+A recorded run supplies the button $a_t$, Mario's recent visual history $h_t$, and whether a flag appears later, $g_t$. At evaluation we request $g=1$.\par\medskip
+\textbf{Paper.} A two-layer MLP conditioned on an outcome can be competitive on offline benchmarks. Capacity, conditioning and coverage matter.\par\medskip
+\textbf{Mario adaptation.} Count successful buttons by screen history. At an unfamiliar history, look up a matching frame or the nearest pooled playfield. A successful example must cover a situation well enough for its action to be useful.
+\end{frame}
+\begin{frame}{Both learners receive the same simulator experience}
+\begin{itemize}
+\item Five standalone source stages plus a continuous World~1 recording. Two alternative actions branch from the demonstration every 32 decisions.
+\item Three training seeds. Refit RvS and fitted double Q at five common simulator-step caps from 4k to 50k. Count search, execution, waits and branch recording.
+\item Evaluate frozen policies on 3-2 and 8-1, excluded from these fits. Eleven opening delays per seed and level. Record maximum x-distance from the entrance and a native stage clear.
+\end{itemize}
+\textbf{Ablation.} Ignoring the future flag gives ordinary cloning on exactly the same histories and actions.
+\end{frame}
+\begin{frame}{More distance on held-out stages did not produce a clear}
+\centering\includegraphics[height=.70\textheight]{heldout-curve.pdf}\par
+\footnotesize Final distance in pixels, RvS versus fitted double Q: 462.8 vs. 358.0 on 3-2 and 328.1 vs. 303.1 on 8-1. Every completion curve is zero.
+\end{frame}
+\begin{frame}{Removing the future-flag label changed familiar-stage play}
+\centering
+\begin{tabular}{@{}lrrr@{}}\toprule
+Player & Practiced & Missed input & Excluded layouts\\\midrule
+Cloning & 0/465 & 0/300 & 0/66\\
+Fitted double Q & 434/465 & 62/300 & 0/66\\
+RvS & 465/465 & 84/300 & 0/66\\\bottomrule
+\end{tabular}\par\bigskip
+\raggedright Failed alternatives vote for their buttons under cloning. Conditioning lets successful actions dominate.\par\medskip
+Double Q also extracts successful actions from these data. Its clean deficit came from one seed on one stage; synchronized openings can repeat that trajectory.
+\end{frame}
+\begin{frame}{A short movement can identify a stage with an ambiguous entrance}
+\centering\includegraphics[width=.77\linewidth]{probe.pdf}\par\medskip
+\raggedright Eight stages can share an opening screen. We chose safe 8--12-button prefixes to distinguish them. After the same probe, keeping the first choice gave \textbf{174/288}; using the new pixels gave \textbf{288/288}. The cue can be as small as 14 pixels.
+\end{frame}
+\begin{frame}{Fresh timings on all 32 practiced stages}
+\centering
+\begin{tabular}{@{}lrr@{}}\toprule
+Player & Clean & One missed button\\\midrule
+Supplied DDQN & 8/384 & 7/384\\
+Matched double Q & 1,042/1,152 & 279/1,152\\
+RvS with active identification & 1,118/1,152 & 341/1,152\\\bottomrule
+\end{tabular}\par\bigskip
+\raggedright RvS cleared 97.0\% across new timings on practiced stages. Dropping one button reduced that rate to 29.6\%. A separate timing-based recovery rule gave 94/300 vs. 95/300 on a fresh five-stage omission test.
+\end{frame}
+\begin{frame}{What the Mario evidence supports}
+\textbf{Paper claim.} Conditional action prediction can compete with value learning when the dataset supports the requested outcome.\par\medskip
+\textbf{Our result.} Conditioning helped on practiced trajectories. On the held-out maps, additional progress was modest relative to seed variation, and no learner reached a flag. Repeated timings supply more cases but only three independently trained players.\par\medskip
+\textbf{Course verifier.} The submitted checkpoint cleared 32 stages for 391,800 points using a previously demonstrated route. Standalone RvS alone cleared one stage in continuous play.\par\medskip
+\href{https://github.com/AnZhong24/cs224-mario-rvs}{Report, episode records and code}
+\end{frame}
+\end{document}

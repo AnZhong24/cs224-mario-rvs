@@ -1,0 +1,5701 @@
+[
+  {
+    "seed": 1301,
+    "cap": 4000,
+    "steps_used": 3295,
+    "method": "rvs",
+    "shards": [
+      "1301/single_1-1.npz"
+    ],
+    "model_sha256": "20cd79997636ac52ffd90e35efd22922eebcea067201cfad3aeaf3c5ec6f1203",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 3,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 6,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 9,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 12,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 15,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 18,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 21,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 24,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 27,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 30,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        },
+        {
+          "delay": 3,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        },
+        {
+          "delay": 6,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        },
+        {
+          "delay": 9,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        },
+        {
+          "delay": 12,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        },
+        {
+          "delay": 15,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        },
+        {
+          "delay": 18,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        },
+        {
+          "delay": 21,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        },
+        {
+          "delay": 24,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        },
+        {
+          "delay": 27,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        },
+        {
+          "delay": 30,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1301,
+    "cap": 4000,
+    "steps_used": 3295,
+    "method": "double_q",
+    "shards": [
+      "1301/single_1-1.npz"
+    ],
+    "model_sha256": "a9fde7e83cfc34a21ff935903c9d81c9e266947b8de622cc8c4b89f44cf7fce9",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 3,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 6,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 9,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 12,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 15,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 18,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 21,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 24,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 27,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 30,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 294,
+          "flag": 0,
+          "steps": 36,
+          "trace": "b10baf5db24f305b573f8f7becd0313ad7d3dcf1a8549ec720712a2c7e09a1af"
+        },
+        {
+          "delay": 3,
+          "distance": 294,
+          "flag": 0,
+          "steps": 39,
+          "trace": "d0b236e16b2620fbac86648206c221ba88bec47c9d4babf77d78674011a60b40"
+        },
+        {
+          "delay": 6,
+          "distance": 294,
+          "flag": 0,
+          "steps": 41,
+          "trace": "3befcfea374223caf5c45f9e43dd484cd5d1ddaae6a59827c56725de0455b02a"
+        },
+        {
+          "delay": 9,
+          "distance": 294,
+          "flag": 0,
+          "steps": 44,
+          "trace": "0d77e60123da2352fa81d5f4c6466c521bf75b9d86d6c4e827459fe9169d004f"
+        },
+        {
+          "delay": 12,
+          "distance": 294,
+          "flag": 0,
+          "steps": 47,
+          "trace": "3c1414d2f1793c5b63618f9a79601e7506d940f985e45846322e37f94092857e"
+        },
+        {
+          "delay": 15,
+          "distance": 152,
+          "flag": 0,
+          "steps": 35,
+          "trace": "da92d6e7bd2f56d777ad00ffb75c36e5c4f4eb953bd173166c3cb29aa7a86e41"
+        },
+        {
+          "delay": 18,
+          "distance": 148,
+          "flag": 0,
+          "steps": 37,
+          "trace": "9de2a76879e367c19d35f3eb528377aa0061401d6b3e94cc34ff43f72c41521a"
+        },
+        {
+          "delay": 21,
+          "distance": 143,
+          "flag": 0,
+          "steps": 38,
+          "trace": "86b542005f4b16808b37aa5f7b4157dd6b6b94f1ea1927e283ca84fe9d1bcc4e"
+        },
+        {
+          "delay": 24,
+          "distance": 137,
+          "flag": 0,
+          "steps": 40,
+          "trace": "8bfb622c51777ab868dfed93653b47476c59f5c8a21374623e7d518a59096295"
+        },
+        {
+          "delay": 27,
+          "distance": 134,
+          "flag": 0,
+          "steps": 43,
+          "trace": "95ed8d2cba06cad77c6d6fdf29c12037db27eb53b4c0d21a5afb7b92a7c191dc"
+        },
+        {
+          "delay": 30,
+          "distance": 125,
+          "flag": 0,
+          "steps": 45,
+          "trace": "a685f8b5cb9de623cd65db7bcffb7a1a3b57f25a60df2d31b66f2d53ab369cbd"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1301,
+    "cap": 12000,
+    "steps_used": 8114,
+    "method": "rvs",
+    "shards": [
+      "1301/single_1-1.npz",
+      "1301/single_1-2.npz"
+    ],
+    "model_sha256": "e80033cb76993c78ccd4e9450d6fa8215e393db5ffde1e290774dce7991e6798",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 3,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 6,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 9,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 12,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 15,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 18,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 21,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 24,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 27,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 30,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 191,
+          "flag": 0,
+          "steps": 20,
+          "trace": "5902b46349f1d1870caa862db2ade9a372b02e0dec03ff5347d6cf3efe2de684"
+        },
+        {
+          "delay": 3,
+          "distance": 185,
+          "flag": 0,
+          "steps": 22,
+          "trace": "74fcd809ea9be7371cbd0af3fea64ba484f12b14ec523ff56ee721c72b46fd68"
+        },
+        {
+          "delay": 6,
+          "distance": 179,
+          "flag": 0,
+          "steps": 25,
+          "trace": "6aea61e41ddd3f415737cec0c817d3a6ba22308c714a1a8e3247ce27695696db"
+        },
+        {
+          "delay": 9,
+          "distance": 173,
+          "flag": 0,
+          "steps": 27,
+          "trace": "1a9ae350c470fa314b38af3b5a39f84e31ad27c46103bba1659cbb6c62617b0a"
+        },
+        {
+          "delay": 12,
+          "distance": 167,
+          "flag": 0,
+          "steps": 30,
+          "trace": "1e3efa7979675b84ac515b1fb9d9e04cebc04de2aac4149d3a5ab4bd86e3148e"
+        },
+        {
+          "delay": 15,
+          "distance": 161,
+          "flag": 0,
+          "steps": 32,
+          "trace": "40d9a096e66aac3abd5ed4d261f6fb7143a28a3e04d8c7d1e1b3011b75fcbe41"
+        },
+        {
+          "delay": 18,
+          "distance": 155,
+          "flag": 0,
+          "steps": 35,
+          "trace": "676f1ccf5c822925c0ae6f737754897f59e101d55e6303803bcb2e6e21e2e407"
+        },
+        {
+          "delay": 21,
+          "distance": 149,
+          "flag": 0,
+          "steps": 37,
+          "trace": "b4ebf490cdfd32252ecf244047050698bf3471af596924f9160c0cf5cebc8361"
+        },
+        {
+          "delay": 24,
+          "distance": 143,
+          "flag": 0,
+          "steps": 40,
+          "trace": "d68677bd2ede679b51e31d1509a98f85ba033836a4abec38d1bda9ff999bbfca"
+        },
+        {
+          "delay": 27,
+          "distance": 137,
+          "flag": 0,
+          "steps": 42,
+          "trace": "4bcc89140bf8bd55d18c66ed0cc0515531cd6b1af00101b8a253fc911fe69299"
+        },
+        {
+          "delay": 30,
+          "distance": 131,
+          "flag": 0,
+          "steps": 45,
+          "trace": "bfd9bae166de0f461ea6bd4522f2272ffb79df16e0d5b236e0c8fa8c9f6049f3"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1301,
+    "cap": 12000,
+    "steps_used": 8114,
+    "method": "double_q",
+    "shards": [
+      "1301/single_1-1.npz",
+      "1301/single_1-2.npz"
+    ],
+    "model_sha256": "ee118c18769e65eeb5f34abf5cdc5c255ae655d0ca6cee59235adcfce87881fc",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 3,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 6,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 9,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 12,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 15,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 18,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 21,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 24,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 27,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 30,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 191,
+          "flag": 0,
+          "steps": 20,
+          "trace": "5902b46349f1d1870caa862db2ade9a372b02e0dec03ff5347d6cf3efe2de684"
+        },
+        {
+          "delay": 3,
+          "distance": 185,
+          "flag": 0,
+          "steps": 22,
+          "trace": "74fcd809ea9be7371cbd0af3fea64ba484f12b14ec523ff56ee721c72b46fd68"
+        },
+        {
+          "delay": 6,
+          "distance": 179,
+          "flag": 0,
+          "steps": 25,
+          "trace": "6aea61e41ddd3f415737cec0c817d3a6ba22308c714a1a8e3247ce27695696db"
+        },
+        {
+          "delay": 9,
+          "distance": 299,
+          "flag": 0,
+          "steps": 38,
+          "trace": "7a7e20190f22fc201b106870f459b0712cefbea09a439d65455a093e04b33f9a"
+        },
+        {
+          "delay": 12,
+          "distance": 167,
+          "flag": 0,
+          "steps": 30,
+          "trace": "91f9a4c1ccecbf648d3a5a77186b14969f1f0df20551920de8f8493c5a37928c"
+        },
+        {
+          "delay": 15,
+          "distance": 161,
+          "flag": 0,
+          "steps": 32,
+          "trace": "40d9a096e66aac3abd5ed4d261f6fb7143a28a3e04d8c7d1e1b3011b75fcbe41"
+        },
+        {
+          "delay": 18,
+          "distance": 155,
+          "flag": 0,
+          "steps": 35,
+          "trace": "676f1ccf5c822925c0ae6f737754897f59e101d55e6303803bcb2e6e21e2e407"
+        },
+        {
+          "delay": 21,
+          "distance": 149,
+          "flag": 0,
+          "steps": 37,
+          "trace": "b4ebf490cdfd32252ecf244047050698bf3471af596924f9160c0cf5cebc8361"
+        },
+        {
+          "delay": 24,
+          "distance": 143,
+          "flag": 0,
+          "steps": 40,
+          "trace": "d68677bd2ede679b51e31d1509a98f85ba033836a4abec38d1bda9ff999bbfca"
+        },
+        {
+          "delay": 27,
+          "distance": 137,
+          "flag": 0,
+          "steps": 42,
+          "trace": "4bcc89140bf8bd55d18c66ed0cc0515531cd6b1af00101b8a253fc911fe69299"
+        },
+        {
+          "delay": 30,
+          "distance": 131,
+          "flag": 0,
+          "steps": 45,
+          "trace": "bfd9bae166de0f461ea6bd4522f2272ffb79df16e0d5b236e0c8fa8c9f6049f3"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1301,
+    "cap": 18000,
+    "steps_used": 16528,
+    "method": "rvs",
+    "shards": [
+      "1301/single_1-1.npz",
+      "1301/single_1-2.npz",
+      "1301/single_2-1.npz",
+      "1301/single_4-1.npz"
+    ],
+    "model_sha256": "4f0d8e3f74ffd1146951ee59531dfde987ca18abda47011be72ea65e7a180e17",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 3,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 6,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 9,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 12,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 15,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 18,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 21,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 24,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 27,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 30,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 182,
+          "flag": 0,
+          "steps": 23,
+          "trace": "9157b05f833584f91ef8768133a3dbfcee2bbccd40fc0eaf4e1a11f9f6c20765"
+        },
+        {
+          "delay": 3,
+          "distance": 176,
+          "flag": 0,
+          "steps": 25,
+          "trace": "5957ae1756caa43022a38e4c52e21fd23d43bef9a0a0cc499e8155c29c9f075e"
+        },
+        {
+          "delay": 6,
+          "distance": 170,
+          "flag": 0,
+          "steps": 28,
+          "trace": "52f6d73aa043447d51c919328e6ab993711210400b9ddf0ed7f78c2a30ea8ea7"
+        },
+        {
+          "delay": 9,
+          "distance": 296,
+          "flag": 0,
+          "steps": 41,
+          "trace": "423dba402eb17123e034120766a64aca20c12fb4c0b79b1fd3528b5c25a3ea9e"
+        },
+        {
+          "delay": 12,
+          "distance": 296,
+          "flag": 0,
+          "steps": 44,
+          "trace": "bc585ec68291ea08fc68581aa3ec4096416c24f4554f6720e2898f79d746f7b7"
+        },
+        {
+          "delay": 15,
+          "distance": 615,
+          "flag": 0,
+          "steps": 75,
+          "trace": "df797c80db4da2803e0f3a6da5145abe8bc1111296d9a46e2eaca37ea369a448"
+        },
+        {
+          "delay": 18,
+          "distance": 452,
+          "flag": 0,
+          "steps": 63,
+          "trace": "987d08f184451f270d9f461e8e0e0d942f6f0af4a128109a36b1709f87baf57a"
+        },
+        {
+          "delay": 21,
+          "distance": 895,
+          "flag": 0,
+          "steps": 142,
+          "trace": "c7d38838f27e37d1ace0c1f805f959034650b9b79a9fb46c96df7ca258b79692"
+        },
+        {
+          "delay": 24,
+          "distance": 296,
+          "flag": 0,
+          "steps": 56,
+          "trace": "9760919b6a9a5d5a1b3c8ada53e72906d61f36e239df528f13cc4f849f60ab2c"
+        },
+        {
+          "delay": 27,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "b90068e7660032ed7a87061247bab931d82e8e60b7b13fb60da638f7183aae98"
+        },
+        {
+          "delay": 30,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "bb53a3f2bb129fa343653b4e9b5f9f0ec137e2c03bac4216f9102b5cd8c28a68"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1301,
+    "cap": 18000,
+    "steps_used": 16528,
+    "method": "double_q",
+    "shards": [
+      "1301/single_1-1.npz",
+      "1301/single_1-2.npz",
+      "1301/single_2-1.npz",
+      "1301/single_4-1.npz"
+    ],
+    "model_sha256": "5a4556166de158a1a5994d8deac361c8d72b2476459c2c61c8df14cc613ac172",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 3,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 6,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 9,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 12,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 15,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 18,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 21,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 24,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 27,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        },
+        {
+          "delay": 30,
+          "distance": 0,
+          "flag": 0,
+          "steps": 89,
+          "trace": "a0bf83b3948dce6afe987c170a5cd711a3d65fcd5c70e3b7bbfeeb1578544609"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 182,
+          "flag": 0,
+          "steps": 23,
+          "trace": "9157b05f833584f91ef8768133a3dbfcee2bbccd40fc0eaf4e1a11f9f6c20765"
+        },
+        {
+          "delay": 3,
+          "distance": 176,
+          "flag": 0,
+          "steps": 25,
+          "trace": "5957ae1756caa43022a38e4c52e21fd23d43bef9a0a0cc499e8155c29c9f075e"
+        },
+        {
+          "delay": 6,
+          "distance": 170,
+          "flag": 0,
+          "steps": 28,
+          "trace": "52f6d73aa043447d51c919328e6ab993711210400b9ddf0ed7f78c2a30ea8ea7"
+        },
+        {
+          "delay": 9,
+          "distance": 296,
+          "flag": 0,
+          "steps": 41,
+          "trace": "cf14930dcfb78c298fb2a9ef597569e90ee799fd8cadda0f0f019ae4efda981a"
+        },
+        {
+          "delay": 12,
+          "distance": 296,
+          "flag": 0,
+          "steps": 44,
+          "trace": "65142e0c5775eed2e9aed24b0a05c6c691097abaf472df9c7ff6754fac0ce50d"
+        },
+        {
+          "delay": 15,
+          "distance": 296,
+          "flag": 0,
+          "steps": 47,
+          "trace": "2c961bc3524eb5bb84ba39d5e6991bd60617508111e4e2fa263fbeb8c337d370"
+        },
+        {
+          "delay": 18,
+          "distance": 296,
+          "flag": 0,
+          "steps": 50,
+          "trace": "9205041e1d4e048a8ed49bbd7d599da127289e5f7edf5bbcb46dc1cbe30985ff"
+        },
+        {
+          "delay": 21,
+          "distance": 296,
+          "flag": 0,
+          "steps": 53,
+          "trace": "632a7d7ffde25ac4b8baa7444875142127ec4287fbbc6d7f4da56e52ea8ce2b7"
+        },
+        {
+          "delay": 24,
+          "distance": 296,
+          "flag": 0,
+          "steps": 56,
+          "trace": "1896d83298d8beb4bd0c3106d2f6d32b497b5a39f0978782671fb699d7e9afa2"
+        },
+        {
+          "delay": 27,
+          "distance": 296,
+          "flag": 0,
+          "steps": 59,
+          "trace": "6bd6c44d797b332438ff4c6d86bf65ecdb4b9b1e6305ee5c09fa9209a1165b9b"
+        },
+        {
+          "delay": 30,
+          "distance": 296,
+          "flag": 0,
+          "steps": 62,
+          "trace": "75afbd9a5c017a9a52804757286ed036d54c45e0f8db0496182563a8112e3756"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1301,
+    "cap": 25000,
+    "steps_used": 19202,
+    "method": "rvs",
+    "shards": [
+      "1301/single_1-1.npz",
+      "1301/single_1-2.npz",
+      "1301/single_2-1.npz",
+      "1301/single_4-1.npz",
+      "1301/single_5-1.npz"
+    ],
+    "model_sha256": "22adf60d98d3e2db512351938d032cb52f2e805a28a8daa663b2b2e24142fabf",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 976,
+          "flag": 0,
+          "steps": 89,
+          "trace": "121da5f25dfd7a7bacc79dcaf5a8760aada134c8da7699b9a54c9a11438f0400"
+        },
+        {
+          "delay": 3,
+          "distance": 620,
+          "flag": 0,
+          "steps": 63,
+          "trace": "2dcbfe16920a0b34be4e3094a489c9ca86cbf9a6e03e7374ac81195ebc8a755c"
+        },
+        {
+          "delay": 6,
+          "distance": 907,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "d8f9430c1971ce728e86a541d3254e42ef2e862b574431bce5034770080df8a0"
+        },
+        {
+          "delay": 9,
+          "distance": 331,
+          "flag": 0,
+          "steps": 44,
+          "trace": "dccb18b9fcaa2c0913f8032cfc5855bcdbee92db171ff005293248ade88ee9cb"
+        },
+        {
+          "delay": 12,
+          "distance": 1065,
+          "flag": 0,
+          "steps": 108,
+          "trace": "0c32bba5094f9cde9e102f742a61dcf11aa7dbc9dfd72a5b70b5d8c49445074e"
+        },
+        {
+          "delay": 15,
+          "distance": 316,
+          "flag": 0,
+          "steps": 49,
+          "trace": "6da925afea31c2114e96988c37178da0d50271f89df43cf7d3a5a0b205dda6da"
+        },
+        {
+          "delay": 18,
+          "distance": 316,
+          "flag": 0,
+          "steps": 52,
+          "trace": "c4643003c648efdbfc274b2b402098b484e645e163d6d331838b27ace56608da"
+        },
+        {
+          "delay": 21,
+          "distance": 1065,
+          "flag": 0,
+          "steps": 117,
+          "trace": "13235d6c1851b6eb6bbbb1b2b5c05c6db599ef8495366c8bc4ca391d6c4dfac7"
+        },
+        {
+          "delay": 24,
+          "distance": 316,
+          "flag": 0,
+          "steps": 58,
+          "trace": "2c84f00423293d71cb02ef3cd460165b63bfeefeab0623b0813a3adce82c0fde"
+        },
+        {
+          "delay": 27,
+          "distance": 1066,
+          "flag": 0,
+          "steps": 123,
+          "trace": "272ec9350bd256356ec1163aba629d95fe7d01b3fb59b4be0c7ef700b480b007"
+        },
+        {
+          "delay": 30,
+          "distance": 1066,
+          "flag": 0,
+          "steps": 126,
+          "trace": "66a1091f9983aabb307f389a3f63874e1b6e7255efbbc771d83732f011ec70a0"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 182,
+          "flag": 0,
+          "steps": 23,
+          "trace": "9157b05f833584f91ef8768133a3dbfcee2bbccd40fc0eaf4e1a11f9f6c20765"
+        },
+        {
+          "delay": 3,
+          "distance": 176,
+          "flag": 0,
+          "steps": 25,
+          "trace": "5957ae1756caa43022a38e4c52e21fd23d43bef9a0a0cc499e8155c29c9f075e"
+        },
+        {
+          "delay": 6,
+          "distance": 170,
+          "flag": 0,
+          "steps": 28,
+          "trace": "52f6d73aa043447d51c919328e6ab993711210400b9ddf0ed7f78c2a30ea8ea7"
+        },
+        {
+          "delay": 9,
+          "distance": 509,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "fd29613a095ed53725469e1f1ec6131171a4b20a46fbe7cfa982dad93a49bc9e"
+        },
+        {
+          "delay": 12,
+          "distance": 514,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "b96b39782706778715b2e0eab55caccab8cfcd81c9ac772769e11eafb0c4d8ce"
+        },
+        {
+          "delay": 15,
+          "distance": 338,
+          "flag": 0,
+          "steps": 51,
+          "trace": "349b615a71ba17b2fbf306d28173e72d4887bb6ecd9ab91dcfa40a316bc22ee2"
+        },
+        {
+          "delay": 18,
+          "distance": 452,
+          "flag": 0,
+          "steps": 63,
+          "trace": "2e6bdff220f6a7d4b864a01c5b3f9a41571d1e240aabf82850775c42ea651769"
+        },
+        {
+          "delay": 21,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "eb05d8d27a8e43ed334568ffbd0d24fd74ac41f1b2d29fee5800e53bdc2f16fa"
+        },
+        {
+          "delay": 24,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "ee84661b2199a969cb65202e0c7d6163b8f78a71638a9e2f1917b0511649e070"
+        },
+        {
+          "delay": 27,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "3b7b016b8b3250a496c299add1cceedab6e7e095d7dd45b122713f3715485b62"
+        },
+        {
+          "delay": 30,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "ed54d78afbdfd72f270c5661a596574b832b81382812a6dfdbb0400fd1ad75f7"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1301,
+    "cap": 25000,
+    "steps_used": 19202,
+    "method": "double_q",
+    "shards": [
+      "1301/single_1-1.npz",
+      "1301/single_1-2.npz",
+      "1301/single_2-1.npz",
+      "1301/single_4-1.npz",
+      "1301/single_5-1.npz"
+    ],
+    "model_sha256": "ece74ea8e4415966e4ca83157e7f6310b160345eb5f3da611d30a5312b73fc6f",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 316,
+          "flag": 0,
+          "steps": 80,
+          "trace": "ca20d6c20978fc3c359dfc1f26e0da8be0feb2c37b534235a4467800566dc78e"
+        },
+        {
+          "delay": 3,
+          "distance": 316,
+          "flag": 0,
+          "steps": 80,
+          "trace": "6119e0df14c6b8fd5a347374e056aa2eb01bb2169fe4f14a331a005d4fce61e0"
+        },
+        {
+          "delay": 6,
+          "distance": 316,
+          "flag": 0,
+          "steps": 80,
+          "trace": "ebf3bda2a1851a8eaa94744300408ee8eaa7ad0bcae5310cbd5494b99b583df5"
+        },
+        {
+          "delay": 9,
+          "distance": 316,
+          "flag": 0,
+          "steps": 80,
+          "trace": "23e7d918449d0966a0ae3f48721c441283b77ffec8a7c16e27c5e11fe85532ed"
+        },
+        {
+          "delay": 12,
+          "distance": 316,
+          "flag": 0,
+          "steps": 80,
+          "trace": "677b0203f9901c74643edcdf9f5eb842708e765f9a0429b695ebb1e5654614d4"
+        },
+        {
+          "delay": 15,
+          "distance": 316,
+          "flag": 0,
+          "steps": 80,
+          "trace": "1285d491a5aeba3fb9aa98b5a8e13265478c615e1854fb93732041dae33ae48b"
+        },
+        {
+          "delay": 18,
+          "distance": 316,
+          "flag": 0,
+          "steps": 80,
+          "trace": "8ddfc4cb3991dd146dd10a3f731eafef29802e7e459c68320c492f92116d360d"
+        },
+        {
+          "delay": 21,
+          "distance": 316,
+          "flag": 0,
+          "steps": 80,
+          "trace": "f9c6845b6d0b8f8eba0c856689a8945ffa7c968e8642f3b91fd5888b8b2083f0"
+        },
+        {
+          "delay": 24,
+          "distance": 316,
+          "flag": 0,
+          "steps": 80,
+          "trace": "cde66dfaeada3068eaab7d454cda9401c6681530717769e9f6eb88709f28d437"
+        },
+        {
+          "delay": 27,
+          "distance": 316,
+          "flag": 0,
+          "steps": 80,
+          "trace": "82cefb99ff108a77eb179c1f4a88dc95bafd536a7074dedaee5c23aa4b6a78e7"
+        },
+        {
+          "delay": 30,
+          "distance": 316,
+          "flag": 0,
+          "steps": 80,
+          "trace": "0524cce197663c9b344c7babbf5379b74f81636fc731be92fcf6f361bc4e7dce"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 182,
+          "flag": 0,
+          "steps": 23,
+          "trace": "9157b05f833584f91ef8768133a3dbfcee2bbccd40fc0eaf4e1a11f9f6c20765"
+        },
+        {
+          "delay": 3,
+          "distance": 176,
+          "flag": 0,
+          "steps": 25,
+          "trace": "5957ae1756caa43022a38e4c52e21fd23d43bef9a0a0cc499e8155c29c9f075e"
+        },
+        {
+          "delay": 6,
+          "distance": 170,
+          "flag": 0,
+          "steps": 28,
+          "trace": "52f6d73aa043447d51c919328e6ab993711210400b9ddf0ed7f78c2a30ea8ea7"
+        },
+        {
+          "delay": 9,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "3041edfda877d20cd1afa28d1549733a0c7fa6f39a64bfc0cc0a033ec15f8054"
+        },
+        {
+          "delay": 12,
+          "distance": 296,
+          "flag": 0,
+          "steps": 44,
+          "trace": "de6a79f202b9eafc48a9c90faeec9a75fab3966faac3b40cadc55e74f5eff8f3"
+        },
+        {
+          "delay": 15,
+          "distance": 296,
+          "flag": 0,
+          "steps": 47,
+          "trace": "1a7e678d741caf37d8a6244d3ddd4c5f0f8f87174071aa7101248bbd261d0e4d"
+        },
+        {
+          "delay": 18,
+          "distance": 296,
+          "flag": 0,
+          "steps": 50,
+          "trace": "80dc24621fb30f95c04f6d8cd4870a8909b7a27b946bf911cfd4f8d41b79440c"
+        },
+        {
+          "delay": 21,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "50d0693aea7d62ca0a4eb4b64d67cb91071b3864bd69e504f76cbe54c7af0fd6"
+        },
+        {
+          "delay": 24,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "1f0879b43c71e18c2f4cf0855df86fe3ee909c302acbd740ee85936c6f2e2244"
+        },
+        {
+          "delay": 27,
+          "distance": 407,
+          "flag": 0,
+          "steps": 70,
+          "trace": "2b3606c626f1a75e34c78b8a74b130b7a2e7a96906910ef5c3ec598939861b60"
+        },
+        {
+          "delay": 30,
+          "distance": 317,
+          "flag": 0,
+          "steps": 64,
+          "trace": "8a1394c0fd52a60417ceb323e0a87abea258d4a58412459874d1fb3e0b8d1391"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1301,
+    "cap": 50000,
+    "steps_used": 33546,
+    "method": "rvs",
+    "shards": [
+      "1301/single_1-1.npz",
+      "1301/single_1-2.npz",
+      "1301/single_2-1.npz",
+      "1301/single_4-1.npz",
+      "1301/single_5-1.npz",
+      "1301/game_1-1.npz"
+    ],
+    "model_sha256": "b05e16e66fc77842316e61893af9b54f5af17eb9e3ada96cfad5e2d75c714be7",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 1391,
+          "flag": 0,
+          "steps": 138,
+          "trace": "d5404fb2e7a6f82b558cf3570d65a78d20e5e902661cbda4da0fbd7ce10382de"
+        },
+        {
+          "delay": 3,
+          "distance": 907,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "7daf41ae06b7e0a826b853a5a93571a02c7d53dd271b3d7f1d872ad7bf4c8520"
+        },
+        {
+          "delay": 6,
+          "distance": 337,
+          "flag": 0,
+          "steps": 42,
+          "trace": "91e6a64604f2a931cc994760704e0592c05e6635f88e70aa9d654d0f990b3479"
+        },
+        {
+          "delay": 9,
+          "distance": 619,
+          "flag": 0,
+          "steps": 69,
+          "trace": "c0e2960612d4c050a90142e35112f66a9170c0c150db2f6fd5bf030dd422e3df"
+        },
+        {
+          "delay": 12,
+          "distance": 320,
+          "flag": 0,
+          "steps": 47,
+          "trace": "9758cb3e53dd4870ff43acf981b7c5181bd9e79ed388cfd4b56e2c7ca7383e3c"
+        },
+        {
+          "delay": 15,
+          "distance": 1211,
+          "flag": 0,
+          "steps": 144,
+          "trace": "ba0ad467e160caf4408d68d6a44d1ef08f34f1058faf1510a26dee84df20115c"
+        },
+        {
+          "delay": 18,
+          "distance": 620,
+          "flag": 0,
+          "steps": 78,
+          "trace": "8b64b3f381a144733dceec2b41e0d42fda61b111d2b76ef59d99d17ebdb47d4e"
+        },
+        {
+          "delay": 21,
+          "distance": 320,
+          "flag": 0,
+          "steps": 56,
+          "trace": "f7279ca2d9e20ef29177b7b4ddff378953fb56ac840f751dc9437e9a6dd71fbc"
+        },
+        {
+          "delay": 24,
+          "distance": 319,
+          "flag": 0,
+          "steps": 59,
+          "trace": "cf67c0bed8e4d2e8237df723d1fe827ce4525cb074d104014101012a220b3b83"
+        },
+        {
+          "delay": 27,
+          "distance": 116,
+          "flag": 0,
+          "steps": 45,
+          "trace": "b7c3af91f80d1b7dbcdb49467d17eac9b6ef5f08bf90380bdefe3ec880de625d"
+        },
+        {
+          "delay": 30,
+          "distance": 104,
+          "flag": 0,
+          "steps": 47,
+          "trace": "a823e90668a018b950ae22340110d4b8c2e0d57999e6224761265852439c2351"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 182,
+          "flag": 0,
+          "steps": 23,
+          "trace": "9157b05f833584f91ef8768133a3dbfcee2bbccd40fc0eaf4e1a11f9f6c20765"
+        },
+        {
+          "delay": 3,
+          "distance": 176,
+          "flag": 0,
+          "steps": 25,
+          "trace": "5957ae1756caa43022a38e4c52e21fd23d43bef9a0a0cc499e8155c29c9f075e"
+        },
+        {
+          "delay": 6,
+          "distance": 170,
+          "flag": 0,
+          "steps": 28,
+          "trace": "52f6d73aa043447d51c919328e6ab993711210400b9ddf0ed7f78c2a30ea8ea7"
+        },
+        {
+          "delay": 9,
+          "distance": 509,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "fd29613a095ed53725469e1f1ec6131171a4b20a46fbe7cfa982dad93a49bc9e"
+        },
+        {
+          "delay": 12,
+          "distance": 514,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "b96b39782706778715b2e0eab55caccab8cfcd81c9ac772769e11eafb0c4d8ce"
+        },
+        {
+          "delay": 15,
+          "distance": 338,
+          "flag": 0,
+          "steps": 51,
+          "trace": "349b615a71ba17b2fbf306d28173e72d4887bb6ecd9ab91dcfa40a316bc22ee2"
+        },
+        {
+          "delay": 18,
+          "distance": 452,
+          "flag": 0,
+          "steps": 63,
+          "trace": "2e6bdff220f6a7d4b864a01c5b3f9a41571d1e240aabf82850775c42ea651769"
+        },
+        {
+          "delay": 21,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "eb05d8d27a8e43ed334568ffbd0d24fd74ac41f1b2d29fee5800e53bdc2f16fa"
+        },
+        {
+          "delay": 24,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "ee84661b2199a969cb65202e0c7d6163b8f78a71638a9e2f1917b0511649e070"
+        },
+        {
+          "delay": 27,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "3b7b016b8b3250a496c299add1cceedab6e7e095d7dd45b122713f3715485b62"
+        },
+        {
+          "delay": 30,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "ed54d78afbdfd72f270c5661a596574b832b81382812a6dfdbb0400fd1ad75f7"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1301,
+    "cap": 50000,
+    "steps_used": 33546,
+    "method": "double_q",
+    "shards": [
+      "1301/single_1-1.npz",
+      "1301/single_1-2.npz",
+      "1301/single_2-1.npz",
+      "1301/single_4-1.npz",
+      "1301/single_5-1.npz",
+      "1301/game_1-1.npz"
+    ],
+    "model_sha256": "b8dfbc6121165a3081bfba7af9f30f7c9f30b12649e57f052fef72d235558f83",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 619,
+          "flag": 0,
+          "steps": 60,
+          "trace": "3fb4614f6e0cb960c8a7929e5162dbb042ef4262c754927506d07935647d8345"
+        },
+        {
+          "delay": 3,
+          "distance": 906,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "7bb1f6f762a6ffeb09eefb4dc1d303cc7c2d757a3cbdda059f1b964fd64a86da"
+        },
+        {
+          "delay": 6,
+          "distance": 337,
+          "flag": 0,
+          "steps": 42,
+          "trace": "91e6a64604f2a931cc994760704e0592c05e6635f88e70aa9d654d0f990b3479"
+        },
+        {
+          "delay": 9,
+          "distance": 730,
+          "flag": 0,
+          "steps": 108,
+          "trace": "91b388c55d239794a2617b396f05d46bd1ee5704b8bad488a8241d9a9cfa4e99"
+        },
+        {
+          "delay": 12,
+          "distance": 320,
+          "flag": 0,
+          "steps": 47,
+          "trace": "ee7dda30fd5738f506bb938615c81f04997daf2a4cbb7419a0e002e7e4cddaaf"
+        },
+        {
+          "delay": 15,
+          "distance": 320,
+          "flag": 0,
+          "steps": 50,
+          "trace": "038f6469afdd86b6e80fcf8055b637b98e3c15efd69afc1dfb20a1e7db9fe419"
+        },
+        {
+          "delay": 18,
+          "distance": 320,
+          "flag": 0,
+          "steps": 53,
+          "trace": "a27b2aaff008104af7d0ba69f55ec5c39cf6c58d88db63642439239e4fb9c60f"
+        },
+        {
+          "delay": 21,
+          "distance": 320,
+          "flag": 0,
+          "steps": 56,
+          "trace": "f7279ca2d9e20ef29177b7b4ddff378953fb56ac840f751dc9437e9a6dd71fbc"
+        },
+        {
+          "delay": 24,
+          "distance": 352,
+          "flag": 0,
+          "steps": 63,
+          "trace": "9d8f4993d57b4e7c989334c992f310a13471c9d668061b8416042f8a832c52d2"
+        },
+        {
+          "delay": 27,
+          "distance": 116,
+          "flag": 0,
+          "steps": 45,
+          "trace": "b7c3af91f80d1b7dbcdb49467d17eac9b6ef5f08bf90380bdefe3ec880de625d"
+        },
+        {
+          "delay": 30,
+          "distance": 104,
+          "flag": 0,
+          "steps": 47,
+          "trace": "a823e90668a018b950ae22340110d4b8c2e0d57999e6224761265852439c2351"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 182,
+          "flag": 0,
+          "steps": 23,
+          "trace": "9157b05f833584f91ef8768133a3dbfcee2bbccd40fc0eaf4e1a11f9f6c20765"
+        },
+        {
+          "delay": 3,
+          "distance": 176,
+          "flag": 0,
+          "steps": 25,
+          "trace": "5957ae1756caa43022a38e4c52e21fd23d43bef9a0a0cc499e8155c29c9f075e"
+        },
+        {
+          "delay": 6,
+          "distance": 170,
+          "flag": 0,
+          "steps": 28,
+          "trace": "52f6d73aa043447d51c919328e6ab993711210400b9ddf0ed7f78c2a30ea8ea7"
+        },
+        {
+          "delay": 9,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "3041edfda877d20cd1afa28d1549733a0c7fa6f39a64bfc0cc0a033ec15f8054"
+        },
+        {
+          "delay": 12,
+          "distance": 296,
+          "flag": 0,
+          "steps": 44,
+          "trace": "de6a79f202b9eafc48a9c90faeec9a75fab3966faac3b40cadc55e74f5eff8f3"
+        },
+        {
+          "delay": 15,
+          "distance": 296,
+          "flag": 0,
+          "steps": 47,
+          "trace": "1a7e678d741caf37d8a6244d3ddd4c5f0f8f87174071aa7101248bbd261d0e4d"
+        },
+        {
+          "delay": 18,
+          "distance": 296,
+          "flag": 0,
+          "steps": 50,
+          "trace": "80dc24621fb30f95c04f6d8cd4870a8909b7a27b946bf911cfd4f8d41b79440c"
+        },
+        {
+          "delay": 21,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "50d0693aea7d62ca0a4eb4b64d67cb91071b3864bd69e504f76cbe54c7af0fd6"
+        },
+        {
+          "delay": 24,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "1f0879b43c71e18c2f4cf0855df86fe3ee909c302acbd740ee85936c6f2e2244"
+        },
+        {
+          "delay": 27,
+          "distance": 407,
+          "flag": 0,
+          "steps": 70,
+          "trace": "2b3606c626f1a75e34c78b8a74b130b7a2e7a96906910ef5c3ec598939861b60"
+        },
+        {
+          "delay": 30,
+          "distance": 317,
+          "flag": 0,
+          "steps": 64,
+          "trace": "8a1394c0fd52a60417ceb323e0a87abea258d4a58412459874d1fb3e0b8d1391"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1302,
+    "cap": 4000,
+    "steps_used": 2738,
+    "method": "rvs",
+    "shards": [
+      "1302/single_1-1.npz"
+    ],
+    "model_sha256": "a4bc630ca192895849f47e5ab9ae5c33cf227261c38877cb9321081fbf5e2f3d",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 609,
+          "flag": 0,
+          "steps": 101,
+          "trace": "ea04b62da657f1deca6872102cc0b425ee7264ff7b437487b6ab443ac35a2cd4"
+        },
+        {
+          "delay": 3,
+          "distance": 323,
+          "flag": 0,
+          "steps": 45,
+          "trace": "e93777fad99cb95fb39cd4c0b80565a1e9ac652340568d5b9ed9643bc7076caa"
+        },
+        {
+          "delay": 6,
+          "distance": 160,
+          "flag": 0,
+          "steps": 26,
+          "trace": "19761d13f193f64290156275ac2d13c842c7c6cca96836875e0a917d1d3b2142"
+        },
+        {
+          "delay": 9,
+          "distance": 155,
+          "flag": 0,
+          "steps": 28,
+          "trace": "786acb1fc1bca5b465f70e23b268adf6ae306940815d605fb5011e6852efa2f4"
+        },
+        {
+          "delay": 12,
+          "distance": 150,
+          "flag": 0,
+          "steps": 31,
+          "trace": "cfc5a59d3ad66764a49f6971c5412767aecff54a15c714992dc6ab918a61391e"
+        },
+        {
+          "delay": 15,
+          "distance": 144,
+          "flag": 0,
+          "steps": 33,
+          "trace": "c969f5a5b454d6da83fa9f20c76848620422cf5923f5642193601f0e6d088066"
+        },
+        {
+          "delay": 18,
+          "distance": 138,
+          "flag": 0,
+          "steps": 36,
+          "trace": "f028ea13e721ae819b534169eabe9d5b2d5f4d832b0bf1abd2480a622a20148f"
+        },
+        {
+          "delay": 21,
+          "distance": 132,
+          "flag": 0,
+          "steps": 38,
+          "trace": "ec1b1afc7d2d95367471b9ec3979ff5741ab2dfa3259714887172dc7f1c607a0"
+        },
+        {
+          "delay": 24,
+          "distance": 126,
+          "flag": 0,
+          "steps": 41,
+          "trace": "eda323fd7c712a6089494a34473eb8041cdd2d06b52f0c43e9a5507caf58e69f"
+        },
+        {
+          "delay": 27,
+          "distance": 114,
+          "flag": 0,
+          "steps": 43,
+          "trace": "0983f19b9100aea12d34910009e1ffbfffb45cc22085bf5bc36d68d8393c6856"
+        },
+        {
+          "delay": 30,
+          "distance": 108,
+          "flag": 0,
+          "steps": 45,
+          "trace": "6ad594241b4b306601e196b8f20d80acc3c8c7e571c996e70fd05f3a58bc7946"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 188,
+          "flag": 0,
+          "steps": 20,
+          "trace": "d714244a5442af9e42d9d15c87f759e802d7dccd3b2d1642db9c17fb656e1393"
+        },
+        {
+          "delay": 3,
+          "distance": 182,
+          "flag": 0,
+          "steps": 23,
+          "trace": "73724989686c06667a1ecef03dfac7d9f02e255ab08c3603e4290d4447bdf449"
+        },
+        {
+          "delay": 6,
+          "distance": 176,
+          "flag": 0,
+          "steps": 25,
+          "trace": "282721f43b0ce210346f7245129a525935e7fb5c100d22adee26c1c197c29d2f"
+        },
+        {
+          "delay": 9,
+          "distance": 170,
+          "flag": 0,
+          "steps": 28,
+          "trace": "51f089f73574d3dfc15775640e38db38bb51dbdf8931f48c44c4090a5f5f57fb"
+        },
+        {
+          "delay": 12,
+          "distance": 165,
+          "flag": 0,
+          "steps": 30,
+          "trace": "15064dfe45b542313cac4fb64bc49c4b36cbde046fe27c727a00dfa10faeae70"
+        },
+        {
+          "delay": 15,
+          "distance": 160,
+          "flag": 0,
+          "steps": 33,
+          "trace": "88712b3ac54110bd06ebe2d2f5abf09330cc9306f5fd771d217402cb4e2fc395"
+        },
+        {
+          "delay": 18,
+          "distance": 151,
+          "flag": 0,
+          "steps": 35,
+          "trace": "48639682f4deb984ef104e0d3de2e592046c5a081fcb388241f06f210035861f"
+        },
+        {
+          "delay": 21,
+          "distance": 147,
+          "flag": 0,
+          "steps": 37,
+          "trace": "ad81b9515f22b697db479c4b8a463883c06cf8942d0b7aef9385b3bfaec7ad38"
+        },
+        {
+          "delay": 24,
+          "distance": 298,
+          "flag": 0,
+          "steps": 53,
+          "trace": "6305762db9a291b73cf5de29b811aea5e98472ef968a4246741e5bb57697f65f"
+        },
+        {
+          "delay": 27,
+          "distance": 440,
+          "flag": 0,
+          "steps": 78,
+          "trace": "924865a3c1dbdefd6d3cfbabe18aee9e5003889279b1bdafb3d5b6151e6a2a5b"
+        },
+        {
+          "delay": 30,
+          "distance": 406,
+          "flag": 0,
+          "steps": 91,
+          "trace": "9f2e146c165908acf78f76aabd675522ffdca97475430ff0b5e205bda5f716bd"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1302,
+    "cap": 4000,
+    "steps_used": 2738,
+    "method": "double_q",
+    "shards": [
+      "1302/single_1-1.npz"
+    ],
+    "model_sha256": "bb6839aa1e11e72a221d42d8143741c8c28472536e717aabe2aa9276cf5263c4",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 179,
+          "flag": 0,
+          "steps": 19,
+          "trace": "9f898c7d9f0e9fbad6f5e4168ac0a88dc4c6961c22658c0e2be140f9b000fb53"
+        },
+        {
+          "delay": 3,
+          "distance": 173,
+          "flag": 0,
+          "steps": 21,
+          "trace": "edd220c87cc0a89c59319e08e9a9c1114668b256b048fefefbff50bf90bd8b6f"
+        },
+        {
+          "delay": 6,
+          "distance": 167,
+          "flag": 0,
+          "steps": 24,
+          "trace": "cb50bb8d7c42f9008f62f4990ddc1f7febf62a34422c0183f92f1cfa91006039"
+        },
+        {
+          "delay": 9,
+          "distance": 161,
+          "flag": 0,
+          "steps": 26,
+          "trace": "2021c91fefc3f3e9f21984e0f4eaa55ab6df84171d8a47a57164ed23fc13751e"
+        },
+        {
+          "delay": 12,
+          "distance": 155,
+          "flag": 0,
+          "steps": 29,
+          "trace": "650c4206bcd9f9ca27dd04f92521641dab9939dbe848b4fe58399dc62859f18b"
+        },
+        {
+          "delay": 15,
+          "distance": 149,
+          "flag": 0,
+          "steps": 31,
+          "trace": "161c350116a23fd578571945a5483a94eccc277d5d1b939b1b0597eb9133aea3"
+        },
+        {
+          "delay": 18,
+          "distance": 143,
+          "flag": 0,
+          "steps": 34,
+          "trace": "6e477ef29f86c071d1a14d7730527a7707a4c7bb16caf2dc427ff985a83fa837"
+        },
+        {
+          "delay": 21,
+          "distance": 137,
+          "flag": 0,
+          "steps": 36,
+          "trace": "77c5525456aa67530b59913fe4aaabb45d5ac80013944710c41fbd313e5bb6d3"
+        },
+        {
+          "delay": 24,
+          "distance": 131,
+          "flag": 0,
+          "steps": 39,
+          "trace": "636ffd5e0e61bd296989828101ccce4d6db7b3facd13746846021427ef39acf3"
+        },
+        {
+          "delay": 27,
+          "distance": 119,
+          "flag": 0,
+          "steps": 41,
+          "trace": "af0050c301e04670c0cb134ef158fff5328b0ce806a46b06c92c8e2efa043908"
+        },
+        {
+          "delay": 30,
+          "distance": 113,
+          "flag": 0,
+          "steps": 43,
+          "trace": "c158bcf20d958d627e23ab7ca0b509d6a8dd414046b8e4336dd80a7f7ca60e1c"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 191,
+          "flag": 0,
+          "steps": 20,
+          "trace": "07a167f7b1e3d1c402b4cd9d41375782ab0c7f4e06ac627278561ddf545e7cb2"
+        },
+        {
+          "delay": 3,
+          "distance": 185,
+          "flag": 0,
+          "steps": 22,
+          "trace": "21b89f5954a314755440f4a15d01c2671adbc68f6ffb7392d76ef2d37f64c4ea"
+        },
+        {
+          "delay": 6,
+          "distance": 179,
+          "flag": 0,
+          "steps": 25,
+          "trace": "2e4f5107e929ba27553c9e2a7988112e6a724eacec0ad146e4ef2186653f28d0"
+        },
+        {
+          "delay": 9,
+          "distance": 173,
+          "flag": 0,
+          "steps": 27,
+          "trace": "81e2d6d677b038d150b66d9319d3e16def8c218d19f04d7dcb4ffe2219dc9ca8"
+        },
+        {
+          "delay": 12,
+          "distance": 167,
+          "flag": 0,
+          "steps": 30,
+          "trace": "3f38d796c8910e1d05b5a6904768db013d4e99fa62b65af222cda43853b4abee"
+        },
+        {
+          "delay": 15,
+          "distance": 161,
+          "flag": 0,
+          "steps": 32,
+          "trace": "4e2165622e8d8330cf0c969e59a4f325ad96a92e5670fe9f277432033f481e47"
+        },
+        {
+          "delay": 18,
+          "distance": 155,
+          "flag": 0,
+          "steps": 35,
+          "trace": "d460852d53a2c33b0f42a0525f5dcad48a8171a7a54e1d88fe927f407cc8e3fd"
+        },
+        {
+          "delay": 21,
+          "distance": 149,
+          "flag": 0,
+          "steps": 37,
+          "trace": "3a6b29898a6d0d76a5deea440c2f17fb219782b7bc505e8e7b542c72c49d14f4"
+        },
+        {
+          "delay": 24,
+          "distance": 299,
+          "flag": 0,
+          "steps": 53,
+          "trace": "f89c4a9d9a7f4d70914a1b3e8795d9513feb8cf711e67ffa57fbf399b9dd4ecc"
+        },
+        {
+          "delay": 27,
+          "distance": 299,
+          "flag": 0,
+          "steps": 56,
+          "trace": "210980fc4231eb67e163063ad61ae44abc3df2ff730699e400ae9489efd47ee7"
+        },
+        {
+          "delay": 30,
+          "distance": 299,
+          "flag": 0,
+          "steps": 59,
+          "trace": "134c9541d0148b445ee62b59084a9edcee862b8072aae6be6f06164eef899fcd"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1302,
+    "cap": 12000,
+    "steps_used": 11046,
+    "method": "rvs",
+    "shards": [
+      "1302/single_1-1.npz",
+      "1302/single_1-2.npz"
+    ],
+    "model_sha256": "85f2f76329dbb39ce76a1aadaf70a2a42e471b151f689ee3392bb71d26d15a03",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 609,
+          "flag": 0,
+          "steps": 101,
+          "trace": "ea04b62da657f1deca6872102cc0b425ee7264ff7b437487b6ab443ac35a2cd4"
+        },
+        {
+          "delay": 3,
+          "distance": 323,
+          "flag": 0,
+          "steps": 45,
+          "trace": "e93777fad99cb95fb39cd4c0b80565a1e9ac652340568d5b9ed9643bc7076caa"
+        },
+        {
+          "delay": 6,
+          "distance": 160,
+          "flag": 0,
+          "steps": 26,
+          "trace": "19761d13f193f64290156275ac2d13c842c7c6cca96836875e0a917d1d3b2142"
+        },
+        {
+          "delay": 9,
+          "distance": 155,
+          "flag": 0,
+          "steps": 28,
+          "trace": "786acb1fc1bca5b465f70e23b268adf6ae306940815d605fb5011e6852efa2f4"
+        },
+        {
+          "delay": 12,
+          "distance": 150,
+          "flag": 0,
+          "steps": 31,
+          "trace": "cfc5a59d3ad66764a49f6971c5412767aecff54a15c714992dc6ab918a61391e"
+        },
+        {
+          "delay": 15,
+          "distance": 144,
+          "flag": 0,
+          "steps": 33,
+          "trace": "c969f5a5b454d6da83fa9f20c76848620422cf5923f5642193601f0e6d088066"
+        },
+        {
+          "delay": 18,
+          "distance": 138,
+          "flag": 0,
+          "steps": 36,
+          "trace": "f028ea13e721ae819b534169eabe9d5b2d5f4d832b0bf1abd2480a622a20148f"
+        },
+        {
+          "delay": 21,
+          "distance": 132,
+          "flag": 0,
+          "steps": 38,
+          "trace": "ec1b1afc7d2d95367471b9ec3979ff5741ab2dfa3259714887172dc7f1c607a0"
+        },
+        {
+          "delay": 24,
+          "distance": 126,
+          "flag": 0,
+          "steps": 41,
+          "trace": "eda323fd7c712a6089494a34473eb8041cdd2d06b52f0c43e9a5507caf58e69f"
+        },
+        {
+          "delay": 27,
+          "distance": 114,
+          "flag": 0,
+          "steps": 43,
+          "trace": "0983f19b9100aea12d34910009e1ffbfffb45cc22085bf5bc36d68d8393c6856"
+        },
+        {
+          "delay": 30,
+          "distance": 108,
+          "flag": 0,
+          "steps": 45,
+          "trace": "6ad594241b4b306601e196b8f20d80acc3c8c7e571c996e70fd05f3a58bc7946"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 191,
+          "flag": 0,
+          "steps": 20,
+          "trace": "5902b46349f1d1870caa862db2ade9a372b02e0dec03ff5347d6cf3efe2de684"
+        },
+        {
+          "delay": 3,
+          "distance": 185,
+          "flag": 0,
+          "steps": 22,
+          "trace": "74fcd809ea9be7371cbd0af3fea64ba484f12b14ec523ff56ee721c72b46fd68"
+        },
+        {
+          "delay": 6,
+          "distance": 179,
+          "flag": 0,
+          "steps": 25,
+          "trace": "6aea61e41ddd3f415737cec0c817d3a6ba22308c714a1a8e3247ce27695696db"
+        },
+        {
+          "delay": 9,
+          "distance": 173,
+          "flag": 0,
+          "steps": 27,
+          "trace": "1a9ae350c470fa314b38af3b5a39f84e31ad27c46103bba1659cbb6c62617b0a"
+        },
+        {
+          "delay": 12,
+          "distance": 167,
+          "flag": 0,
+          "steps": 30,
+          "trace": "1e3efa7979675b84ac515b1fb9d9e04cebc04de2aac4149d3a5ab4bd86e3148e"
+        },
+        {
+          "delay": 15,
+          "distance": 161,
+          "flag": 0,
+          "steps": 32,
+          "trace": "40d9a096e66aac3abd5ed4d261f6fb7143a28a3e04d8c7d1e1b3011b75fcbe41"
+        },
+        {
+          "delay": 18,
+          "distance": 155,
+          "flag": 0,
+          "steps": 35,
+          "trace": "676f1ccf5c822925c0ae6f737754897f59e101d55e6303803bcb2e6e21e2e407"
+        },
+        {
+          "delay": 21,
+          "distance": 149,
+          "flag": 0,
+          "steps": 37,
+          "trace": "b4ebf490cdfd32252ecf244047050698bf3471af596924f9160c0cf5cebc8361"
+        },
+        {
+          "delay": 24,
+          "distance": 143,
+          "flag": 0,
+          "steps": 40,
+          "trace": "d68677bd2ede679b51e31d1509a98f85ba033836a4abec38d1bda9ff999bbfca"
+        },
+        {
+          "delay": 27,
+          "distance": 137,
+          "flag": 0,
+          "steps": 42,
+          "trace": "4bcc89140bf8bd55d18c66ed0cc0515531cd6b1af00101b8a253fc911fe69299"
+        },
+        {
+          "delay": 30,
+          "distance": 131,
+          "flag": 0,
+          "steps": 45,
+          "trace": "bfd9bae166de0f461ea6bd4522f2272ffb79df16e0d5b236e0c8fa8c9f6049f3"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1302,
+    "cap": 12000,
+    "steps_used": 11046,
+    "method": "double_q",
+    "shards": [
+      "1302/single_1-1.npz",
+      "1302/single_1-2.npz"
+    ],
+    "model_sha256": "03ec6f976049ec3f5a06e6033e6b8151ec2a6f2a886b0cec40b34ac194c34cd2",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 179,
+          "flag": 0,
+          "steps": 19,
+          "trace": "9f898c7d9f0e9fbad6f5e4168ac0a88dc4c6961c22658c0e2be140f9b000fb53"
+        },
+        {
+          "delay": 3,
+          "distance": 173,
+          "flag": 0,
+          "steps": 21,
+          "trace": "edd220c87cc0a89c59319e08e9a9c1114668b256b048fefefbff50bf90bd8b6f"
+        },
+        {
+          "delay": 6,
+          "distance": 167,
+          "flag": 0,
+          "steps": 24,
+          "trace": "cb50bb8d7c42f9008f62f4990ddc1f7febf62a34422c0183f92f1cfa91006039"
+        },
+        {
+          "delay": 9,
+          "distance": 161,
+          "flag": 0,
+          "steps": 26,
+          "trace": "2021c91fefc3f3e9f21984e0f4eaa55ab6df84171d8a47a57164ed23fc13751e"
+        },
+        {
+          "delay": 12,
+          "distance": 155,
+          "flag": 0,
+          "steps": 29,
+          "trace": "650c4206bcd9f9ca27dd04f92521641dab9939dbe848b4fe58399dc62859f18b"
+        },
+        {
+          "delay": 15,
+          "distance": 149,
+          "flag": 0,
+          "steps": 31,
+          "trace": "161c350116a23fd578571945a5483a94eccc277d5d1b939b1b0597eb9133aea3"
+        },
+        {
+          "delay": 18,
+          "distance": 143,
+          "flag": 0,
+          "steps": 34,
+          "trace": "6e477ef29f86c071d1a14d7730527a7707a4c7bb16caf2dc427ff985a83fa837"
+        },
+        {
+          "delay": 21,
+          "distance": 137,
+          "flag": 0,
+          "steps": 36,
+          "trace": "77c5525456aa67530b59913fe4aaabb45d5ac80013944710c41fbd313e5bb6d3"
+        },
+        {
+          "delay": 24,
+          "distance": 131,
+          "flag": 0,
+          "steps": 39,
+          "trace": "636ffd5e0e61bd296989828101ccce4d6db7b3facd13746846021427ef39acf3"
+        },
+        {
+          "delay": 27,
+          "distance": 119,
+          "flag": 0,
+          "steps": 41,
+          "trace": "af0050c301e04670c0cb134ef158fff5328b0ce806a46b06c92c8e2efa043908"
+        },
+        {
+          "delay": 30,
+          "distance": 113,
+          "flag": 0,
+          "steps": 43,
+          "trace": "c158bcf20d958d627e23ab7ca0b509d6a8dd414046b8e4336dd80a7f7ca60e1c"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 191,
+          "flag": 0,
+          "steps": 20,
+          "trace": "5902b46349f1d1870caa862db2ade9a372b02e0dec03ff5347d6cf3efe2de684"
+        },
+        {
+          "delay": 3,
+          "distance": 185,
+          "flag": 0,
+          "steps": 22,
+          "trace": "74fcd809ea9be7371cbd0af3fea64ba484f12b14ec523ff56ee721c72b46fd68"
+        },
+        {
+          "delay": 6,
+          "distance": 179,
+          "flag": 0,
+          "steps": 25,
+          "trace": "6aea61e41ddd3f415737cec0c817d3a6ba22308c714a1a8e3247ce27695696db"
+        },
+        {
+          "delay": 9,
+          "distance": 173,
+          "flag": 0,
+          "steps": 27,
+          "trace": "1a9ae350c470fa314b38af3b5a39f84e31ad27c46103bba1659cbb6c62617b0a"
+        },
+        {
+          "delay": 12,
+          "distance": 167,
+          "flag": 0,
+          "steps": 30,
+          "trace": "1e3efa7979675b84ac515b1fb9d9e04cebc04de2aac4149d3a5ab4bd86e3148e"
+        },
+        {
+          "delay": 15,
+          "distance": 161,
+          "flag": 0,
+          "steps": 32,
+          "trace": "40d9a096e66aac3abd5ed4d261f6fb7143a28a3e04d8c7d1e1b3011b75fcbe41"
+        },
+        {
+          "delay": 18,
+          "distance": 155,
+          "flag": 0,
+          "steps": 35,
+          "trace": "676f1ccf5c822925c0ae6f737754897f59e101d55e6303803bcb2e6e21e2e407"
+        },
+        {
+          "delay": 21,
+          "distance": 149,
+          "flag": 0,
+          "steps": 37,
+          "trace": "b4ebf490cdfd32252ecf244047050698bf3471af596924f9160c0cf5cebc8361"
+        },
+        {
+          "delay": 24,
+          "distance": 143,
+          "flag": 0,
+          "steps": 40,
+          "trace": "d68677bd2ede679b51e31d1509a98f85ba033836a4abec38d1bda9ff999bbfca"
+        },
+        {
+          "delay": 27,
+          "distance": 137,
+          "flag": 0,
+          "steps": 42,
+          "trace": "4bcc89140bf8bd55d18c66ed0cc0515531cd6b1af00101b8a253fc911fe69299"
+        },
+        {
+          "delay": 30,
+          "distance": 131,
+          "flag": 0,
+          "steps": 45,
+          "trace": "bfd9bae166de0f461ea6bd4522f2272ffb79df16e0d5b236e0c8fa8c9f6049f3"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1302,
+    "cap": 18000,
+    "steps_used": 16889,
+    "method": "rvs",
+    "shards": [
+      "1302/single_1-1.npz",
+      "1302/single_1-2.npz",
+      "1302/single_2-1.npz"
+    ],
+    "model_sha256": "d922d2fbf0f1d3a3a4f3003b87b5d118b7d0db49af95a18cc3d1f760c4a3c969",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 609,
+          "flag": 0,
+          "steps": 101,
+          "trace": "ea04b62da657f1deca6872102cc0b425ee7264ff7b437487b6ab443ac35a2cd4"
+        },
+        {
+          "delay": 3,
+          "distance": 323,
+          "flag": 0,
+          "steps": 45,
+          "trace": "e93777fad99cb95fb39cd4c0b80565a1e9ac652340568d5b9ed9643bc7076caa"
+        },
+        {
+          "delay": 6,
+          "distance": 160,
+          "flag": 0,
+          "steps": 26,
+          "trace": "19761d13f193f64290156275ac2d13c842c7c6cca96836875e0a917d1d3b2142"
+        },
+        {
+          "delay": 9,
+          "distance": 155,
+          "flag": 0,
+          "steps": 28,
+          "trace": "786acb1fc1bca5b465f70e23b268adf6ae306940815d605fb5011e6852efa2f4"
+        },
+        {
+          "delay": 12,
+          "distance": 150,
+          "flag": 0,
+          "steps": 31,
+          "trace": "cfc5a59d3ad66764a49f6971c5412767aecff54a15c714992dc6ab918a61391e"
+        },
+        {
+          "delay": 15,
+          "distance": 144,
+          "flag": 0,
+          "steps": 33,
+          "trace": "c969f5a5b454d6da83fa9f20c76848620422cf5923f5642193601f0e6d088066"
+        },
+        {
+          "delay": 18,
+          "distance": 138,
+          "flag": 0,
+          "steps": 36,
+          "trace": "f028ea13e721ae819b534169eabe9d5b2d5f4d832b0bf1abd2480a622a20148f"
+        },
+        {
+          "delay": 21,
+          "distance": 132,
+          "flag": 0,
+          "steps": 38,
+          "trace": "ec1b1afc7d2d95367471b9ec3979ff5741ab2dfa3259714887172dc7f1c607a0"
+        },
+        {
+          "delay": 24,
+          "distance": 126,
+          "flag": 0,
+          "steps": 41,
+          "trace": "eda323fd7c712a6089494a34473eb8041cdd2d06b52f0c43e9a5507caf58e69f"
+        },
+        {
+          "delay": 27,
+          "distance": 114,
+          "flag": 0,
+          "steps": 43,
+          "trace": "0983f19b9100aea12d34910009e1ffbfffb45cc22085bf5bc36d68d8393c6856"
+        },
+        {
+          "delay": 30,
+          "distance": 108,
+          "flag": 0,
+          "steps": 45,
+          "trace": "6ad594241b4b306601e196b8f20d80acc3c8c7e571c996e70fd05f3a58bc7946"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 178,
+          "flag": 0,
+          "steps": 24,
+          "trace": "a06987104ddcf46162c0f4b050d7ae2a0d74ce9d5a563ab7dfb602ea6e3d0a32"
+        },
+        {
+          "delay": 3,
+          "distance": 172,
+          "flag": 0,
+          "steps": 27,
+          "trace": "993b96e2c0e5736c4910737a133051b02856b4a57ce0b386d2a972bd66273223"
+        },
+        {
+          "delay": 6,
+          "distance": 265,
+          "flag": 0,
+          "steps": 55,
+          "trace": "594c0fdb75145ee3b315c9f25824d3d995f1944575917c025fe11e5084e987be"
+        },
+        {
+          "delay": 9,
+          "distance": 259,
+          "flag": 0,
+          "steps": 60,
+          "trace": "2d45a7cd4d14def505446d5f2e84b469298fef99436fb4a450d3bf7b01361b26"
+        },
+        {
+          "delay": 12,
+          "distance": 256,
+          "flag": 0,
+          "steps": 64,
+          "trace": "4b245c948db487f15b040f298aa1c41202b27beba02417aa65837fafd35b6dfb"
+        },
+        {
+          "delay": 15,
+          "distance": 894,
+          "flag": 0,
+          "steps": 142,
+          "trace": "ed2fed8720c0242051183e159a953c36bd1f0a0e395489af29701eba94deaf5d"
+        },
+        {
+          "delay": 18,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "0151a97bd46206eebaaf099b7e6fabf606cce9624efbaffca1fd4670d39838fe"
+        },
+        {
+          "delay": 21,
+          "distance": 618,
+          "flag": 0,
+          "steps": 109,
+          "trace": "e619be2c55c541916f72df613533c01e3dc9ea9ea5528046ab21171aab86953f"
+        },
+        {
+          "delay": 24,
+          "distance": 387,
+          "flag": 0,
+          "steps": 82,
+          "trace": "e82819c844e5ac3603b388c1cb8f4db38d9cf3885b31388437dd7168304e40c5"
+        },
+        {
+          "delay": 27,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "ccaf26abc9a69dc123cbd9cb3df7c3fec95d4d1fe1b35837234fa9773296cfc8"
+        },
+        {
+          "delay": 30,
+          "distance": 618,
+          "flag": 0,
+          "steps": 118,
+          "trace": "ac03a32679afc97b1389094033b805a4ec8b71832dce4a26ce3ffec81c316cb3"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1302,
+    "cap": 18000,
+    "steps_used": 16889,
+    "method": "double_q",
+    "shards": [
+      "1302/single_1-1.npz",
+      "1302/single_1-2.npz",
+      "1302/single_2-1.npz"
+    ],
+    "model_sha256": "8a4cb211d785dfdbd3ce875d46b216a9d2ece0d464e47d83b270ac85d8956608",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 179,
+          "flag": 0,
+          "steps": 19,
+          "trace": "9f898c7d9f0e9fbad6f5e4168ac0a88dc4c6961c22658c0e2be140f9b000fb53"
+        },
+        {
+          "delay": 3,
+          "distance": 173,
+          "flag": 0,
+          "steps": 21,
+          "trace": "edd220c87cc0a89c59319e08e9a9c1114668b256b048fefefbff50bf90bd8b6f"
+        },
+        {
+          "delay": 6,
+          "distance": 167,
+          "flag": 0,
+          "steps": 24,
+          "trace": "cb50bb8d7c42f9008f62f4990ddc1f7febf62a34422c0183f92f1cfa91006039"
+        },
+        {
+          "delay": 9,
+          "distance": 161,
+          "flag": 0,
+          "steps": 26,
+          "trace": "2021c91fefc3f3e9f21984e0f4eaa55ab6df84171d8a47a57164ed23fc13751e"
+        },
+        {
+          "delay": 12,
+          "distance": 155,
+          "flag": 0,
+          "steps": 29,
+          "trace": "650c4206bcd9f9ca27dd04f92521641dab9939dbe848b4fe58399dc62859f18b"
+        },
+        {
+          "delay": 15,
+          "distance": 149,
+          "flag": 0,
+          "steps": 31,
+          "trace": "161c350116a23fd578571945a5483a94eccc277d5d1b939b1b0597eb9133aea3"
+        },
+        {
+          "delay": 18,
+          "distance": 143,
+          "flag": 0,
+          "steps": 34,
+          "trace": "6e477ef29f86c071d1a14d7730527a7707a4c7bb16caf2dc427ff985a83fa837"
+        },
+        {
+          "delay": 21,
+          "distance": 137,
+          "flag": 0,
+          "steps": 36,
+          "trace": "77c5525456aa67530b59913fe4aaabb45d5ac80013944710c41fbd313e5bb6d3"
+        },
+        {
+          "delay": 24,
+          "distance": 131,
+          "flag": 0,
+          "steps": 39,
+          "trace": "636ffd5e0e61bd296989828101ccce4d6db7b3facd13746846021427ef39acf3"
+        },
+        {
+          "delay": 27,
+          "distance": 119,
+          "flag": 0,
+          "steps": 41,
+          "trace": "af0050c301e04670c0cb134ef158fff5328b0ce806a46b06c92c8e2efa043908"
+        },
+        {
+          "delay": 30,
+          "distance": 113,
+          "flag": 0,
+          "steps": 43,
+          "trace": "c158bcf20d958d627e23ab7ca0b509d6a8dd414046b8e4336dd80a7f7ca60e1c"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 178,
+          "flag": 0,
+          "steps": 24,
+          "trace": "a06987104ddcf46162c0f4b050d7ae2a0d74ce9d5a563ab7dfb602ea6e3d0a32"
+        },
+        {
+          "delay": 3,
+          "distance": 172,
+          "flag": 0,
+          "steps": 27,
+          "trace": "993b96e2c0e5736c4910737a133051b02856b4a57ce0b386d2a972bd66273223"
+        },
+        {
+          "delay": 6,
+          "distance": 297,
+          "flag": 0,
+          "steps": 41,
+          "trace": "bc3e743ab34f9252219df0177585f7bf706f60a4ab6a3fb73d66e57e3c23dfe8"
+        },
+        {
+          "delay": 9,
+          "distance": 297,
+          "flag": 0,
+          "steps": 44,
+          "trace": "5aadfc448a0dea7c7c373938917e641026dc4cbbfa0784cb3deb900500b26f27"
+        },
+        {
+          "delay": 12,
+          "distance": 297,
+          "flag": 0,
+          "steps": 47,
+          "trace": "79ec1e36b03d89d8824052a1e96b54fcffa7d2df104018deb36bf056453329ab"
+        },
+        {
+          "delay": 15,
+          "distance": 297,
+          "flag": 0,
+          "steps": 50,
+          "trace": "a528a1b0431745469aeb47a6d1374797160c880e5a5b916e6682e9e055e0f085"
+        },
+        {
+          "delay": 18,
+          "distance": 298,
+          "flag": 0,
+          "steps": 52,
+          "trace": "a10f84827ced4929637921034e2f9e548a0e54cdc949f04dcede058fa649fed8"
+        },
+        {
+          "delay": 21,
+          "distance": 298,
+          "flag": 0,
+          "steps": 55,
+          "trace": "b290b973a4f4a2b431a1cfc0281186ab2935b74aab31190737a9384e18c0f7a2"
+        },
+        {
+          "delay": 24,
+          "distance": 298,
+          "flag": 0,
+          "steps": 58,
+          "trace": "121c41624d6546540fe2ad83c999f73c88eca95d665e597f5b4027f3be00cfc0"
+        },
+        {
+          "delay": 27,
+          "distance": 298,
+          "flag": 0,
+          "steps": 61,
+          "trace": "b2e5350463040d8f81ba3c8fa68b5956535441943784f838917ca92946a2f020"
+        },
+        {
+          "delay": 30,
+          "distance": 298,
+          "flag": 0,
+          "steps": 64,
+          "trace": "9e5fd106c4f538f61d571a48988a050a3fc7b9e532dff6a3938d24cc291c75b7"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1302,
+    "cap": 25000,
+    "steps_used": 24442,
+    "method": "rvs",
+    "shards": [
+      "1302/single_1-1.npz",
+      "1302/single_1-2.npz",
+      "1302/single_2-1.npz",
+      "1302/single_4-1.npz",
+      "1302/single_5-1.npz"
+    ],
+    "model_sha256": "43dfe6e35696dec3c648838e72d4ef01590ffce66fd62829ab55a56f899d5de7",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 179,
+          "flag": 0,
+          "steps": 19,
+          "trace": "d7c3123de0a15529092be689e889f6d655c94d556b8b524bfa297deca8109e31"
+        },
+        {
+          "delay": 3,
+          "distance": 173,
+          "flag": 0,
+          "steps": 21,
+          "trace": "98f88d00260a8c50cc1163effd1e05a4c2f8e90cc4a3a5e1c8ef4283d5dfcca6"
+        },
+        {
+          "delay": 6,
+          "distance": 167,
+          "flag": 0,
+          "steps": 24,
+          "trace": "dba6492b2b0a76fc3b7e46760fe206bd35df0d1df078a5e9733b293eae001c78"
+        },
+        {
+          "delay": 9,
+          "distance": 161,
+          "flag": 0,
+          "steps": 26,
+          "trace": "234dc872a9580742080a2572019dfdf415ef114d1fef5d24be1a862f4f1469d6"
+        },
+        {
+          "delay": 12,
+          "distance": 155,
+          "flag": 0,
+          "steps": 29,
+          "trace": "51f4b7ebf4de34be1edcb667dabd077245da64cc8f9b5c58ff3bb4f39a89dd50"
+        },
+        {
+          "delay": 15,
+          "distance": 149,
+          "flag": 0,
+          "steps": 31,
+          "trace": "f4f635dae58f681cb59ce3bc22daea1cfb0fcd8d3afff75b7ee3e1b2959b6247"
+        },
+        {
+          "delay": 18,
+          "distance": 143,
+          "flag": 0,
+          "steps": 34,
+          "trace": "1b2d270555182ddd233eb1889e7e6ca2f4df1bbb62a5d533fff413833763c4ab"
+        },
+        {
+          "delay": 21,
+          "distance": 137,
+          "flag": 0,
+          "steps": 36,
+          "trace": "58810add8c8e6a325859607dc7d2af8ce3ed43ee298a6eb288a9eb183d2ad536"
+        },
+        {
+          "delay": 24,
+          "distance": 316,
+          "flag": 0,
+          "steps": 55,
+          "trace": "3d1c186cd2c62ebe7b20fd9171bcab3b4b52a82960cc63a206019e5fac068d76"
+        },
+        {
+          "delay": 27,
+          "distance": 316,
+          "flag": 0,
+          "steps": 58,
+          "trace": "100de3bafb137eb27eb838ec888e05e8b7dae31260079264635b3645597bf035"
+        },
+        {
+          "delay": 30,
+          "distance": 321,
+          "flag": 0,
+          "steps": 61,
+          "trace": "07c261e9ca073c5131667b6afe7236fae768a542828e4432ba2b96080f5adff8"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "b287026d218445ad115d6c01337e6d448feed8689cfd7917b50a0d3231d3154b"
+        },
+        {
+          "delay": 3,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "9d02304660ff468020173a98e516b17ed20de669b1289e44944175389ec6aa62"
+        },
+        {
+          "delay": 6,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "eb6da5ca76c9f0914b4a752534570ccd8bdde848f24ee390d8e0effb9b028911"
+        },
+        {
+          "delay": 9,
+          "distance": 520,
+          "flag": 0,
+          "steps": 74,
+          "trace": "071c15326f153a73ccd4229570c5320d2c68f50c59d1b686bdbb3f5b77cba718"
+        },
+        {
+          "delay": 12,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "62a99e6dcee4b296715e3edfe106301d78450d80455cfe51ccb94e4c5e0e79ea"
+        },
+        {
+          "delay": 15,
+          "distance": 406,
+          "flag": 0,
+          "steps": 69,
+          "trace": "5c456b712178f9d983da10737f4a48e5eab0a3c25c8a570ac58d6c33f339756f"
+        },
+        {
+          "delay": 18,
+          "distance": 406,
+          "flag": 0,
+          "steps": 72,
+          "trace": "85901cb8d518096ef6f52dcd2d20940e57becf0a62fd9c1eee452e52eaaa46e1"
+        },
+        {
+          "delay": 21,
+          "distance": 287,
+          "flag": 0,
+          "steps": 63,
+          "trace": "263737f7c5ffe22fe4662bda8da606ae5528441cc5f9b98947aca18cdd7c5e16"
+        },
+        {
+          "delay": 24,
+          "distance": 290,
+          "flag": 0,
+          "steps": 67,
+          "trace": "955b7f7a9a372d4848ef33796167e15c2ccb035f3c1218d2d9eb3d4e8b385e7c"
+        },
+        {
+          "delay": 27,
+          "distance": 406,
+          "flag": 0,
+          "steps": 81,
+          "trace": "9afc7e7c9d6a2fac97793065e34a459f0dd9adb4f85b11c10b81ff91b2a49a54"
+        },
+        {
+          "delay": 30,
+          "distance": 406,
+          "flag": 0,
+          "steps": 84,
+          "trace": "b9b3e63f08d61643c71919d6578d507bd8554ab60a53fdb725e4023531b7fade"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1302,
+    "cap": 25000,
+    "steps_used": 24442,
+    "method": "double_q",
+    "shards": [
+      "1302/single_1-1.npz",
+      "1302/single_1-2.npz",
+      "1302/single_2-1.npz",
+      "1302/single_4-1.npz",
+      "1302/single_5-1.npz"
+    ],
+    "model_sha256": "47e0ea6a395e8dfca45b50db9b93479eb956f53172caebf648656139c87175b8",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 616,
+          "flag": 0,
+          "steps": 70,
+          "trace": "131898ed6cbaf45e8002d7f1b38f2776e1eab2b34657423b09da27badb1938d3"
+        },
+        {
+          "delay": 3,
+          "distance": 457,
+          "flag": 0,
+          "steps": 59,
+          "trace": "078f88fa9858a4956589fab7f9ba0660621a43ac5b10e55ce5a09605fe8c99fc"
+        },
+        {
+          "delay": 6,
+          "distance": 455,
+          "flag": 0,
+          "steps": 65,
+          "trace": "89284eb550ce40870f295fa96a775a4807499df114c7085f9704ccf1c6180797"
+        },
+        {
+          "delay": 9,
+          "distance": 619,
+          "flag": 0,
+          "steps": 79,
+          "trace": "f36ed5361eb98b94de58bc17c28d8804644191eb65be7b3505fd25d9e24eb639"
+        },
+        {
+          "delay": 12,
+          "distance": 1262,
+          "flag": 0,
+          "steps": 184,
+          "trace": "7816f160388acb18024b21ec0733112fd4e2c08be890db237e8cafc08ea4ae48"
+        },
+        {
+          "delay": 15,
+          "distance": 1212,
+          "flag": 0,
+          "steps": 151,
+          "trace": "29e0b1537f5b97da3a2f5c1999a350dded724b79bafee0de79ddddd5c58dd167"
+        },
+        {
+          "delay": 18,
+          "distance": 456,
+          "flag": 0,
+          "steps": 74,
+          "trace": "ce36e1af879dbcdf8223b74a839e0b9bda1552f98dc746e7b316bbc9098c1069"
+        },
+        {
+          "delay": 21,
+          "distance": 619,
+          "flag": 0,
+          "steps": 91,
+          "trace": "ad19fae05c2e95fe1d85cb70bb0f6a4091e98bc59ad04fbb1d5b7a4389c9d61e"
+        },
+        {
+          "delay": 24,
+          "distance": 97,
+          "flag": 0,
+          "steps": 50,
+          "trace": "eff5f8b383a27855a5f2ec9c03e1f7ae508cf8ad905351eef54bebf133064205"
+        },
+        {
+          "delay": 27,
+          "distance": 91,
+          "flag": 0,
+          "steps": 52,
+          "trace": "3cb38f4425d73c729e8d8c71ca92b930bbfc76669745c9f16d5cc04307bb94e9"
+        },
+        {
+          "delay": 30,
+          "distance": 619,
+          "flag": 0,
+          "steps": 99,
+          "trace": "e7e82ee8270b0c1d7481b45914c1a8a1c351ecf3ec354e12379b648619adcd5a"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 507,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "fed02b405fe6ece1cc624d0befa301ee2e09b385acc55bcb84f64c148f5fc39f"
+        },
+        {
+          "delay": 3,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "9e05c8af4854b4fa938cdc2cd0df995d0cf8456f685dc34c45a11d59576ba6ff"
+        },
+        {
+          "delay": 6,
+          "distance": 507,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "4ac1c007e42a0463f7405a7b1a864201cab4e237de2689b274de0a950d97d3f8"
+        },
+        {
+          "delay": 9,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "613987362f63008e03768ed28e41a864c360b98ba704a9199249648712de087b"
+        },
+        {
+          "delay": 12,
+          "distance": 414,
+          "flag": 0,
+          "steps": 65,
+          "trace": "06015db52b304373208340d9b5f88af92105bdd8822a45a71fdb45df3569e736"
+        },
+        {
+          "delay": 15,
+          "distance": 408,
+          "flag": 0,
+          "steps": 67,
+          "trace": "06cdcb9b83d24c259c5f7fe63c8d0c2c93c7071f87c2fcf8f02acd4fd4d4baef"
+        },
+        {
+          "delay": 18,
+          "distance": 408,
+          "flag": 0,
+          "steps": 70,
+          "trace": "a9798b3596a52a14617f119b2b7883914fbd356c2e036997cfb1a5f7f82fb685"
+        },
+        {
+          "delay": 21,
+          "distance": 287,
+          "flag": 0,
+          "steps": 63,
+          "trace": "f5a466972abd40cd641845d3fe308608dc307330b9f2132aef5d80ff46c392fe"
+        },
+        {
+          "delay": 24,
+          "distance": 290,
+          "flag": 0,
+          "steps": 67,
+          "trace": "992a2d95b80a6901da5e5769eeb2c24b485bd66484956f932c9238051c5791a2"
+        },
+        {
+          "delay": 27,
+          "distance": 408,
+          "flag": 0,
+          "steps": 79,
+          "trace": "23fc46f9972abf0467ecb1b2c4f55c3d2bb911715eb77af8b89b1172c1ba0725"
+        },
+        {
+          "delay": 30,
+          "distance": 408,
+          "flag": 0,
+          "steps": 82,
+          "trace": "a2f86b90a240b47d3083893753376d5ad9c632a6e92653dccd7ad63f166cde5d"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1302,
+    "cap": 50000,
+    "steps_used": 48333,
+    "method": "rvs",
+    "shards": [
+      "1302/single_1-1.npz",
+      "1302/single_1-2.npz",
+      "1302/single_2-1.npz",
+      "1302/single_4-1.npz",
+      "1302/single_5-1.npz",
+      "1302/game_1-1.npz"
+    ],
+    "model_sha256": "2117d022e443b55449952dfce5d35b0c091a13a26abb4b7be08401d81bc9f822",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 313,
+          "flag": 0,
+          "steps": 40,
+          "trace": "d0d7f388fc464440d72e7c3ed32668607a867604b50b38311479552668737bdf"
+        },
+        {
+          "delay": 3,
+          "distance": 452,
+          "flag": 0,
+          "steps": 57,
+          "trace": "5fd7ef33e8e451639ea709fdc3d9eb553d949afd584b74f6165cedc24bb3be5d"
+        },
+        {
+          "delay": 6,
+          "distance": 452,
+          "flag": 0,
+          "steps": 60,
+          "trace": "7d8e77907261f4f55cdde3b88861397f4e93b47a57d7e5c23544b13cb3394ec7"
+        },
+        {
+          "delay": 9,
+          "distance": 312,
+          "flag": 0,
+          "steps": 49,
+          "trace": "bc351ed48591fb02143ddd3451810abb1a4c1d0b3f7c08a56d3202e40e3060ca"
+        },
+        {
+          "delay": 12,
+          "distance": 313,
+          "flag": 0,
+          "steps": 52,
+          "trace": "e8414ecd06362cc18ff62719939432f761ba19af891c8803317dcb31f5a47783"
+        },
+        {
+          "delay": 15,
+          "distance": 461,
+          "flag": 0,
+          "steps": 67,
+          "trace": "d8fa516d3a04f32d467a0ec5f5e6951ffd03f7f4f6f0b56d660e00781db96289"
+        },
+        {
+          "delay": 18,
+          "distance": 976,
+          "flag": 0,
+          "steps": 128,
+          "trace": "45ff925782860d23ce136555fa3314e9145da4edb406573e030a43a7ae753464"
+        },
+        {
+          "delay": 21,
+          "distance": 618,
+          "flag": 0,
+          "steps": 89,
+          "trace": "77039ddd0e9f18e0e2b3cb81afa60b5910c224a2e4d1472373e1f75b5c3b5535"
+        },
+        {
+          "delay": 24,
+          "distance": 312,
+          "flag": 0,
+          "steps": 64,
+          "trace": "8fb5cb98e7d1754acf2e9482efd1be3f04ff67a6105585eef8c8e49656d0b59c"
+        },
+        {
+          "delay": 27,
+          "distance": 976,
+          "flag": 0,
+          "steps": 137,
+          "trace": "e5fe9c969b586641a18e06c0f5d5258a66cad6a5c145af636be3f32776319517"
+        },
+        {
+          "delay": 30,
+          "distance": 976,
+          "flag": 0,
+          "steps": 140,
+          "trace": "236fa30ea4ef75097ad0909243b23d8d054ec0ff2649f9af84a105ed7ced25d0"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "b287026d218445ad115d6c01337e6d448feed8689cfd7917b50a0d3231d3154b"
+        },
+        {
+          "delay": 3,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "9d02304660ff468020173a98e516b17ed20de669b1289e44944175389ec6aa62"
+        },
+        {
+          "delay": 6,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "eb6da5ca76c9f0914b4a752534570ccd8bdde848f24ee390d8e0effb9b028911"
+        },
+        {
+          "delay": 9,
+          "distance": 520,
+          "flag": 0,
+          "steps": 74,
+          "trace": "071c15326f153a73ccd4229570c5320d2c68f50c59d1b686bdbb3f5b77cba718"
+        },
+        {
+          "delay": 12,
+          "distance": 530,
+          "flag": 0,
+          "steps": 84,
+          "trace": "14ee7a32f037d8826fee29194b4b19d4ae8e14a3f286c0502a2a07beea5f938a"
+        },
+        {
+          "delay": 15,
+          "distance": 406,
+          "flag": 0,
+          "steps": 69,
+          "trace": "5c456b712178f9d983da10737f4a48e5eab0a3c25c8a570ac58d6c33f339756f"
+        },
+        {
+          "delay": 18,
+          "distance": 406,
+          "flag": 0,
+          "steps": 72,
+          "trace": "85901cb8d518096ef6f52dcd2d20940e57becf0a62fd9c1eee452e52eaaa46e1"
+        },
+        {
+          "delay": 21,
+          "distance": 287,
+          "flag": 0,
+          "steps": 63,
+          "trace": "263737f7c5ffe22fe4662bda8da606ae5528441cc5f9b98947aca18cdd7c5e16"
+        },
+        {
+          "delay": 24,
+          "distance": 290,
+          "flag": 0,
+          "steps": 67,
+          "trace": "955b7f7a9a372d4848ef33796167e15c2ccb035f3c1218d2d9eb3d4e8b385e7c"
+        },
+        {
+          "delay": 27,
+          "distance": 406,
+          "flag": 0,
+          "steps": 81,
+          "trace": "9afc7e7c9d6a2fac97793065e34a459f0dd9adb4f85b11c10b81ff91b2a49a54"
+        },
+        {
+          "delay": 30,
+          "distance": 406,
+          "flag": 0,
+          "steps": 84,
+          "trace": "b9b3e63f08d61643c71919d6578d507bd8554ab60a53fdb725e4023531b7fade"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1302,
+    "cap": 50000,
+    "steps_used": 48333,
+    "method": "double_q",
+    "shards": [
+      "1302/single_1-1.npz",
+      "1302/single_1-2.npz",
+      "1302/single_2-1.npz",
+      "1302/single_4-1.npz",
+      "1302/single_5-1.npz",
+      "1302/game_1-1.npz"
+    ],
+    "model_sha256": "92cfc2cfa7b71f74398a77e3ed84a43f7d82b881f9f4b64e06200781fc3b5f79",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 313,
+          "flag": 0,
+          "steps": 40,
+          "trace": "d0d7f388fc464440d72e7c3ed32668607a867604b50b38311479552668737bdf"
+        },
+        {
+          "delay": 3,
+          "distance": 456,
+          "flag": 0,
+          "steps": 55,
+          "trace": "5df1592b72aaad8e1ebdedebe4398b64accad3fcd323d3e94d4e35083782de32"
+        },
+        {
+          "delay": 6,
+          "distance": 459,
+          "flag": 0,
+          "steps": 59,
+          "trace": "4de6c87e3cbc0fc02de9b213b3b0bc9cca3a276f73c9286cd78cd9d3e8aa70e7"
+        },
+        {
+          "delay": 9,
+          "distance": 312,
+          "flag": 0,
+          "steps": 49,
+          "trace": "2e270502d410d99f1fdda3a9fe3479c33721285ad131137238ead9684f647ec6"
+        },
+        {
+          "delay": 12,
+          "distance": 313,
+          "flag": 0,
+          "steps": 52,
+          "trace": "e8414ecd06362cc18ff62719939432f761ba19af891c8803317dcb31f5a47783"
+        },
+        {
+          "delay": 15,
+          "distance": 317,
+          "flag": 0,
+          "steps": 55,
+          "trace": "efac1e15b01599fd750c8e8059df61b950a1c92f85c86299c35b9d0960fb7c38"
+        },
+        {
+          "delay": 18,
+          "distance": 313,
+          "flag": 0,
+          "steps": 58,
+          "trace": "9972428300255970a797baf95b692a14f326fea71a6df517d70d9045ebc2d59e"
+        },
+        {
+          "delay": 21,
+          "distance": 353,
+          "flag": 0,
+          "steps": 64,
+          "trace": "1d923c72a15d9fb30e3bd38d2bec946ebf8e3d24f41cf250424ea231714b2235"
+        },
+        {
+          "delay": 24,
+          "distance": 312,
+          "flag": 0,
+          "steps": 64,
+          "trace": "119a80f26c9e54867c51a73c17bb967a2486832e934b00d61cecc7a5af789341"
+        },
+        {
+          "delay": 27,
+          "distance": 1070,
+          "flag": 0,
+          "steps": 155,
+          "trace": "d7ef5223073afd32b80f6910e458aa8ffffc032aa9d8ba7ac5e67fe4c9f3978e"
+        },
+        {
+          "delay": 30,
+          "distance": 1210,
+          "flag": 0,
+          "steps": 178,
+          "trace": "5ff6d0c9a86d422cbae171acd02ab52d65f24a21e09b219b46cab6d4c62004a2"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 507,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "fed02b405fe6ece1cc624d0befa301ee2e09b385acc55bcb84f64c148f5fc39f"
+        },
+        {
+          "delay": 3,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "9e05c8af4854b4fa938cdc2cd0df995d0cf8456f685dc34c45a11d59576ba6ff"
+        },
+        {
+          "delay": 6,
+          "distance": 507,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "4ac1c007e42a0463f7405a7b1a864201cab4e237de2689b274de0a950d97d3f8"
+        },
+        {
+          "delay": 9,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "613987362f63008e03768ed28e41a864c360b98ba704a9199249648712de087b"
+        },
+        {
+          "delay": 12,
+          "distance": 414,
+          "flag": 0,
+          "steps": 65,
+          "trace": "06015db52b304373208340d9b5f88af92105bdd8822a45a71fdb45df3569e736"
+        },
+        {
+          "delay": 15,
+          "distance": 408,
+          "flag": 0,
+          "steps": 67,
+          "trace": "06cdcb9b83d24c259c5f7fe63c8d0c2c93c7071f87c2fcf8f02acd4fd4d4baef"
+        },
+        {
+          "delay": 18,
+          "distance": 408,
+          "flag": 0,
+          "steps": 70,
+          "trace": "a9798b3596a52a14617f119b2b7883914fbd356c2e036997cfb1a5f7f82fb685"
+        },
+        {
+          "delay": 21,
+          "distance": 287,
+          "flag": 0,
+          "steps": 63,
+          "trace": "f5a466972abd40cd641845d3fe308608dc307330b9f2132aef5d80ff46c392fe"
+        },
+        {
+          "delay": 24,
+          "distance": 290,
+          "flag": 0,
+          "steps": 67,
+          "trace": "992a2d95b80a6901da5e5769eeb2c24b485bd66484956f932c9238051c5791a2"
+        },
+        {
+          "delay": 27,
+          "distance": 408,
+          "flag": 0,
+          "steps": 79,
+          "trace": "23fc46f9972abf0467ecb1b2c4f55c3d2bb911715eb77af8b89b1172c1ba0725"
+        },
+        {
+          "delay": 30,
+          "distance": 408,
+          "flag": 0,
+          "steps": 82,
+          "trace": "a2f86b90a240b47d3083893753376d5ad9c632a6e92653dccd7ad63f166cde5d"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1303,
+    "cap": 4000,
+    "steps_used": 3950,
+    "method": "rvs",
+    "shards": [
+      "1303/single_1-1.npz"
+    ],
+    "model_sha256": "b1a711117eb78eb9123364f2a26aa14fe87eb109c04e049baddc3ac0faefbdce",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 172,
+          "flag": 0,
+          "steps": 22,
+          "trace": "232f1023420e080ac3a4ccec6b1049d80541018a9d408d9a46101c9bce8cbef4"
+        },
+        {
+          "delay": 3,
+          "distance": 166,
+          "flag": 0,
+          "steps": 24,
+          "trace": "a336f8e6a44329e216fc8af264668b35b6ac4015b522e587e1d53d0e2a3ed570"
+        },
+        {
+          "delay": 6,
+          "distance": 160,
+          "flag": 0,
+          "steps": 27,
+          "trace": "9acf77f5b245114e881dba854f54a9cf8f03e35b7423e0334ffef6ed5d420aef"
+        },
+        {
+          "delay": 9,
+          "distance": 154,
+          "flag": 0,
+          "steps": 29,
+          "trace": "d636119f0a17bc0816cbd22223b72fa986d935fc754f932ce85354b9158ba58c"
+        },
+        {
+          "delay": 12,
+          "distance": 148,
+          "flag": 0,
+          "steps": 32,
+          "trace": "3e7de77bd8235d39068e787df6c8620cd8e43372aebbcf552a794bd1f4e373c0"
+        },
+        {
+          "delay": 15,
+          "distance": 142,
+          "flag": 0,
+          "steps": 34,
+          "trace": "7f489ac5f618a3f409b8bb17d5b5107c4359eb3044bda804e9947d1b4edfc15b"
+        },
+        {
+          "delay": 18,
+          "distance": 136,
+          "flag": 0,
+          "steps": 37,
+          "trace": "3ba6b03e2408d3b9838ff8f6b19c6cae10c09b2616ff213c6b106ac4d550ff57"
+        },
+        {
+          "delay": 21,
+          "distance": 124,
+          "flag": 0,
+          "steps": 39,
+          "trace": "b40f5eab5bc5cee0957d5297ecfaccd8c76d40be7440d09159074d92e245d928"
+        },
+        {
+          "delay": 24,
+          "distance": 118,
+          "flag": 0,
+          "steps": 41,
+          "trace": "a3f970fc8bb83a1aaa95a58a26e1f94546dde8e3ab4589b6fdbe4ee201165865"
+        },
+        {
+          "delay": 27,
+          "distance": 112,
+          "flag": 0,
+          "steps": 44,
+          "trace": "e05f055ea353d8196cc8384386afd4ed925f4f2187fbcb73ace05de7d328df9b"
+        },
+        {
+          "delay": 30,
+          "distance": 106,
+          "flag": 0,
+          "steps": 46,
+          "trace": "75a72a642084ceb14908bbca8c8aa34a4dc8e34d1689186c86375e7e93ddebde"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 297,
+          "flag": 0,
+          "steps": 29,
+          "trace": "f1219764fc3e701c6a60938035887fe354b73051e408702177196264039fa12e"
+        },
+        {
+          "delay": 3,
+          "distance": 297,
+          "flag": 0,
+          "steps": 32,
+          "trace": "5442156c081ff546d764e7ec897258c64ef3acdba1340a84a9f42f3182c2342c"
+        },
+        {
+          "delay": 6,
+          "distance": 297,
+          "flag": 0,
+          "steps": 35,
+          "trace": "fbc8fa3b05084ffb175077c5ea2e7c41dbc98fffa8e9b728f3c103a6be8994df"
+        },
+        {
+          "delay": 9,
+          "distance": 297,
+          "flag": 0,
+          "steps": 38,
+          "trace": "bb01baf7d26138ce798feb2cc13f9eab50af481c7974d45702efdd92fb4d0dfb"
+        },
+        {
+          "delay": 12,
+          "distance": 297,
+          "flag": 0,
+          "steps": 41,
+          "trace": "a31520c378aa8a79d2b5922cf5853bb12d1b80171090954f241b436cd5485571"
+        },
+        {
+          "delay": 15,
+          "distance": 297,
+          "flag": 0,
+          "steps": 44,
+          "trace": "4cbcf96998983164f5e64b3df3eef2a6a8b09fe4399cb7d096a1a9ee41ba5809"
+        },
+        {
+          "delay": 18,
+          "distance": 299,
+          "flag": 0,
+          "steps": 47,
+          "trace": "349414a90a6368459bc18015690dc9fd4bcbb064a3db6751f794472feb2def6e"
+        },
+        {
+          "delay": 21,
+          "distance": 298,
+          "flag": 0,
+          "steps": 50,
+          "trace": "a4db717f25e6d5033f7ec880d0053d64bb886ff8ef81a6dd00e0e29700a662e2"
+        },
+        {
+          "delay": 24,
+          "distance": 299,
+          "flag": 0,
+          "steps": 53,
+          "trace": "38e6cddb449cbf06474bcb932e11dd4d55ce03a253c645398905a8b0c48b9da5"
+        },
+        {
+          "delay": 27,
+          "distance": 297,
+          "flag": 0,
+          "steps": 56,
+          "trace": "d88b6f9e295ecebefbb42c49233f58ceb0558b3be596f3a8c5a015911c6620ec"
+        },
+        {
+          "delay": 30,
+          "distance": 297,
+          "flag": 0,
+          "steps": 59,
+          "trace": "0fe72942fdbd27cc5e7ae9dbdd541159ba7b9f979fe18426a867509d7f220899"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1303,
+    "cap": 4000,
+    "steps_used": 3950,
+    "method": "double_q",
+    "shards": [
+      "1303/single_1-1.npz"
+    ],
+    "model_sha256": "bd7d04b61fd2127740cc8d95676e4f184407da4755bf10c0c63b6b9771b81fcd",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 172,
+          "flag": 0,
+          "steps": 22,
+          "trace": "f1706e889460e1dac6ec8b5435ee00d490c4af6c9a444eecdb16bf3b047401fe"
+        },
+        {
+          "delay": 3,
+          "distance": 166,
+          "flag": 0,
+          "steps": 24,
+          "trace": "56f28c1d4661335f6f2e5a897cc4b9bd37b3bc2e614fdcabeb7b08c190c0aeb6"
+        },
+        {
+          "delay": 6,
+          "distance": 160,
+          "flag": 0,
+          "steps": 27,
+          "trace": "82d35dd4d47b6517aebba71463c634f938ffc33151ba2dada4c771d2badbbb45"
+        },
+        {
+          "delay": 9,
+          "distance": 154,
+          "flag": 0,
+          "steps": 29,
+          "trace": "f17d2683e69f128e51fdc1c5a3ce5f3ee9f39d7087a056a92b0f1f9951a75255"
+        },
+        {
+          "delay": 12,
+          "distance": 148,
+          "flag": 0,
+          "steps": 32,
+          "trace": "5d2b3fdc87c421700ad492f4cdb87547800a629f5e3d668c1741f4219f18e1e1"
+        },
+        {
+          "delay": 15,
+          "distance": 142,
+          "flag": 0,
+          "steps": 34,
+          "trace": "de4296b28d202f1702cbd0f281e839ea7c698e3b442faa5024aa0203b508200b"
+        },
+        {
+          "delay": 18,
+          "distance": 136,
+          "flag": 0,
+          "steps": 37,
+          "trace": "3bc4d7f0172fafe024ac547f6e1f567cb33bd75a37e73551448fe1144c370bbe"
+        },
+        {
+          "delay": 21,
+          "distance": 124,
+          "flag": 0,
+          "steps": 39,
+          "trace": "340d90b2d12342acfc2bc909b74e9f2d3033d9638432e3d037312b06964572ff"
+        },
+        {
+          "delay": 24,
+          "distance": 118,
+          "flag": 0,
+          "steps": 41,
+          "trace": "ed2c392264c9e19ac28f32097b45f2bb74c01a573f9428dde415cc1fb6053808"
+        },
+        {
+          "delay": 27,
+          "distance": 112,
+          "flag": 0,
+          "steps": 44,
+          "trace": "795099794f56413a3eeaf2e366897aa1171cef7657dbe7bf3df2101fe34f846a"
+        },
+        {
+          "delay": 30,
+          "distance": 106,
+          "flag": 0,
+          "steps": 46,
+          "trace": "75a72a642084ceb14908bbca8c8aa34a4dc8e34d1689186c86375e7e93ddebde"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 299,
+          "flag": 0,
+          "steps": 29,
+          "trace": "5de41d4d633720bb4e8dced13fb892764c3f7ff3a7db991ab4647c564da5499c"
+        },
+        {
+          "delay": 3,
+          "distance": 299,
+          "flag": 0,
+          "steps": 32,
+          "trace": "feeb6c0f15a46fd13628fcd78cfb21177242be2f36c88c92c0d2e926fddafb6c"
+        },
+        {
+          "delay": 6,
+          "distance": 299,
+          "flag": 0,
+          "steps": 35,
+          "trace": "0a0b5b7d9197177fd287011f516a35d901d989f0bb2472a938d48e15a0a617f2"
+        },
+        {
+          "delay": 9,
+          "distance": 299,
+          "flag": 0,
+          "steps": 38,
+          "trace": "c8e30b04cf37f34324a0831d4828dc1bbd1eed4f02c376d673d6a2930aa7aba6"
+        },
+        {
+          "delay": 12,
+          "distance": 299,
+          "flag": 0,
+          "steps": 41,
+          "trace": "c98a115412d83f9180fa6b377d73a6994620de6b9873ac6e0bb3bc820ae05b7d"
+        },
+        {
+          "delay": 15,
+          "distance": 299,
+          "flag": 0,
+          "steps": 44,
+          "trace": "107920602387e36a78f312775fad65987f6db40069e3225b195907545658eedd"
+        },
+        {
+          "delay": 18,
+          "distance": 299,
+          "flag": 0,
+          "steps": 47,
+          "trace": "07f960702b7103b5129a9f3f3897002fae0fe3e19e72fd73a0d3fbd3c5cf6b22"
+        },
+        {
+          "delay": 21,
+          "distance": 299,
+          "flag": 0,
+          "steps": 50,
+          "trace": "cdaa1004da38267f272b57fa4dafbc958c819c123744fc522b73f7325957fa34"
+        },
+        {
+          "delay": 24,
+          "distance": 299,
+          "flag": 0,
+          "steps": 53,
+          "trace": "27808981f8e52d911c8daf91dcf9782029872467b6693afba934cfa2c18ad31c"
+        },
+        {
+          "delay": 27,
+          "distance": 299,
+          "flag": 0,
+          "steps": 56,
+          "trace": "e4284acc0ed680d3535ae786c86f70cbaa4c884de06df14fab7115cc59e67a21"
+        },
+        {
+          "delay": 30,
+          "distance": 299,
+          "flag": 0,
+          "steps": 59,
+          "trace": "ba3d45ef606a4cae276a9c55d28f8b3bdcf8de5b3d890269d6ab6316417568a1"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1303,
+    "cap": 12000,
+    "steps_used": 11363,
+    "method": "rvs",
+    "shards": [
+      "1303/single_1-1.npz",
+      "1303/single_1-2.npz"
+    ],
+    "model_sha256": "0644799df177ab8b4edc830d7330a72071e8f3dcd28a5e52ccef729164beadc9",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 172,
+          "flag": 0,
+          "steps": 22,
+          "trace": "232f1023420e080ac3a4ccec6b1049d80541018a9d408d9a46101c9bce8cbef4"
+        },
+        {
+          "delay": 3,
+          "distance": 166,
+          "flag": 0,
+          "steps": 24,
+          "trace": "a336f8e6a44329e216fc8af264668b35b6ac4015b522e587e1d53d0e2a3ed570"
+        },
+        {
+          "delay": 6,
+          "distance": 160,
+          "flag": 0,
+          "steps": 27,
+          "trace": "9acf77f5b245114e881dba854f54a9cf8f03e35b7423e0334ffef6ed5d420aef"
+        },
+        {
+          "delay": 9,
+          "distance": 154,
+          "flag": 0,
+          "steps": 29,
+          "trace": "d636119f0a17bc0816cbd22223b72fa986d935fc754f932ce85354b9158ba58c"
+        },
+        {
+          "delay": 12,
+          "distance": 148,
+          "flag": 0,
+          "steps": 32,
+          "trace": "3e7de77bd8235d39068e787df6c8620cd8e43372aebbcf552a794bd1f4e373c0"
+        },
+        {
+          "delay": 15,
+          "distance": 142,
+          "flag": 0,
+          "steps": 34,
+          "trace": "7f489ac5f618a3f409b8bb17d5b5107c4359eb3044bda804e9947d1b4edfc15b"
+        },
+        {
+          "delay": 18,
+          "distance": 136,
+          "flag": 0,
+          "steps": 37,
+          "trace": "3ba6b03e2408d3b9838ff8f6b19c6cae10c09b2616ff213c6b106ac4d550ff57"
+        },
+        {
+          "delay": 21,
+          "distance": 124,
+          "flag": 0,
+          "steps": 39,
+          "trace": "b40f5eab5bc5cee0957d5297ecfaccd8c76d40be7440d09159074d92e245d928"
+        },
+        {
+          "delay": 24,
+          "distance": 118,
+          "flag": 0,
+          "steps": 41,
+          "trace": "a3f970fc8bb83a1aaa95a58a26e1f94546dde8e3ab4589b6fdbe4ee201165865"
+        },
+        {
+          "delay": 27,
+          "distance": 112,
+          "flag": 0,
+          "steps": 44,
+          "trace": "e05f055ea353d8196cc8384386afd4ed925f4f2187fbcb73ace05de7d328df9b"
+        },
+        {
+          "delay": 30,
+          "distance": 106,
+          "flag": 0,
+          "steps": 46,
+          "trace": "75a72a642084ceb14908bbca8c8aa34a4dc8e34d1689186c86375e7e93ddebde"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 297,
+          "flag": 0,
+          "steps": 29,
+          "trace": "b2fb13152b204e26f7feef64c9f68e3f3cd50a6cc43bf226346c2e191e8252ab"
+        },
+        {
+          "delay": 3,
+          "distance": 297,
+          "flag": 0,
+          "steps": 32,
+          "trace": "206264f399a0bc95a7be93efb30d219505e1ce765c9754f0acc611ac6c4069f4"
+        },
+        {
+          "delay": 6,
+          "distance": 297,
+          "flag": 0,
+          "steps": 35,
+          "trace": "b16e8281e2cc79cbdad02b9136faa8d04fabe1b8352cf88d56cce1600decd6fd"
+        },
+        {
+          "delay": 9,
+          "distance": 297,
+          "flag": 0,
+          "steps": 38,
+          "trace": "5880afff4dfee9be792543a762987c458ca78bc96f2e27c95698e946726d7830"
+        },
+        {
+          "delay": 12,
+          "distance": 297,
+          "flag": 0,
+          "steps": 41,
+          "trace": "4a5acf63908eb04cc89c97d3620b960b8c23553b914d09175dc676601570aa8e"
+        },
+        {
+          "delay": 15,
+          "distance": 297,
+          "flag": 0,
+          "steps": 44,
+          "trace": "d9404e241f414031dd518590b786ed4892b1e6330965899657d95d8a291568b8"
+        },
+        {
+          "delay": 18,
+          "distance": 297,
+          "flag": 0,
+          "steps": 47,
+          "trace": "1189a6d06fe739c4cc23bc32259cd58b536a4d46c961ddda18f250ab0b269f32"
+        },
+        {
+          "delay": 21,
+          "distance": 297,
+          "flag": 0,
+          "steps": 50,
+          "trace": "1aef1e303d7822a96bf4f2c85a7695f11e1daed310ee0eba2b83563c121ac4ba"
+        },
+        {
+          "delay": 24,
+          "distance": 297,
+          "flag": 0,
+          "steps": 53,
+          "trace": "1609ca5b8aa2bcafcda1669c4bef78b03fd3179d0b89a68f4ef92b6abb4068e5"
+        },
+        {
+          "delay": 27,
+          "distance": 297,
+          "flag": 0,
+          "steps": 56,
+          "trace": "d5e6630c9f329dc1d86a05310fdbec979738c9799c384f113e011825b22bfc73"
+        },
+        {
+          "delay": 30,
+          "distance": 131,
+          "flag": 0,
+          "steps": 45,
+          "trace": "673e8fed3ebd0e1f5b4dbc1cae0fede2df844e59c8b0f6b9f08c892d06dd4e7f"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1303,
+    "cap": 12000,
+    "steps_used": 11363,
+    "method": "double_q",
+    "shards": [
+      "1303/single_1-1.npz",
+      "1303/single_1-2.npz"
+    ],
+    "model_sha256": "374971aeb474fb7c4492da5ed6966f7b2c3408e477b5c4425cb241034cc2640d",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 172,
+          "flag": 0,
+          "steps": 22,
+          "trace": "f1706e889460e1dac6ec8b5435ee00d490c4af6c9a444eecdb16bf3b047401fe"
+        },
+        {
+          "delay": 3,
+          "distance": 166,
+          "flag": 0,
+          "steps": 24,
+          "trace": "56f28c1d4661335f6f2e5a897cc4b9bd37b3bc2e614fdcabeb7b08c190c0aeb6"
+        },
+        {
+          "delay": 6,
+          "distance": 160,
+          "flag": 0,
+          "steps": 27,
+          "trace": "82d35dd4d47b6517aebba71463c634f938ffc33151ba2dada4c771d2badbbb45"
+        },
+        {
+          "delay": 9,
+          "distance": 154,
+          "flag": 0,
+          "steps": 29,
+          "trace": "f17d2683e69f128e51fdc1c5a3ce5f3ee9f39d7087a056a92b0f1f9951a75255"
+        },
+        {
+          "delay": 12,
+          "distance": 148,
+          "flag": 0,
+          "steps": 32,
+          "trace": "5d2b3fdc87c421700ad492f4cdb87547800a629f5e3d668c1741f4219f18e1e1"
+        },
+        {
+          "delay": 15,
+          "distance": 142,
+          "flag": 0,
+          "steps": 34,
+          "trace": "de4296b28d202f1702cbd0f281e839ea7c698e3b442faa5024aa0203b508200b"
+        },
+        {
+          "delay": 18,
+          "distance": 136,
+          "flag": 0,
+          "steps": 37,
+          "trace": "3bc4d7f0172fafe024ac547f6e1f567cb33bd75a37e73551448fe1144c370bbe"
+        },
+        {
+          "delay": 21,
+          "distance": 124,
+          "flag": 0,
+          "steps": 39,
+          "trace": "340d90b2d12342acfc2bc909b74e9f2d3033d9638432e3d037312b06964572ff"
+        },
+        {
+          "delay": 24,
+          "distance": 118,
+          "flag": 0,
+          "steps": 41,
+          "trace": "ed2c392264c9e19ac28f32097b45f2bb74c01a573f9428dde415cc1fb6053808"
+        },
+        {
+          "delay": 27,
+          "distance": 112,
+          "flag": 0,
+          "steps": 44,
+          "trace": "795099794f56413a3eeaf2e366897aa1171cef7657dbe7bf3df2101fe34f846a"
+        },
+        {
+          "delay": 30,
+          "distance": 106,
+          "flag": 0,
+          "steps": 46,
+          "trace": "75a72a642084ceb14908bbca8c8aa34a4dc8e34d1689186c86375e7e93ddebde"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 299,
+          "flag": 0,
+          "steps": 29,
+          "trace": "7096ee1e60090213cd7a93bb90893c3fd78c3a9b751e67b58287620a9e7e6e1d"
+        },
+        {
+          "delay": 3,
+          "distance": 299,
+          "flag": 0,
+          "steps": 32,
+          "trace": "2c815054733a3276c091102dad925f17961e1dc957bfb51395ba249bcfe33130"
+        },
+        {
+          "delay": 6,
+          "distance": 299,
+          "flag": 0,
+          "steps": 35,
+          "trace": "7961e9e8b35f58008ae73bff3353e8c15c1d081f61de2dcbd1e233024d404804"
+        },
+        {
+          "delay": 9,
+          "distance": 299,
+          "flag": 0,
+          "steps": 38,
+          "trace": "df8e8f38166b85a3cd548013324368e37b6737eb7e044e34ada1acb891f39b27"
+        },
+        {
+          "delay": 12,
+          "distance": 299,
+          "flag": 0,
+          "steps": 41,
+          "trace": "0d9a8028750f7c72b747ae144863e4e4aab0b613591c12448ef94c87d57350ec"
+        },
+        {
+          "delay": 15,
+          "distance": 299,
+          "flag": 0,
+          "steps": 44,
+          "trace": "a92248183f2328d9b640927991e57ffd8978ecb644f87e6cd2598b77b6fe9234"
+        },
+        {
+          "delay": 18,
+          "distance": 299,
+          "flag": 0,
+          "steps": 47,
+          "trace": "a7a73dce43680d5ac69dcf37e96c8f7d6d68869cafff538d4ea67517022c3792"
+        },
+        {
+          "delay": 21,
+          "distance": 299,
+          "flag": 0,
+          "steps": 50,
+          "trace": "70f540b05a01d4e384e616168308d6d3a1da46b7e392af3e0353893019028915"
+        },
+        {
+          "delay": 24,
+          "distance": 299,
+          "flag": 0,
+          "steps": 53,
+          "trace": "843e7d42c231f37685690cead675aa779ef4efb1dcc89034b114a145db492e83"
+        },
+        {
+          "delay": 27,
+          "distance": 299,
+          "flag": 0,
+          "steps": 56,
+          "trace": "8a902679800ca1ec72db2a5ec991d7095941786580e48af68265cb25f96a2737"
+        },
+        {
+          "delay": 30,
+          "distance": 131,
+          "flag": 0,
+          "steps": 45,
+          "trace": "673e8fed3ebd0e1f5b4dbc1cae0fede2df844e59c8b0f6b9f08c892d06dd4e7f"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1303,
+    "cap": 18000,
+    "steps_used": 16589,
+    "method": "rvs",
+    "shards": [
+      "1303/single_1-1.npz",
+      "1303/single_1-2.npz",
+      "1303/single_2-1.npz"
+    ],
+    "model_sha256": "a865c0eb92029c477f9b709defe3c6eda031f91302f6cdc74bbe8cf1d6c6b728",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 172,
+          "flag": 0,
+          "steps": 22,
+          "trace": "634f6f6ac145a1a91fcd970964ecde6b46d1859c07ad2766ab7b75489103d8e7"
+        },
+        {
+          "delay": 3,
+          "distance": 166,
+          "flag": 0,
+          "steps": 24,
+          "trace": "a336f8e6a44329e216fc8af264668b35b6ac4015b522e587e1d53d0e2a3ed570"
+        },
+        {
+          "delay": 6,
+          "distance": 160,
+          "flag": 0,
+          "steps": 27,
+          "trace": "9acf77f5b245114e881dba854f54a9cf8f03e35b7423e0334ffef6ed5d420aef"
+        },
+        {
+          "delay": 9,
+          "distance": 154,
+          "flag": 0,
+          "steps": 29,
+          "trace": "d636119f0a17bc0816cbd22223b72fa986d935fc754f932ce85354b9158ba58c"
+        },
+        {
+          "delay": 12,
+          "distance": 148,
+          "flag": 0,
+          "steps": 32,
+          "trace": "3e7de77bd8235d39068e787df6c8620cd8e43372aebbcf552a794bd1f4e373c0"
+        },
+        {
+          "delay": 15,
+          "distance": 142,
+          "flag": 0,
+          "steps": 34,
+          "trace": "7f489ac5f618a3f409b8bb17d5b5107c4359eb3044bda804e9947d1b4edfc15b"
+        },
+        {
+          "delay": 18,
+          "distance": 136,
+          "flag": 0,
+          "steps": 37,
+          "trace": "3ba6b03e2408d3b9838ff8f6b19c6cae10c09b2616ff213c6b106ac4d550ff57"
+        },
+        {
+          "delay": 21,
+          "distance": 124,
+          "flag": 0,
+          "steps": 39,
+          "trace": "b40f5eab5bc5cee0957d5297ecfaccd8c76d40be7440d09159074d92e245d928"
+        },
+        {
+          "delay": 24,
+          "distance": 118,
+          "flag": 0,
+          "steps": 41,
+          "trace": "a3f970fc8bb83a1aaa95a58a26e1f94546dde8e3ab4589b6fdbe4ee201165865"
+        },
+        {
+          "delay": 27,
+          "distance": 112,
+          "flag": 0,
+          "steps": 44,
+          "trace": "e05f055ea353d8196cc8384386afd4ed925f4f2187fbcb73ace05de7d328df9b"
+        },
+        {
+          "delay": 30,
+          "distance": 106,
+          "flag": 0,
+          "steps": 46,
+          "trace": "75a72a642084ceb14908bbca8c8aa34a4dc8e34d1689186c86375e7e93ddebde"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 456,
+          "flag": 0,
+          "steps": 47,
+          "trace": "17938a78dcfa731577599bdad2a267e71980bd18c34ee711d63239bf14b93e58"
+        },
+        {
+          "delay": 3,
+          "distance": 298,
+          "flag": 0,
+          "steps": 37,
+          "trace": "88d310a8c80868864fdd4291c325dfed3b96022b5edaaf76cb5420183addf85b"
+        },
+        {
+          "delay": 6,
+          "distance": 168,
+          "flag": 0,
+          "steps": 29,
+          "trace": "1434cbecd7af35764de39c6169490d930b1891178aadea6d2106301db236ad08"
+        },
+        {
+          "delay": 9,
+          "distance": 162,
+          "flag": 0,
+          "steps": 31,
+          "trace": "fa2a3385373f4cc9fe185b2b264019517c6433d12b12077a456265dc88cafa29"
+        },
+        {
+          "delay": 12,
+          "distance": 156,
+          "flag": 0,
+          "steps": 34,
+          "trace": "9337a273c0eda5bc417b1c3c65bb1a533bb4f3fe40d46477b94162b53f5f8984"
+        },
+        {
+          "delay": 15,
+          "distance": 150,
+          "flag": 0,
+          "steps": 36,
+          "trace": "306d344d589e03b300d244edaaf07a1bdbabf8fcaf83eb18e0acca95da2a2912"
+        },
+        {
+          "delay": 18,
+          "distance": 144,
+          "flag": 0,
+          "steps": 39,
+          "trace": "6b6e54841fac3015f33f63284ccd79b409fd2054a0b6628caf951f5ad45db089"
+        },
+        {
+          "delay": 21,
+          "distance": 138,
+          "flag": 0,
+          "steps": 41,
+          "trace": "1fabc3ca297374aca56e42965b78e0a9285da209cf5eb22af630e2c609fee699"
+        },
+        {
+          "delay": 24,
+          "distance": 132,
+          "flag": 0,
+          "steps": 44,
+          "trace": "25451523d52dc32d55189b0a12e1c08bd1f94bd9e09123c2e9e4bca3ff99c0fb"
+        },
+        {
+          "delay": 27,
+          "distance": 126,
+          "flag": 0,
+          "steps": 46,
+          "trace": "54028d561520cf78bcc5182b8728b5f648c66888977b07e93013d3a67076b671"
+        },
+        {
+          "delay": 30,
+          "distance": 120,
+          "flag": 0,
+          "steps": 49,
+          "trace": "5616669984e97adca584558b6e7446cf2c484878c1c3bd099a71a92a986c7269"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1303,
+    "cap": 18000,
+    "steps_used": 16589,
+    "method": "double_q",
+    "shards": [
+      "1303/single_1-1.npz",
+      "1303/single_1-2.npz",
+      "1303/single_2-1.npz"
+    ],
+    "model_sha256": "f4bc2efd9dfee4033df9a6ced45043e4bc7d6f8b1278d6f2b015fabc4305a544",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 172,
+          "flag": 0,
+          "steps": 22,
+          "trace": "f1706e889460e1dac6ec8b5435ee00d490c4af6c9a444eecdb16bf3b047401fe"
+        },
+        {
+          "delay": 3,
+          "distance": 166,
+          "flag": 0,
+          "steps": 24,
+          "trace": "56f28c1d4661335f6f2e5a897cc4b9bd37b3bc2e614fdcabeb7b08c190c0aeb6"
+        },
+        {
+          "delay": 6,
+          "distance": 160,
+          "flag": 0,
+          "steps": 27,
+          "trace": "82d35dd4d47b6517aebba71463c634f938ffc33151ba2dada4c771d2badbbb45"
+        },
+        {
+          "delay": 9,
+          "distance": 154,
+          "flag": 0,
+          "steps": 29,
+          "trace": "f17d2683e69f128e51fdc1c5a3ce5f3ee9f39d7087a056a92b0f1f9951a75255"
+        },
+        {
+          "delay": 12,
+          "distance": 148,
+          "flag": 0,
+          "steps": 32,
+          "trace": "5d2b3fdc87c421700ad492f4cdb87547800a629f5e3d668c1741f4219f18e1e1"
+        },
+        {
+          "delay": 15,
+          "distance": 142,
+          "flag": 0,
+          "steps": 34,
+          "trace": "de4296b28d202f1702cbd0f281e839ea7c698e3b442faa5024aa0203b508200b"
+        },
+        {
+          "delay": 18,
+          "distance": 136,
+          "flag": 0,
+          "steps": 37,
+          "trace": "3bc4d7f0172fafe024ac547f6e1f567cb33bd75a37e73551448fe1144c370bbe"
+        },
+        {
+          "delay": 21,
+          "distance": 124,
+          "flag": 0,
+          "steps": 39,
+          "trace": "340d90b2d12342acfc2bc909b74e9f2d3033d9638432e3d037312b06964572ff"
+        },
+        {
+          "delay": 24,
+          "distance": 118,
+          "flag": 0,
+          "steps": 41,
+          "trace": "ed2c392264c9e19ac28f32097b45f2bb74c01a573f9428dde415cc1fb6053808"
+        },
+        {
+          "delay": 27,
+          "distance": 112,
+          "flag": 0,
+          "steps": 44,
+          "trace": "795099794f56413a3eeaf2e366897aa1171cef7657dbe7bf3df2101fe34f846a"
+        },
+        {
+          "delay": 30,
+          "distance": 106,
+          "flag": 0,
+          "steps": 46,
+          "trace": "75a72a642084ceb14908bbca8c8aa34a4dc8e34d1689186c86375e7e93ddebde"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 300,
+          "flag": 0,
+          "steps": 34,
+          "trace": "d1620015a168d77b55da6f9d893fc7067ea04f6d35e4aa867d7dd8a6fa1d1fc1"
+        },
+        {
+          "delay": 3,
+          "distance": 300,
+          "flag": 0,
+          "steps": 37,
+          "trace": "1dc137a600c76d9102ab3a69734a1750dddb27a61d41012e19486fba5f3a45f4"
+        },
+        {
+          "delay": 6,
+          "distance": 168,
+          "flag": 0,
+          "steps": 29,
+          "trace": "1434cbecd7af35764de39c6169490d930b1891178aadea6d2106301db236ad08"
+        },
+        {
+          "delay": 9,
+          "distance": 162,
+          "flag": 0,
+          "steps": 31,
+          "trace": "fa2a3385373f4cc9fe185b2b264019517c6433d12b12077a456265dc88cafa29"
+        },
+        {
+          "delay": 12,
+          "distance": 156,
+          "flag": 0,
+          "steps": 34,
+          "trace": "9337a273c0eda5bc417b1c3c65bb1a533bb4f3fe40d46477b94162b53f5f8984"
+        },
+        {
+          "delay": 15,
+          "distance": 150,
+          "flag": 0,
+          "steps": 36,
+          "trace": "306d344d589e03b300d244edaaf07a1bdbabf8fcaf83eb18e0acca95da2a2912"
+        },
+        {
+          "delay": 18,
+          "distance": 144,
+          "flag": 0,
+          "steps": 39,
+          "trace": "6b6e54841fac3015f33f63284ccd79b409fd2054a0b6628caf951f5ad45db089"
+        },
+        {
+          "delay": 21,
+          "distance": 138,
+          "flag": 0,
+          "steps": 41,
+          "trace": "1fabc3ca297374aca56e42965b78e0a9285da209cf5eb22af630e2c609fee699"
+        },
+        {
+          "delay": 24,
+          "distance": 132,
+          "flag": 0,
+          "steps": 44,
+          "trace": "25451523d52dc32d55189b0a12e1c08bd1f94bd9e09123c2e9e4bca3ff99c0fb"
+        },
+        {
+          "delay": 27,
+          "distance": 126,
+          "flag": 0,
+          "steps": 46,
+          "trace": "54028d561520cf78bcc5182b8728b5f648c66888977b07e93013d3a67076b671"
+        },
+        {
+          "delay": 30,
+          "distance": 120,
+          "flag": 0,
+          "steps": 49,
+          "trace": "5616669984e97adca584558b6e7446cf2c484878c1c3bd099a71a92a986c7269"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1303,
+    "cap": 25000,
+    "steps_used": 23551,
+    "method": "rvs",
+    "shards": [
+      "1303/single_1-1.npz",
+      "1303/single_1-2.npz",
+      "1303/single_2-1.npz",
+      "1303/single_4-1.npz",
+      "1303/single_5-1.npz"
+    ],
+    "model_sha256": "35d875540339b589c4b4c8164ae472afb7e2e468787e5c5ebb53674b1635b5bc",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 169,
+          "flag": 0,
+          "steps": 21,
+          "trace": "506b16d4335a3e1e1b20f4dcab03f8b61773589225c307c4701bf6eefc2a8158"
+        },
+        {
+          "delay": 3,
+          "distance": 166,
+          "flag": 0,
+          "steps": 24,
+          "trace": "60e2633b47dd93492aae5eca669af281e193959a9105a7f6601a2c2aa1c0a47a"
+        },
+        {
+          "delay": 6,
+          "distance": 1210,
+          "flag": 0,
+          "steps": 215,
+          "trace": "e3e1087549e96e1b8ffbe939029f5fc7f4f9c98b985304b78c3e4e02540a0f09"
+        },
+        {
+          "delay": 9,
+          "distance": 730,
+          "flag": 0,
+          "steps": 167,
+          "trace": "6866297b8b7abc837d3c3c88ed2df4defb0225abda1b73cf6e77144412fa1107"
+        },
+        {
+          "delay": 12,
+          "distance": 615,
+          "flag": 0,
+          "steps": 73,
+          "trace": "52b7fe948b7b75466e8dfda06d7bac0e648d8cf5f2fd16fbed3834797fd605c7"
+        },
+        {
+          "delay": 15,
+          "distance": 326,
+          "flag": 0,
+          "steps": 53,
+          "trace": "015ebd2419b4a7695f428ecfb1582d56d27890e8a27c28b4e5783819a2ee14ea"
+        },
+        {
+          "delay": 18,
+          "distance": 620,
+          "flag": 0,
+          "steps": 83,
+          "trace": "8c749b81d2427b49585c08d79e7832be2844c0a6ca251854c4f9d9155d6c800f"
+        },
+        {
+          "delay": 21,
+          "distance": 326,
+          "flag": 0,
+          "steps": 59,
+          "trace": "676127fa9027d44b9af827d621a546830a29d88141e1685337b65d952d3c52f8"
+        },
+        {
+          "delay": 24,
+          "distance": 309,
+          "flag": 0,
+          "steps": 59,
+          "trace": "17e24042f6865e4f792a365fea402c16048b22540e280d636a01c8730ab60547"
+        },
+        {
+          "delay": 27,
+          "distance": 326,
+          "flag": 0,
+          "steps": 65,
+          "trace": "aa03b770ec1023e9f99f539294ec840d5dc20d6417c31960ee6189a93777bded"
+        },
+        {
+          "delay": 30,
+          "distance": 730,
+          "flag": 0,
+          "steps": 194,
+          "trace": "39af95dd445d11ce22a7fa68c6f6c0fa092bc71d7a7ae433350a27e094d12c9c"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 184,
+          "flag": 0,
+          "steps": 23,
+          "trace": "e0c8e5f8d98c302c66cfc2ae368e4dd0f69d26be8e0e28549bf66c13ef54f590"
+        },
+        {
+          "delay": 3,
+          "distance": 178,
+          "flag": 0,
+          "steps": 25,
+          "trace": "81e76f741590d90eadd4bead943b7bc6cdf1c50068503c63930b4ba1f27d5067"
+        },
+        {
+          "delay": 6,
+          "distance": 172,
+          "flag": 0,
+          "steps": 28,
+          "trace": "c08a3b3ad92134d51de199581ef4a008bf7a95211f700b25241bb319f951550c"
+        },
+        {
+          "delay": 9,
+          "distance": 166,
+          "flag": 0,
+          "steps": 30,
+          "trace": "30116e0489106ed625cf87fbed92e2bcb3db59f79ba60f654b2e2905fffb0511"
+        },
+        {
+          "delay": 12,
+          "distance": 160,
+          "flag": 0,
+          "steps": 33,
+          "trace": "102a63b5b7d20c4a4b2e57529e82029dcc353061d9b0896daa1d162148ddfd48"
+        },
+        {
+          "delay": 15,
+          "distance": 154,
+          "flag": 0,
+          "steps": 35,
+          "trace": "dcd1a6eedf069e42733853dd5d476a1dbb89c1ea43c0a9a0aa4913b43701ebba"
+        },
+        {
+          "delay": 18,
+          "distance": 148,
+          "flag": 0,
+          "steps": 38,
+          "trace": "01119e3e16bdc8712ee6af75c862187a657862fb3ac3d195741fc1714f6310eb"
+        },
+        {
+          "delay": 21,
+          "distance": 142,
+          "flag": 0,
+          "steps": 40,
+          "trace": "61be632dcbc2b7d5b5353899db91d84a25d205af4700eaa9a8f3a54c7f8e9121"
+        },
+        {
+          "delay": 24,
+          "distance": 136,
+          "flag": 0,
+          "steps": 43,
+          "trace": "afaa589be7c52d335c741363045b4e85e8a344b453f13a9b6c8f641e1ac3628d"
+        },
+        {
+          "delay": 27,
+          "distance": 130,
+          "flag": 0,
+          "steps": 45,
+          "trace": "d9a6e9f9b86337290a242f75a31a5e6023bf419dc19a1a0c2cd210db4291fe93"
+        },
+        {
+          "delay": 30,
+          "distance": 124,
+          "flag": 0,
+          "steps": 48,
+          "trace": "b9953d02b6952092b8870aff3ea391d8f1a9c287c02aaf289680e88940ae2a66"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1303,
+    "cap": 25000,
+    "steps_used": 23551,
+    "method": "double_q",
+    "shards": [
+      "1303/single_1-1.npz",
+      "1303/single_1-2.npz",
+      "1303/single_2-1.npz",
+      "1303/single_4-1.npz",
+      "1303/single_5-1.npz"
+    ],
+    "model_sha256": "a418f9e8010359baf8fff6308d4818aa0d5214d723af014604971f49895c787f",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 457,
+          "flag": 0,
+          "steps": 43,
+          "trace": "529c03e884cc970a4e482675f631ab13e4187ce9536f4b6e0ac8256837cf2beb"
+        },
+        {
+          "delay": 3,
+          "distance": 457,
+          "flag": 0,
+          "steps": 46,
+          "trace": "71aa53a0625550da7bab84c076318862c6693a711fa59461327822aed60711a5"
+        },
+        {
+          "delay": 6,
+          "distance": 311,
+          "flag": 0,
+          "steps": 37,
+          "trace": "c549966de17d2a927e1a2bb74934ddfa35ad2136e656f29f4cbec229f352be4c"
+        },
+        {
+          "delay": 9,
+          "distance": 730,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "fe099098b212fbdd897fab1d88391197b0ca5f3555427fde26903c34780553e7"
+        },
+        {
+          "delay": 12,
+          "distance": 454,
+          "flag": 0,
+          "steps": 59,
+          "trace": "8712c835de422febf11b3af094772cd9bf425ba00f847efe65b7dea617b0637c"
+        },
+        {
+          "delay": 15,
+          "distance": 977,
+          "flag": 0,
+          "steps": 136,
+          "trace": "40b532e950654c1053cd3ff45008371459da60ee80ff45dbc42fae6d6cc337fe"
+        },
+        {
+          "delay": 18,
+          "distance": 461,
+          "flag": 0,
+          "steps": 63,
+          "trace": "31f27dc616da8dc757ac12e339e445eebef8a5327a0b010b0a544e49e89945ce"
+        },
+        {
+          "delay": 21,
+          "distance": 310,
+          "flag": 0,
+          "steps": 52,
+          "trace": "776d89aa3bc590bcaee30882de79bdbfc59f2aecccbcf1c7698ccedc8d643517"
+        },
+        {
+          "delay": 24,
+          "distance": 310,
+          "flag": 0,
+          "steps": 55,
+          "trace": "317fb287649c151d41d0ea76a3719fde136167f6ee6d416f7c663dab61200042"
+        },
+        {
+          "delay": 27,
+          "distance": 312,
+          "flag": 0,
+          "steps": 58,
+          "trace": "0dc5cb51a2fa3881d64c1ec7c888196cb2abb14870ab383c336e620baad79782"
+        },
+        {
+          "delay": 30,
+          "distance": 309,
+          "flag": 0,
+          "steps": 62,
+          "trace": "31a6e5322cc95cbae1e757e2f14af2f37e280179da98045f03a6a97346f8aaf6"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 184,
+          "flag": 0,
+          "steps": 23,
+          "trace": "e0c8e5f8d98c302c66cfc2ae368e4dd0f69d26be8e0e28549bf66c13ef54f590"
+        },
+        {
+          "delay": 3,
+          "distance": 178,
+          "flag": 0,
+          "steps": 25,
+          "trace": "81e76f741590d90eadd4bead943b7bc6cdf1c50068503c63930b4ba1f27d5067"
+        },
+        {
+          "delay": 6,
+          "distance": 172,
+          "flag": 0,
+          "steps": 28,
+          "trace": "c08a3b3ad92134d51de199581ef4a008bf7a95211f700b25241bb319f951550c"
+        },
+        {
+          "delay": 9,
+          "distance": 166,
+          "flag": 0,
+          "steps": 30,
+          "trace": "30116e0489106ed625cf87fbed92e2bcb3db59f79ba60f654b2e2905fffb0511"
+        },
+        {
+          "delay": 12,
+          "distance": 160,
+          "flag": 0,
+          "steps": 33,
+          "trace": "102a63b5b7d20c4a4b2e57529e82029dcc353061d9b0896daa1d162148ddfd48"
+        },
+        {
+          "delay": 15,
+          "distance": 154,
+          "flag": 0,
+          "steps": 35,
+          "trace": "dcd1a6eedf069e42733853dd5d476a1dbb89c1ea43c0a9a0aa4913b43701ebba"
+        },
+        {
+          "delay": 18,
+          "distance": 148,
+          "flag": 0,
+          "steps": 38,
+          "trace": "01119e3e16bdc8712ee6af75c862187a657862fb3ac3d195741fc1714f6310eb"
+        },
+        {
+          "delay": 21,
+          "distance": 142,
+          "flag": 0,
+          "steps": 40,
+          "trace": "61be632dcbc2b7d5b5353899db91d84a25d205af4700eaa9a8f3a54c7f8e9121"
+        },
+        {
+          "delay": 24,
+          "distance": 136,
+          "flag": 0,
+          "steps": 43,
+          "trace": "afaa589be7c52d335c741363045b4e85e8a344b453f13a9b6c8f641e1ac3628d"
+        },
+        {
+          "delay": 27,
+          "distance": 130,
+          "flag": 0,
+          "steps": 45,
+          "trace": "d9a6e9f9b86337290a242f75a31a5e6023bf419dc19a1a0c2cd210db4291fe93"
+        },
+        {
+          "delay": 30,
+          "distance": 124,
+          "flag": 0,
+          "steps": 48,
+          "trace": "b9953d02b6952092b8870aff3ea391d8f1a9c287c02aaf289680e88940ae2a66"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1303,
+    "cap": 50000,
+    "steps_used": 42306,
+    "method": "rvs",
+    "shards": [
+      "1303/single_1-1.npz",
+      "1303/single_1-2.npz",
+      "1303/single_2-1.npz",
+      "1303/single_4-1.npz",
+      "1303/single_5-1.npz",
+      "1303/game_1-1.npz"
+    ],
+    "model_sha256": "6aa9cef577adf0fa826382c453373eb985d189eb131e4e1bf749b5e9596d582d",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 1066,
+          "flag": 0,
+          "steps": 132,
+          "trace": "e9305b0cb834eeb50b21e8a3b8d3ef7488ef2728976f16a503b2f2e1fa1b5545"
+        },
+        {
+          "delay": 3,
+          "distance": 160,
+          "flag": 0,
+          "steps": 25,
+          "trace": "66258d5fed952251fe72a87e34f54f1ba9ee2a2d58d566daec65da32f7f6153f"
+        },
+        {
+          "delay": 6,
+          "distance": 160,
+          "flag": 0,
+          "steps": 27,
+          "trace": "66b8c8f7db603f44b5ff85341e7b14d3ed01c5484ecd9fb788a850ed897f76ab"
+        },
+        {
+          "delay": 9,
+          "distance": 151,
+          "flag": 0,
+          "steps": 29,
+          "trace": "b3ceec944f6232a5a5bd341bc7dcd204deb2dc9c76390c6f9248df7bb1c7e368"
+        },
+        {
+          "delay": 12,
+          "distance": 144,
+          "flag": 0,
+          "steps": 31,
+          "trace": "bbaff9e5e89fec5b5edbc59dd6364f7038a102fffacad3a7519daceb37d6eb5c"
+        },
+        {
+          "delay": 15,
+          "distance": 139,
+          "flag": 0,
+          "steps": 33,
+          "trace": "23154dc10de6be8493a7ed3b09e3267bdeffd5ca13612e0bd097ae498f6ddd93"
+        },
+        {
+          "delay": 18,
+          "distance": 134,
+          "flag": 0,
+          "steps": 36,
+          "trace": "8c5cafefa16accac25092e682b14f30c266c354dfaf12b9080a89feb843cc1c5"
+        },
+        {
+          "delay": 21,
+          "distance": 128,
+          "flag": 0,
+          "steps": 38,
+          "trace": "530feb7b99a539d094ca40d2dbbef3e917a9c935f6662ff59bdf9a7b10531e43"
+        },
+        {
+          "delay": 24,
+          "distance": 122,
+          "flag": 0,
+          "steps": 41,
+          "trace": "50c5ef28a34ef0bcdbe44938aadb98310b47bd3936e9dffd93b99c47b90ce58b"
+        },
+        {
+          "delay": 27,
+          "distance": 331,
+          "flag": 0,
+          "steps": 65,
+          "trace": "d1ee8bcd8737db0e5fe07263840b34b425b0bcd4294115152bf1ef5c50e6eea1"
+        },
+        {
+          "delay": 30,
+          "distance": 314,
+          "flag": 0,
+          "steps": 65,
+          "trace": "7a4a5b18604fb1f17128565cb100cbc67a64954ca5c89b4366b3f268ce6114ee"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 184,
+          "flag": 0,
+          "steps": 23,
+          "trace": "e0c8e5f8d98c302c66cfc2ae368e4dd0f69d26be8e0e28549bf66c13ef54f590"
+        },
+        {
+          "delay": 3,
+          "distance": 178,
+          "flag": 0,
+          "steps": 25,
+          "trace": "81e76f741590d90eadd4bead943b7bc6cdf1c50068503c63930b4ba1f27d5067"
+        },
+        {
+          "delay": 6,
+          "distance": 172,
+          "flag": 0,
+          "steps": 28,
+          "trace": "c08a3b3ad92134d51de199581ef4a008bf7a95211f700b25241bb319f951550c"
+        },
+        {
+          "delay": 9,
+          "distance": 166,
+          "flag": 0,
+          "steps": 30,
+          "trace": "30116e0489106ed625cf87fbed92e2bcb3db59f79ba60f654b2e2905fffb0511"
+        },
+        {
+          "delay": 12,
+          "distance": 160,
+          "flag": 0,
+          "steps": 33,
+          "trace": "102a63b5b7d20c4a4b2e57529e82029dcc353061d9b0896daa1d162148ddfd48"
+        },
+        {
+          "delay": 15,
+          "distance": 154,
+          "flag": 0,
+          "steps": 35,
+          "trace": "dcd1a6eedf069e42733853dd5d476a1dbb89c1ea43c0a9a0aa4913b43701ebba"
+        },
+        {
+          "delay": 18,
+          "distance": 148,
+          "flag": 0,
+          "steps": 38,
+          "trace": "01119e3e16bdc8712ee6af75c862187a657862fb3ac3d195741fc1714f6310eb"
+        },
+        {
+          "delay": 21,
+          "distance": 142,
+          "flag": 0,
+          "steps": 40,
+          "trace": "61be632dcbc2b7d5b5353899db91d84a25d205af4700eaa9a8f3a54c7f8e9121"
+        },
+        {
+          "delay": 24,
+          "distance": 136,
+          "flag": 0,
+          "steps": 43,
+          "trace": "afaa589be7c52d335c741363045b4e85e8a344b453f13a9b6c8f641e1ac3628d"
+        },
+        {
+          "delay": 27,
+          "distance": 130,
+          "flag": 0,
+          "steps": 45,
+          "trace": "d9a6e9f9b86337290a242f75a31a5e6023bf419dc19a1a0c2cd210db4291fe93"
+        },
+        {
+          "delay": 30,
+          "distance": 124,
+          "flag": 0,
+          "steps": 48,
+          "trace": "b9953d02b6952092b8870aff3ea391d8f1a9c287c02aaf289680e88940ae2a66"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1303,
+    "cap": 50000,
+    "steps_used": 42306,
+    "method": "double_q",
+    "shards": [
+      "1303/single_1-1.npz",
+      "1303/single_1-2.npz",
+      "1303/single_2-1.npz",
+      "1303/single_4-1.npz",
+      "1303/single_5-1.npz",
+      "1303/game_1-1.npz"
+    ],
+    "model_sha256": "07499c981b1c9c040bdb8cbdea0da61d2b6f72c7488933aadf224ad645d3a933",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 171,
+          "flag": 0,
+          "steps": 22,
+          "trace": "70c1b43d12b5914341b18df802cde39ec7460b23be42c39bd213e51e35ff0a17"
+        },
+        {
+          "delay": 3,
+          "distance": 164,
+          "flag": 0,
+          "steps": 24,
+          "trace": "4bd991202fbe546ddf741c52a35ecfcec766d043ced59e41d9b2194977449f2d"
+        },
+        {
+          "delay": 6,
+          "distance": 160,
+          "flag": 0,
+          "steps": 27,
+          "trace": "66b8c8f7db603f44b5ff85341e7b14d3ed01c5484ecd9fb788a850ed897f76ab"
+        },
+        {
+          "delay": 9,
+          "distance": 151,
+          "flag": 0,
+          "steps": 29,
+          "trace": "f8bf7e9211914ae41503eb78c6f8258ad11c7e7d26b39121839bc320a404276c"
+        },
+        {
+          "delay": 12,
+          "distance": 144,
+          "flag": 0,
+          "steps": 31,
+          "trace": "bbaff9e5e89fec5b5edbc59dd6364f7038a102fffacad3a7519daceb37d6eb5c"
+        },
+        {
+          "delay": 15,
+          "distance": 139,
+          "flag": 0,
+          "steps": 33,
+          "trace": "23154dc10de6be8493a7ed3b09e3267bdeffd5ca13612e0bd097ae498f6ddd93"
+        },
+        {
+          "delay": 18,
+          "distance": 134,
+          "flag": 0,
+          "steps": 36,
+          "trace": "8c5cafefa16accac25092e682b14f30c266c354dfaf12b9080a89feb843cc1c5"
+        },
+        {
+          "delay": 21,
+          "distance": 128,
+          "flag": 0,
+          "steps": 38,
+          "trace": "530feb7b99a539d094ca40d2dbbef3e917a9c935f6662ff59bdf9a7b10531e43"
+        },
+        {
+          "delay": 24,
+          "distance": 122,
+          "flag": 0,
+          "steps": 41,
+          "trace": "50c5ef28a34ef0bcdbe44938aadb98310b47bd3936e9dffd93b99c47b90ce58b"
+        },
+        {
+          "delay": 27,
+          "distance": 315,
+          "flag": 0,
+          "steps": 61,
+          "trace": "89c7c9396edac6fcd8f6baaf834b9db912efe62ac1a58544c69ec3e2ffcc3aff"
+        },
+        {
+          "delay": 30,
+          "distance": 315,
+          "flag": 0,
+          "steps": 64,
+          "trace": "ffa243d053632d71e359164d07be89251e5eb4a11c47a687111219c3836d70b6"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 184,
+          "flag": 0,
+          "steps": 23,
+          "trace": "e0c8e5f8d98c302c66cfc2ae368e4dd0f69d26be8e0e28549bf66c13ef54f590"
+        },
+        {
+          "delay": 3,
+          "distance": 178,
+          "flag": 0,
+          "steps": 25,
+          "trace": "81e76f741590d90eadd4bead943b7bc6cdf1c50068503c63930b4ba1f27d5067"
+        },
+        {
+          "delay": 6,
+          "distance": 172,
+          "flag": 0,
+          "steps": 28,
+          "trace": "c08a3b3ad92134d51de199581ef4a008bf7a95211f700b25241bb319f951550c"
+        },
+        {
+          "delay": 9,
+          "distance": 166,
+          "flag": 0,
+          "steps": 30,
+          "trace": "30116e0489106ed625cf87fbed92e2bcb3db59f79ba60f654b2e2905fffb0511"
+        },
+        {
+          "delay": 12,
+          "distance": 160,
+          "flag": 0,
+          "steps": 33,
+          "trace": "102a63b5b7d20c4a4b2e57529e82029dcc353061d9b0896daa1d162148ddfd48"
+        },
+        {
+          "delay": 15,
+          "distance": 154,
+          "flag": 0,
+          "steps": 35,
+          "trace": "dcd1a6eedf069e42733853dd5d476a1dbb89c1ea43c0a9a0aa4913b43701ebba"
+        },
+        {
+          "delay": 18,
+          "distance": 148,
+          "flag": 0,
+          "steps": 38,
+          "trace": "01119e3e16bdc8712ee6af75c862187a657862fb3ac3d195741fc1714f6310eb"
+        },
+        {
+          "delay": 21,
+          "distance": 142,
+          "flag": 0,
+          "steps": 40,
+          "trace": "61be632dcbc2b7d5b5353899db91d84a25d205af4700eaa9a8f3a54c7f8e9121"
+        },
+        {
+          "delay": 24,
+          "distance": 136,
+          "flag": 0,
+          "steps": 43,
+          "trace": "afaa589be7c52d335c741363045b4e85e8a344b453f13a9b6c8f641e1ac3628d"
+        },
+        {
+          "delay": 27,
+          "distance": 130,
+          "flag": 0,
+          "steps": 45,
+          "trace": "d9a6e9f9b86337290a242f75a31a5e6023bf419dc19a1a0c2cd210db4291fe93"
+        },
+        {
+          "delay": 30,
+          "distance": 124,
+          "flag": 0,
+          "steps": 48,
+          "trace": "b9953d02b6952092b8870aff3ea391d8f1a9c287c02aaf289680e88940ae2a66"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1301,
+    "cap": 50000,
+    "steps_used": 33546,
+    "method": "bc",
+    "shards": [
+      "1301/single_1-1.npz",
+      "1301/single_1-2.npz",
+      "1301/single_2-1.npz",
+      "1301/single_4-1.npz",
+      "1301/single_5-1.npz",
+      "1301/game_1-1.npz"
+    ],
+    "model_sha256": "183fd1fb3c4680e23d46c7d9152daa361ff2c5bd65a3b583820c99460b3b81c1",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 619,
+          "flag": 0,
+          "steps": 60,
+          "trace": "3fb4614f6e0cb960c8a7929e5162dbb042ef4262c754927506d07935647d8345"
+        },
+        {
+          "delay": 3,
+          "distance": 906,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "7bb1f6f762a6ffeb09eefb4dc1d303cc7c2d757a3cbdda059f1b964fd64a86da"
+        },
+        {
+          "delay": 6,
+          "distance": 337,
+          "flag": 0,
+          "steps": 42,
+          "trace": "91e6a64604f2a931cc994760704e0592c05e6635f88e70aa9d654d0f990b3479"
+        },
+        {
+          "delay": 9,
+          "distance": 730,
+          "flag": 0,
+          "steps": 108,
+          "trace": "91b388c55d239794a2617b396f05d46bd1ee5704b8bad488a8241d9a9cfa4e99"
+        },
+        {
+          "delay": 12,
+          "distance": 320,
+          "flag": 0,
+          "steps": 47,
+          "trace": "ee7dda30fd5738f506bb938615c81f04997daf2a4cbb7419a0e002e7e4cddaaf"
+        },
+        {
+          "delay": 15,
+          "distance": 320,
+          "flag": 0,
+          "steps": 50,
+          "trace": "038f6469afdd86b6e80fcf8055b637b98e3c15efd69afc1dfb20a1e7db9fe419"
+        },
+        {
+          "delay": 18,
+          "distance": 320,
+          "flag": 0,
+          "steps": 53,
+          "trace": "a27b2aaff008104af7d0ba69f55ec5c39cf6c58d88db63642439239e4fb9c60f"
+        },
+        {
+          "delay": 21,
+          "distance": 320,
+          "flag": 0,
+          "steps": 56,
+          "trace": "f7279ca2d9e20ef29177b7b4ddff378953fb56ac840f751dc9437e9a6dd71fbc"
+        },
+        {
+          "delay": 24,
+          "distance": 352,
+          "flag": 0,
+          "steps": 63,
+          "trace": "9d8f4993d57b4e7c989334c992f310a13471c9d668061b8416042f8a832c52d2"
+        },
+        {
+          "delay": 27,
+          "distance": 116,
+          "flag": 0,
+          "steps": 45,
+          "trace": "b7c3af91f80d1b7dbcdb49467d17eac9b6ef5f08bf90380bdefe3ec880de625d"
+        },
+        {
+          "delay": 30,
+          "distance": 104,
+          "flag": 0,
+          "steps": 47,
+          "trace": "a823e90668a018b950ae22340110d4b8c2e0d57999e6224761265852439c2351"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 182,
+          "flag": 0,
+          "steps": 23,
+          "trace": "9157b05f833584f91ef8768133a3dbfcee2bbccd40fc0eaf4e1a11f9f6c20765"
+        },
+        {
+          "delay": 3,
+          "distance": 176,
+          "flag": 0,
+          "steps": 25,
+          "trace": "5957ae1756caa43022a38e4c52e21fd23d43bef9a0a0cc499e8155c29c9f075e"
+        },
+        {
+          "delay": 6,
+          "distance": 170,
+          "flag": 0,
+          "steps": 28,
+          "trace": "52f6d73aa043447d51c919328e6ab993711210400b9ddf0ed7f78c2a30ea8ea7"
+        },
+        {
+          "delay": 9,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "3041edfda877d20cd1afa28d1549733a0c7fa6f39a64bfc0cc0a033ec15f8054"
+        },
+        {
+          "delay": 12,
+          "distance": 296,
+          "flag": 0,
+          "steps": 44,
+          "trace": "de6a79f202b9eafc48a9c90faeec9a75fab3966faac3b40cadc55e74f5eff8f3"
+        },
+        {
+          "delay": 15,
+          "distance": 296,
+          "flag": 0,
+          "steps": 47,
+          "trace": "1a7e678d741caf37d8a6244d3ddd4c5f0f8f87174071aa7101248bbd261d0e4d"
+        },
+        {
+          "delay": 18,
+          "distance": 296,
+          "flag": 0,
+          "steps": 50,
+          "trace": "80dc24621fb30f95c04f6d8cd4870a8909b7a27b946bf911cfd4f8d41b79440c"
+        },
+        {
+          "delay": 21,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "012394cdd82630adbda863c41163c0efb39c518ed9fb1250d4c22583c895a8a6"
+        },
+        {
+          "delay": 24,
+          "distance": 506,
+          "flag": 0,
+          "steps": 1400,
+          "trace": "22dc9b70a4ead6efa1242a844aec85a6145e0c5b47cbfe37872376fda7eeed99"
+        },
+        {
+          "delay": 27,
+          "distance": 407,
+          "flag": 0,
+          "steps": 70,
+          "trace": "2b3606c626f1a75e34c78b8a74b130b7a2e7a96906910ef5c3ec598939861b60"
+        },
+        {
+          "delay": 30,
+          "distance": 317,
+          "flag": 0,
+          "steps": 64,
+          "trace": "8a1394c0fd52a60417ceb323e0a87abea258d4a58412459874d1fb3e0b8d1391"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1302,
+    "cap": 50000,
+    "steps_used": 48333,
+    "method": "bc",
+    "shards": [
+      "1302/single_1-1.npz",
+      "1302/single_1-2.npz",
+      "1302/single_2-1.npz",
+      "1302/single_4-1.npz",
+      "1302/single_5-1.npz",
+      "1302/game_1-1.npz"
+    ],
+    "model_sha256": "62230e5bc123617f90b49f07564b66533b351ae9fe4588dc5967c9f1d4d036e2",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 313,
+          "flag": 0,
+          "steps": 40,
+          "trace": "539588db866388a19ff7345dd5d6281ca0fa1af099901ecba88c9c67f039bb44"
+        },
+        {
+          "delay": 3,
+          "distance": 458,
+          "flag": 0,
+          "steps": 56,
+          "trace": "e190ce5f7b3e155dd6932b60b0e0a059e56eb49e675221d688da8fde4c1d0943"
+        },
+        {
+          "delay": 6,
+          "distance": 1108,
+          "flag": 0,
+          "steps": 127,
+          "trace": "1253bce3e696941e0d1a1a2164ddec160927387e153be673aa81e813e90ed36d"
+        },
+        {
+          "delay": 9,
+          "distance": 312,
+          "flag": 0,
+          "steps": 49,
+          "trace": "78d482809957b1a43b3c1bc263b2ea4e8b17c0f0591947f4d59cc609da04ddbd"
+        },
+        {
+          "delay": 12,
+          "distance": 313,
+          "flag": 0,
+          "steps": 52,
+          "trace": "b630aad50d54551d5a2c4da487433318a562cb6e7005b8cd8354b337f9f79ca8"
+        },
+        {
+          "delay": 15,
+          "distance": 317,
+          "flag": 0,
+          "steps": 55,
+          "trace": "298b02a5d161e0dc89e1510cd851c456984a5663458ade473dcf87edabc21995"
+        },
+        {
+          "delay": 18,
+          "distance": 313,
+          "flag": 0,
+          "steps": 58,
+          "trace": "963ef5640f036e12f40fe741ad2d51963d13cace8e3e39123abe392b93b8e072"
+        },
+        {
+          "delay": 21,
+          "distance": 353,
+          "flag": 0,
+          "steps": 64,
+          "trace": "9bd3cf8cdefbb33be3647de5dd7d07626846a72c4bff141464e3d4974a085863"
+        },
+        {
+          "delay": 24,
+          "distance": 620,
+          "flag": 0,
+          "steps": 90,
+          "trace": "d546627c9586266f87ef4730e63ace5897cb1725a14d0959074a413bcfc007d7"
+        },
+        {
+          "delay": 27,
+          "distance": 457,
+          "flag": 0,
+          "steps": 83,
+          "trace": "e1f56beeedce2972811ad85a250ef5b06af3fb48125909900458f46bc1bb1e3a"
+        },
+        {
+          "delay": 30,
+          "distance": 1211,
+          "flag": 0,
+          "steps": 224,
+          "trace": "61bd431b02c0da180baeeff366713b7d3836ff501469cabbf7872d3cc1661dea"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 186,
+          "flag": 0,
+          "steps": 21,
+          "trace": "764b26a539fd3915b94892667763fcc8903b437830376598e5e38611a4834f60"
+        },
+        {
+          "delay": 3,
+          "distance": 180,
+          "flag": 0,
+          "steps": 23,
+          "trace": "51225cf52d60688ac52712248f0e8bf885572c1bba35b787b9be3d27dc5da133"
+        },
+        {
+          "delay": 6,
+          "distance": 174,
+          "flag": 0,
+          "steps": 26,
+          "trace": "4b6c358a00447917f4afe0c972494799914097dab32a701fab339a20dd7b0866"
+        },
+        {
+          "delay": 9,
+          "distance": 168,
+          "flag": 0,
+          "steps": 28,
+          "trace": "e0244dae384bef4c12023955ca3793c2a324bfda31ccc1d4c4cb2e672ff882a5"
+        },
+        {
+          "delay": 12,
+          "distance": 162,
+          "flag": 0,
+          "steps": 31,
+          "trace": "704e534db047b3e24d4be4b1757000ce2b19e2b2927af8b3eaa8ae66d94bed8c"
+        },
+        {
+          "delay": 15,
+          "distance": 156,
+          "flag": 0,
+          "steps": 33,
+          "trace": "a786254d302f54d33fc0fe759f3dd7505bb196cdb70c13aa31462afcb67ab50e"
+        },
+        {
+          "delay": 18,
+          "distance": 150,
+          "flag": 0,
+          "steps": 36,
+          "trace": "5c7efe9cbcec1cca0decb1596d95cc83376cdcc8d380a49530d6f2901bbe64fa"
+        },
+        {
+          "delay": 21,
+          "distance": 144,
+          "flag": 0,
+          "steps": 38,
+          "trace": "a7e16206ac8720a560748471f0aa273ff6aa1691dad3cbebba9684af254bd551"
+        },
+        {
+          "delay": 24,
+          "distance": 138,
+          "flag": 0,
+          "steps": 41,
+          "trace": "788b132dd38a4b32749e8e71dda2b7d6a50d8eab30d22cd1a310afa922e24cd2"
+        },
+        {
+          "delay": 27,
+          "distance": 132,
+          "flag": 0,
+          "steps": 43,
+          "trace": "7f1bf6d935bc28d19eb1ef09b5538bc77e421983893653052185c0cc4c86002a"
+        },
+        {
+          "delay": 30,
+          "distance": 126,
+          "flag": 0,
+          "steps": 46,
+          "trace": "b210479bfcc022647bc3dfd149aabf8ddba2bde6da4755ad3fa99f26ed3bc10f"
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1303,
+    "cap": 50000,
+    "steps_used": 42306,
+    "method": "bc",
+    "shards": [
+      "1303/single_1-1.npz",
+      "1303/single_1-2.npz",
+      "1303/single_2-1.npz",
+      "1303/single_4-1.npz",
+      "1303/single_5-1.npz",
+      "1303/game_1-1.npz"
+    ],
+    "model_sha256": "1d3797cd0b61895fb56e9d75d4d79caf9a5d113e524632abcecadc4259092225",
+    "levels": {
+      "3-2": [
+        {
+          "delay": 0,
+          "distance": 171,
+          "flag": 0,
+          "steps": 22,
+          "trace": "70c1b43d12b5914341b18df802cde39ec7460b23be42c39bd213e51e35ff0a17"
+        },
+        {
+          "delay": 3,
+          "distance": 164,
+          "flag": 0,
+          "steps": 24,
+          "trace": "4bd991202fbe546ddf741c52a35ecfcec766d043ced59e41d9b2194977449f2d"
+        },
+        {
+          "delay": 6,
+          "distance": 160,
+          "flag": 0,
+          "steps": 27,
+          "trace": "66b8c8f7db603f44b5ff85341e7b14d3ed01c5484ecd9fb788a850ed897f76ab"
+        },
+        {
+          "delay": 9,
+          "distance": 151,
+          "flag": 0,
+          "steps": 29,
+          "trace": "f8bf7e9211914ae41503eb78c6f8258ad11c7e7d26b39121839bc320a404276c"
+        },
+        {
+          "delay": 12,
+          "distance": 144,
+          "flag": 0,
+          "steps": 31,
+          "trace": "bbaff9e5e89fec5b5edbc59dd6364f7038a102fffacad3a7519daceb37d6eb5c"
+        },
+        {
+          "delay": 15,
+          "distance": 139,
+          "flag": 0,
+          "steps": 33,
+          "trace": "23154dc10de6be8493a7ed3b09e3267bdeffd5ca13612e0bd097ae498f6ddd93"
+        },
+        {
+          "delay": 18,
+          "distance": 134,
+          "flag": 0,
+          "steps": 36,
+          "trace": "8c5cafefa16accac25092e682b14f30c266c354dfaf12b9080a89feb843cc1c5"
+        },
+        {
+          "delay": 21,
+          "distance": 128,
+          "flag": 0,
+          "steps": 38,
+          "trace": "530feb7b99a539d094ca40d2dbbef3e917a9c935f6662ff59bdf9a7b10531e43"
+        },
+        {
+          "delay": 24,
+          "distance": 122,
+          "flag": 0,
+          "steps": 41,
+          "trace": "50c5ef28a34ef0bcdbe44938aadb98310b47bd3936e9dffd93b99c47b90ce58b"
+        },
+        {
+          "delay": 27,
+          "distance": 315,
+          "flag": 0,
+          "steps": 61,
+          "trace": "89c7c9396edac6fcd8f6baaf834b9db912efe62ac1a58544c69ec3e2ffcc3aff"
+        },
+        {
+          "delay": 30,
+          "distance": 315,
+          "flag": 0,
+          "steps": 64,
+          "trace": "ffa243d053632d71e359164d07be89251e5eb4a11c47a687111219c3836d70b6"
+        }
+      ],
+      "8-1": [
+        {
+          "delay": 0,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        },
+        {
+          "delay": 3,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        },
+        {
+          "delay": 6,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        },
+        {
+          "delay": 9,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        },
+        {
+          "delay": 12,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        },
+        {
+          "delay": 15,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        },
+        {
+          "delay": 18,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        },
+        {
+          "delay": 21,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        },
+        {
+          "delay": 24,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        },
+        {
+          "delay": 27,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        },
+        {
+          "delay": 30,
+          "distance": 0,
+          "flag": 0,
+          "steps": 95,
+          "trace": "8542681424ecba28d65569c3be0d3962837fdf9d6cb770620108a86cf9e8d75f"
+        }
+      ]
+    }
+  }
+]

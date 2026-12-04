@@ -2,6 +2,8 @@
 
 Mario chooses the next button from examples labeled by whether it later reached the flag. When two stages have identical opening screens, the player takes a short sequence of actions, observes the new screen, and selects a stage specialist. This is a discrete adaptation of Emmons et al., *RvS: What is Essential for Offline RL via Supervised Learning?* (ICLR 2022). [Selected paper](https://openreview.net/forum?id=S874XAIpkR-)
 
+**Held-out levels.** With the same training-step caps and source trajectories, RvS reached an average of **462.8 px on 3-2** and **328.1 px on 8-1** at the final cap. Fitted double Q reached **358.0 px** and **303.1 px**. Each learner cleared **0/66** held-out starts. The five-budget curves show distance and completion separately for each level across three training seeds. [Report](reports/report.pdf) · [Presentation](presentation/slides.pdf) · [Held-out curves](reports/source/heldout-curve.pdf) · [Interview guide](presentation/defense.md)
+
 **RvS reached the flag on 1,118 of 1,152 fresh starts (97.0%) across 32 practiced stages.** Each of three training seeds faced the same 12 new opening timings per stage. The matched double-Q learner used the same demonstrations, actions, visual histories and stage-identification rule. [Full report](reports/report.pdf) · [One-page brief](reports/short_report.pdf) · [Side-by-side 1-2 gameplay](reports/gameplay-1-2.gif)
 
 | Player | Clean starts | One missed button |
@@ -35,6 +37,10 @@ make baseline                           # supplied DDQN: 2 stages, 38,650 points
 make submission                         # course submission: 32 stages, 391,800 points
 ```
 
+## Reproduce the held-out learning curves
+
+Install Matplotlib with `uv pip install matplotlib==3.11.2`, then run `make heldout WORKERS=4`. This fits both methods from the archived source recordings at caps of 4k, 12k, 18k, 25k and 50k simulator decisions, scores 3-2 and 8-1, and checks the final models and action traces. It also fits the goal-blind cloning control at the final cap. Per-episode rows and generated figures are written under `build/`. To render the published evidence without rerunning the emulator, use `python -m experiments.heldout_figure --output build/heldout-figure`. [Source and budget accounting](experiments/heldout.py) · [Frozen episode records](evidence/heldout-learning.json)
+
 ## Reproduce the comparison
 
 The stage experiment starts from the recorded offline training corpora. Each seed archive contains all 32 stages, the training-side probe inputs, and the registered model hashes. The commands below rebuild both learners for seed 3601 and run the same test cases. Use seeds 3602 and 3603 to repeat the comparison. [Dataset format and provenance](datasets/README.md)
@@ -61,13 +67,13 @@ python -m experiments.probes --seed 3601
 | [datasets/](datasets/) | Three frozen training corpora, including success and failure trajectories |
 | [evidence/](evidence/) | Registered evaluation schedule, episode records and study summaries |
 | [artifacts/](artifacts/) | Previously verified course submission ZIP |
-| [reports/](reports/) | Eight-page report, one-page brief, editable LaTeX source and gameplay |
+| [reports/](reports/) | Five-page report, one-page brief, editable LaTeX source and gameplay |
 | [tests/](tests/) | Regression test for RvS and the two matched offline controls |
 
 To train the original online DDQN, run `(cd baseline && python train.py)`. It continues from the supplied checkpoint by default. The archived course instructions describe its settings. [Baseline instructions](baseline/STARTER.md)
 
 ## Development and report
 
-Run `python -m unittest discover -s tests` to refit and check the three learners on one stage. Continuous integration runs this check, the episode audit and Ruff. With pdfLaTeX and the packages listed in the report source installed, `make report` builds both PDFs under `build/report/`. The report also documents supplementary experiments, including transfer and continuous-route training. Their outcomes are included as evidence. This repository reproduces the main standalone-stage study from its offline corpora. [Report source](reports/source/report.tex)
+Run `python -m unittest discover -s tests` to refit and check the three learners on one stage. Continuous integration runs this check, the episode audit and Ruff. With pdfLaTeX and the packages listed in the report source installed, `make report` builds both PDFs under `build/report/`. Run `make slides` to build the eight-slide presentation. The offline corpora support both the held-out learning curves and the all-stage experiment. [Report source](reports/source/report.tex)
 
 The baseline files and patched emulator come from the CS224 starter kit v1.1. The report records the automated contributions. Individual student credits require confirmation.
