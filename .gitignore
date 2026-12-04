@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+build/
+baseline/submission/
+.pytest_cache/
+.ruff_cache/
+*.aux
+*.log
+*.out
+.DS_Store

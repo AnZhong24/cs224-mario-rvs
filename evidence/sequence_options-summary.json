@@ -1,0 +1,513 @@
+{
+  "verifiers": {
+    "3601": {
+      "rvs": {
+        "stages": 27,
+        "score": 338650,
+        "checkpoint": "36ab5d84afabe66719d92339a3335117b0d613972dda0272757c054099a17670",
+        "implementation": "ff33bd824c707dbb187e247c8a6696ec45d56b2791c35b92a97fc8bc85f06c02",
+        "archive": "61909d180658ece8210ba9b1345e654c0ba56ed27da48fe6e38b37ac258e0ab2",
+        "verifier": "79d6590b127b5a83e6673477139b7da2923a9ac2c0712a83e79e4bce7a5e58d4"
+      },
+      "bc": {
+        "stages": 27,
+        "score": 338650,
+        "checkpoint": "395caa5a0ef1e714bb663da123b9e3cd6de6863ebdb1cb41d3217b1d6280470c",
+        "implementation": "ff33bd824c707dbb187e247c8a6696ec45d56b2791c35b92a97fc8bc85f06c02",
+        "archive": "b7238b7ae0d76f20655a2ecf26556bf2e816c06989a2ae7df524aea411596a0c",
+        "verifier": "79d6590b127b5a83e6673477139b7da2923a9ac2c0712a83e79e4bce7a5e58d4"
+      }
+    },
+    "3602": {
+      "rvs": {
+        "stages": 27,
+        "score": 344700,
+        "checkpoint": "e66eb98e27fc9da0cf40997ccb795c3694005f5fdd1c46a7514dbc02d7a51343",
+        "implementation": "ff33bd824c707dbb187e247c8a6696ec45d56b2791c35b92a97fc8bc85f06c02",
+        "archive": "2424927e308c7c35f5bf0b48d1ce89d15a65f45472b626b9d38ff866570eb179",
+        "verifier": "79d6590b127b5a83e6673477139b7da2923a9ac2c0712a83e79e4bce7a5e58d4"
+      },
+      "bc": {
+        "stages": 0,
+        "score": 500,
+        "checkpoint": "46e933272e6a422a6c276dbc5c03e1c516146bf1e446fb9a651176174722ec21",
+        "implementation": "ff33bd824c707dbb187e247c8a6696ec45d56b2791c35b92a97fc8bc85f06c02",
+        "archive": "68a8e988f2eeaa98822d9654e651e5b66caeb4c4e3a55e406781b800301593b6",
+        "verifier": "79d6590b127b5a83e6673477139b7da2923a9ac2c0712a83e79e4bce7a5e58d4"
+      }
+    },
+    "3603": {
+      "rvs": {
+        "stages": 15,
+        "score": 200950,
+        "checkpoint": "0a0c36eaa889a909f780f04134d4f5213ebb3de6a745fbc79ea9f13132055326",
+        "implementation": "ff33bd824c707dbb187e247c8a6696ec45d56b2791c35b92a97fc8bc85f06c02",
+        "archive": "ac4e6b6315a57f9cd0753a5c5e33d1151b80dc8cdd2e6fd922e55ff869d1649b",
+        "verifier": "79d6590b127b5a83e6673477139b7da2923a9ac2c0712a83e79e4bce7a5e58d4"
+      },
+      "bc": {
+        "stages": 1,
+        "score": 16800,
+        "checkpoint": "5a1e730785bad63f6563c287bc8355b160f3597026bfac2c4f0082dafb3a10bf",
+        "implementation": "ff33bd824c707dbb187e247c8a6696ec45d56b2791c35b92a97fc8bc85f06c02",
+        "archive": "8b2b7c8eb22cab34d85d5ec0d7b88adb7f8db4d8316ae8f65e07975b1bf79b10",
+        "verifier": "79d6590b127b5a83e6673477139b7da2923a9ac2c0712a83e79e4bce7a5e58d4"
+      }
+    }
+  },
+  "representative": 3601,
+  "goal": 27,
+  "episodes": [
+    {
+      "seed": 3601,
+      "delay": 0,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 1,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 2,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 3,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 4,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 5,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 6,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 7,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 8,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 9,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 10,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 11,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 12,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 13,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 14,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 15,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 16,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 17,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 18,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 19,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 20,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 21,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 22,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 23,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 24,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 25,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 26,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 27,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 28,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 29,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 30,
+      "miss": null,
+      "actual": null,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 0,
+      "miss": 19,
+      "actual": 58,
+      "stages": 0,
+      "score": 300,
+      "complete": false,
+      "steps": 272,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 0,
+      "miss": 43,
+      "actual": 82,
+      "stages": 0,
+      "score": 100,
+      "complete": false,
+      "steps": 243,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 0,
+      "miss": 83,
+      "actual": 122,
+      "stages": 0,
+      "score": 100,
+      "complete": false,
+      "steps": 258,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 0,
+      "miss": 167,
+      "actual": 206,
+      "stages": 0,
+      "score": 300,
+      "complete": false,
+      "steps": 395,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 0,
+      "miss": 331,
+      "actual": 370,
+      "stages": 1,
+      "score": 18550,
+      "complete": false,
+      "steps": 747,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 0,
+      "miss": 661,
+      "actual": 714,
+      "stages": 1,
+      "score": 18150,
+      "complete": false,
+      "steps": 783,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 0,
+      "miss": 1327,
+      "actual": 1400,
+      "stages": 4,
+      "score": 47150,
+      "complete": false,
+      "steps": 1585,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 0,
+      "miss": 2657,
+      "actual": 2784,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 0,
+      "miss": 5309,
+      "actual": 5560,
+      "stages": 14,
+      "score": 177350,
+      "complete": false,
+      "steps": 5725,
+      "committed_at": 32
+    },
+    {
+      "seed": 3601,
+      "delay": 0,
+      "miss": 7951,
+      "actual": 8372,
+      "stages": 27,
+      "score": 338650,
+      "complete": false,
+      "steps": 16347,
+      "committed_at": 32
+    }
+  ]
+}

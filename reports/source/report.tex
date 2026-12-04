@@ -1,0 +1,144 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=.86in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,booktabs,graphicx,xcolor,microtype,hyperref}
+\definecolor{forest}{HTML}{155E57}
+\hypersetup{colorlinks=true,urlcolor=forest,linkcolor=forest,pdftitle={Learning which Mario buttons lead to a flag}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{.55em}
+\newcommand{\heading}[1]{{\large\bfseries\color{forest}#1}\par}
+\makeatletter\let\rows\@@input\makeatother
+\input{numbers.tex}
+\begin{document}
+{\small CS-224 \hfill Super Mario Bros. reinforcement learning project}\par
+{\LARGE\bfseries Learning which Mario buttons lead to a flag}\par
+{\large An outcome-conditioned offline reinforcement learning study}\par
+\medskip
+\textbf{Mario reached the flag on \FinalClean{} fresh starts (\FinalCleanPct{}) across all 32 practiced stages.} We trained a player to choose individual buttons from examples labeled by whether Mario later reached the flag. With the same data and visual stage identification, fitted double Q cleared \FinalMatchedClean{} (\FinalMatchedCleanPct{}). The supplied DDQN cleared \FinalStarterClean{} (\FinalStarterCleanPct{}). RvS gained 76 flags over fitted double Q on paired starts and lost none, reducing failures from 110 to 34. A single missed press reduced RvS to \FinalDrop{} (\FinalDropPct{}).
+
+The most informative comparison came from eight stages whose opening pixels can be identical. RvS scored \FinalAmb{} on new clean cases when it could act before identifying the stage, versus \StaticAmb{} when it had to keep its first-frame choice. Both players used the same corrective training trajectories. New stage-local training produced continuous-game RvS players that cleared 27, 27 and 15 stages. The separate 32-stage submission uses an earlier full-game route (page~\pageref{page:game}).
+
+\heading{1\quad Paper and research question}
+Emmons, Eysenbach, Kostrikov and Levine (ICLR 2022) ask when offline reinforcement learning can be solved by fitting actions conditional on a desired outcome. They compare goal and reward conditioning, study implementation choices and evaluate policies by rolling them out. We ask whether Mario can learn individual buttons from successful routes mixed with failures. \href{https://openreview.net/forum?id=S874XAIpkR-}{Emmons et al., \emph{RvS: What is Essential for Offline RL via Supervised Learning?}}
+
+\heading{2\quad Suitability and prediction}
+A run-jump input can look plausible even when it leaves Mario too low for the next platform. A recorded flag supplies evidence about the consequences of earlier actions. We predicted that conditioning on a future flag would help where several buttons appear at the same screen and only some lead to success. The method depends on having successful examples and recognizing a relevant state during play. A missed press and a new map test those limitations.
+
+
+\begin{center}\includegraphics[width=.68\linewidth]{data_curve.pdf}\end{center}
+{\small Each point tests 75 starts per seed on five practiced stages after fitting one, two, four or six source release phases. The entrance classifier is fixed. All six-phase policy arrays reproduce the original fit.}
+
+\clearpage
+\heading{3\quad Learning rule and experimental design}
+For every button in a recorded segment, let $g_t=1$ if a stage clear occurs from $t$ through the recorded end. The RvS objective maximizes conditional log likelihood,
+\[
+ \sum_{\tau\in D}\sum_t \log\pi(a_t\mid h_t,g_t).
+\]
+At deployment we request $g=1$. We fit the empirical button distribution for each supported history and select its mode. This categorical table adapts the paper's neural policy and continuous outcome representation. A short branch that ends without a flag receives $g=0$. Some of those branches could succeed given more time.
+
+A history contains the current four-frame fingerprint and four preceding observation--action pairs. At an unseen history the actor looks for the same visual fingerprint, then the closest mean-centered pooled playfield with supported actions. Only training-side search uses native snapshots and game coordinates. The player receives pixels and remembers its actions. At known entrances all fitted controls can wait for a visible source cue.
+
+\textbf{Controls.} Unconditioned cloning fits button frequencies over all transitions. The fitted double-Q control uses the same states and data. It selects the best supported successor button online and evaluates it with a copied target. It uses discount $0.997$, full empirical backups and a target copy every four sweeps until the largest supported change falls below $10^{-9}$. State representation and training differ from the supplied convolutional DDQN. Q-chunking supplies an earlier comparison that can commit to eight decisions at once.
+
+\textbf{Data and replication.} Each of three independent seeds (1301--1303) supplies five single-stage source recordings and a continuous World 1 recording. Every 32 decisions two branches try alternate buttons before running forward. All fitted controls get every trajectory from their seed. Source search, recording and branch collection cost 33,546, 48,333 and 42,306 native decisions. The three development and evaluation maps were excluded from these fits. Other project experiments had examined them previously.
+
+\heading{4\quad Five-stage comparison}
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Player & Familiar & One missed press & Two excluded maps & World 1 complete\\\midrule
+\rows controlled.tex
+\bottomrule\end{tabular}\end{center}
+Familiar stages are 1-1, 1-2, 2-1, 4-1 and 5-1. Each trained seed has 31 opening delays per stage. The cue synchronizes those delays. A single omission was assigned at 20 prescribed locations per stage and seed. The World 1 column requires four consecutive stages. Standalone tests allow up to 1,400 decisions and World 1 up to 4,500. The unchanged verifier gave the first RvS seed \ControlledStages{} stages and \ControlledScore{} points.
+
+\clearpage
+\heading{5\quad All-stage experiment with fresh source searches}
+We trained one specialist per original standalone stage. Three new seeds (3601--3603) each ran their own searches across six intended release times after 8 to 88 idle decisions. A later visually distinct cue replaced an ambiguous release. We retained the best incomplete route if the 18,000-decision search expired, and recorded two branches every 32 steps. The teacher found a flag in \ScratchWins{}/576 searches. Generating and recording this corpus required \CallsRange{} native decisions per seed. This experiment started without earlier weights or successful action sequences.
+
+Source search repeatedly stalled in 4-4, 7-4 and 8-4. A second fit tried earlier archived castle routes and short waits. Each positive route had to clear the source stage again under native physics. This supplied \PriorWins{}/54 successful training releases and used \ExtraCalls{} additional decisions across the three seeds, beyond the historical cost of acquiring the routes. All fitted controls received the same new data. The three seeds share these historical proposals. An entrance classifier selects the specialist using pixels.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+ & \multicolumn{2}{c}{Fresh search} & \multicolumn{4}{c}{Castle demonstrations added}\\
+Player & Clean & Maps & Clean & Maps & Missed press & Immediate\\\midrule
+\rows roster.tex
+\bottomrule\end{tabular}\end{center}
+Clean tests use 15 new opening delays per stage. Each of four additional cases has a different opening and missed input. Immediate starts disable the actor's own wait. The maps columns count stage IDs with any flag. The castle-assisted RvS player produced \RosterTraces{} distinct post-release button sequences counted within seed and stage. Its three seeds cleared \RosterSeeds{} out of 480 starts each.
+\par
+Some native stages have identical opening images down to the pixel. At 3-4 and 5-4, for example, an entrance-only classifier can choose a plausible specialist for the wrong castle. The next experiment measures the value of an additional observation before that decision.
+The panels show native standalone flags. Continuous play also requires surviving stage transitions with Mario's carried power state, timing and remaining lives.
+
+\begin{center}\includegraphics[width=.85\linewidth]{roster.pdf}\end{center}
+{\small Figure. The dots show the final players after stage identification and source calibration. Scores use the original 15-delay clean grid and four assigned omissions per stage. Each panel uses the same stage ordering.}
+
+\clearpage
+\heading{Active identification and an independent confirmation}
+A source-only audit found three groups where opening images overlapped, covering 3-1/6-1/8-1, 3-3/5-3/8-3 and 3-4/5-4. From each training cue we tried candidate prefixes of successful routes on every group member. We stopped a candidate when it became unsafe. For a uniform prior, if the resulting image classes have masses $p_j$, the information revealed by a deterministic probe is $-\sum_j p_j\log_2 p_j$. We selected the most informative safe prefix and broke ties by duration. Every selected probe separated all members in 8--12 decisions. Waiting for the same duration separated all members in 0/54 source conditions. Removing the top eight image rows preserved all 54 distinctions. Additionally removing the four rightmost columns reduced full separation to 0/54.
+
+The information was often just a few newly visible border pixels. Each learner then received actual continuations collected from the reached states. The eight-stage extension cost \InformationCost{} source simulator calls across all seeds. A static RvS ablation executes the very same prefix and uses the same fitted continuations but keeps the family selected at the entrance. A separate source calibration checked every idle time from 0 to 383 on 4-4 and replayed previously acquired routes from that source castle. Five visually distinct releases succeeded, including 13 and 86. We retained the negative training episode at phase 88. This extension uses the information-gathering principle studied by Xie et al. and a finite empirical probe search. \href{https://proceedings.mlr.press/v235/xie24a.html}{Xie et al., ICML 2024.}
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+Eight ambiguous stages & Clean & Missed press & Immediate\\\midrule
+\rows identification.tex
+\bottomrule\end{tabular}\end{center}
+Across the original all-stage grid the combined policy cleared \CombinedClean{} starts and at least one start on \CombinedMaps{} of 32 stages. Its clean openings produced \CombinedTraces{} distinct post-release traces counted within seed and stage.
+
+\textbf{Fresh test.} After the architecture was specified, we registered twelve new stratified opening timings for each stage and an independently drawn missed press for each timing. We excluded the earlier test delays and nominal training cues. The models were frozen before rollout. Each training seed saw the same 384 cases per condition. The table keeps all assigned episodes, including \Uncontrollable{} clean starts across the three fitted RvS seeds where Mario died before the player received control.
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+ & \multicolumn{2}{c}{All 32 stages} & \multicolumn{2}{c}{Eight ambiguous stages}\\
+Player & Clean & Missed press & Clean & Missed press\\\midrule
+\rows confirmation.tex
+\bottomrule\end{tabular}\end{center}
+The three RvS seeds cleared \SoloSeed{} of 384 clean starts each. They went 36/36 on 26 stages, including 1-1. The largest shortfall was 1-2 (27/36), followed by 3-2 and 5-1 (30/36 each). Their clean runs contained \ConfirmTraces{} distinct post-release trajectories counted within stage and seed. More openings increase coverage of game timings but do not increase the number of independently trained agents.
+
+
+\clearpage
+\heading{6\quad Component ablation and input robustness}
+Removing outcome conditioning gave unconditioned cloning the same screens, histories and routes. It cleared zero of 465 familiar starts. The matched double-Q learner extracted nearly all the clean benefit from the same sparse rewards. The 31 differing outcomes all arose on one seed--stage trajectory.
+
+A missed button can move the next screen outside the successful histories. The original fallback searches every supported frame. We tested an alternative that tracks the last matched point on a demonstration. At an unseen screen it searches four positions behind to six ahead of the expected time, using pooled-frame error and a squared displacement penalty. The same rule was applied to double Q. A fresh test assigned 20 previously untested button indices per stage and seed across the interval from 12 to 180.
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+Player & Familiar & Earlier drop & Fresh drop & Three dropped & Excluded\\\midrule
+\rows alignment.tex
+\bottomrule\end{tabular}\end{center}
+On the fresh paired locations tracking rescued \AlignGain{} RvS failures and lost \AlignLoss{} previous successes. The three-button test forces NOOP on three decisions beginning at policy time 90 on 1-1 and 1-2. A late intervention can fall beyond an episode that already ended. All assignments remain in the denominators.
+
+\heading{7\quad Transfer to related and unrelated stages}
+A separate six-seed experiment used five harder source stages and two decisions per stage, a visual probe followed by one of twelve continuations. We replayed all options at seven source release times under two difficulty modes and four source input disturbances. Prefixes receive votes from flag-reaching trajectories. Successful continuations vote for the action at the observed branch. Offline Double DQN received the same options, observations, outcome rewards and sampling weights.
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Player & Sources & Repeated geometry & Missed press & Other 22 stages\\\midrule
+\rows transfer.tex
+\bottomrule\end{tabular}\end{center}
+The repeated-geometry result was \HeldGeometry{} for RvS and \HeldDDQN{} for same-data Double DQN. There are five paired geometries, six training seeds and eleven opening delays. These counts describe transfer to specific stages sharing training geometry. The evaluation roster had been examined in earlier experiments.
+
+\clearpage
+\heading{8\quad Continuous full-game verifier and corrective actions}\label{page:game}
+The five-stage checkpoint cleared four stages in the unmodified verifier from 1-1. The independently packaged 32-stage identification model reproduced 608/608 measured standalone episodes for seed 3601. Used alone in continuous play, that model cleared one stage for 18,350 points. Its standalone entrance specialist expects an episode reset before it chooses the next stage. We also tested a separate fully practiced agent, initialized with an existing E3B-derived route through all 32 stages. That route already completed the game reliably after synchronizing to a visible opening cue. This experiment asks whether outcome conditioning can preserve a finish after a missed press.
+
+Training recorded the clean screen and the alternative screen produced by omitting each non-idle input. The deployed actor can recognize a visible discrepancy from pixels. At 128 training locations we tested twelve responses, including continuing, changing button timing briefly or shifting subsequent controls. Each response received its realized full-game completion label. Among nine similar training events, RvS selects the response with the most weighted successful outcomes. With equal trials per response this gives the highest local empirical finish rate. A second controller maximizes stages reached.
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Player & Clean games & New omissions & Previous omissions & Mean stages, new\\\midrule
+\rows repair.tex
+\bottomrule\end{tabular}\end{center}
+The new 64 cases sampled two intervention locations in each of 32 equal-duration portions of the game. The detector signaled at a different time from the actual omission in \LateDetections{} fresh RvS cases. These locations had no labeled repair rollouts. Their hypothetical one-step omission images were available to the training-side detector. RvS gained \RepairGain{} full finishes and lost \RepairLoss{} against the shared base route on the new cases. The unchanged CPU verifier measured \textbf{\FullStages{} stages and \FullScore{} points}. That score includes the successful route inherited from full-game practice.
+
+\heading{9\quad Interpretation and contributions}
+Outcome conditioning selects successful individual Mario buttons from a mixture of successful routes and failed branches. The cloning ablation supports using future outcomes. The fitted double-Q result bounds how much improvement can be attributed specifically to the RvS objective. The new-map and interruption tests show how much extra work a player must do once it leaves a practiced trajectory.
+
+Codex implemented the adaptations, ran the experiments and prepared this report. Student names and individual human contributions still require team confirmation. The reproducibility guide accompanies the raw rollouts, model hashes and verifier records.
+
+\clearpage
+\heading{Source evidence and the runnable submission}
+\begin{center}\includegraphics[width=.92\linewidth]{probe.pdf}\end{center}
+The two panels show the grayscale inputs on 3-1 and 6-1 after the selected probe at the first release time of seed 3601. Before the probe, the complete input stacks were identical for these two stages. The newest frames differed at only 14 pixels afterwards. The third panel enlarges the actual differences. This is evidence of reliable identification on familiar maps with a fixed renderer. A change to the renderer or crop can remove those cues.
+
+\textbf{Single-file policy interface.} The practical submission recognizes the first 31 supported 1-1 opening timings and uses the fully practiced continuous-game player there. Other openings use the 32-stage RvS player from the prespecified first seed, 3601. Replaying this one packaged policy on the independent 32-stage grid gave \PackageClean{} clean flags and \PackageDrop{} interrupted flags. The original verifier reported \PackageStages{} stages and \PackageScore{} points for the submission and two stages and 38,650 points for the supplied DDQN. All 31 supported full-game openings completed. The distinct specialists in this checkpoint preserve the data-exposure distinction between the two experiments.
+
+\clearpage
+\heading{Learning a continuous route from stage arrivals}
+\input{sequence.tex}
+
+\textbf{Reproducibility.} The repository includes all three final training corpora, the DDQN starter, the RvS implementation, the registered timings, and the episode records behind the fresh comparisons. From the repository root, \texttt{make audit} checks the reported counts, \texttt{make fit} refits the first seed, and \texttt{make submission} runs the unchanged verifier. The supplied DDQN checkpoint has its own one-million-step training history.
+\end{document}

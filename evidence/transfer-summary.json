@@ -1,0 +1,143 @@
+{
+  "rvs": {
+    "source": {
+      "flags": 330,
+      "attempts": 330,
+      "by_seed": [
+        55,
+        55,
+        55,
+        55,
+        55,
+        55
+      ],
+      "stress_flags": 0,
+      "stress_assigned": 0,
+      "stress_delivered": 0
+    },
+    "related": {
+      "flags": 253,
+      "attempts": 330,
+      "by_seed": [
+        44,
+        33,
+        44,
+        44,
+        44,
+        44
+      ],
+      "stress_flags": 48,
+      "stress_assigned": 150,
+      "stress_delivered": 150
+    },
+    "other": {
+      "flags": 0,
+      "attempts": 1452,
+      "by_seed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stress_flags": 0,
+      "stress_assigned": 0,
+      "stress_delivered": 0
+    }
+  },
+  "ddqn": {
+    "source": {
+      "flags": 330,
+      "attempts": 330,
+      "by_seed": [
+        55,
+        55,
+        55,
+        55,
+        55,
+        55
+      ],
+      "stress_flags": 0,
+      "stress_assigned": 0,
+      "stress_delivered": 0
+    },
+    "related": {
+      "flags": 242,
+      "attempts": 330,
+      "by_seed": [
+        33,
+        33,
+        44,
+        44,
+        44,
+        44
+      ],
+      "stress_flags": 45,
+      "stress_assigned": 150,
+      "stress_delivered": 148
+    },
+    "other": {
+      "flags": 0,
+      "attempts": 1452,
+      "by_seed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stress_flags": 0,
+      "stress_assigned": 0,
+      "stress_delivered": 0
+    }
+  },
+  "bc": {
+    "source": {
+      "flags": 0,
+      "attempts": 330,
+      "by_seed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stress_flags": 0,
+      "stress_assigned": 0,
+      "stress_delivered": 0
+    },
+    "related": {
+      "flags": 231,
+      "attempts": 330,
+      "by_seed": [
+        33,
+        33,
+        44,
+        44,
+        44,
+        33
+      ],
+      "stress_flags": 35,
+      "stress_assigned": 150,
+      "stress_delivered": 149
+    },
+    "other": {
+      "flags": 0,
+      "attempts": 1452,
+      "by_seed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stress_flags": 0,
+      "stress_assigned": 0,
+      "stress_delivered": 0
+    }
+  }
+}

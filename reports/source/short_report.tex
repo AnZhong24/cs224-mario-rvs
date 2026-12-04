@@ -1,0 +1,31 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=.88in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,booktabs,microtype,xcolor,hyperref}
+\definecolor{ink}{HTML}{155E57}
+\hypersetup{colorlinks=true,urlcolor=ink,pdftitle={Mario RvS results in one page}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{.65em}
+\begin{document}
+{\small CS-224 \hfill 4 December 2026}\\
+{\LARGE\bfseries Mario reached the flag on 97.0\% of new starts}\\
+{\large Outcome-conditioned offline RL with active stage identification}
+
+The RvS player cleared \textbf{1,118/1,152} clean starts on all 32 practiced original stages. It beat double Q trained on the same observations and demonstrations in each of three training seeds. Across paired starts, RvS gained 76 flags and lost none. Failures fell from 110 to 34, a 69\% reduction. Emmons et al.'s RvS trains an action predictor conditional on a desired outcome. Our discrete adaptation requests a future flag and chooses one legal controller input at a time. \href{https://openreview.net/forum?id=S874XAIpkR-}{RvS, ICLR 2022.}
+
+\begin{center}
+\begin{tabular}{@{}lrr@{}}\toprule
+Frozen player & Clean opening & One missed button\\\midrule
+Supplied DDQN & 8/384 (2.1\%) & 7/384 (1.8\%)\\
+Double Q, same data and identification & 1,042/1,152 (90.5\%) & 279/1,152 (24.2\%)\\
+RvS, fixed initial stage choice & 1,004/1,152 (87.2\%) & 316/1,152 (27.4\%)\\
+\textbf{RvS with active identification} & \textbf{1,118/1,152 (97.0\%)} & \textbf{341/1,152 (29.6\%)}\\\bottomrule
+\end{tabular}
+\end{center}
+Each trained seed played the same 12 newly selected opening timings per stage. The supplied checkpoint played them once. RvS cleared 375, 374 and 369 of 384 starts. Native deaths during the externally imposed wait counted as failures. Timing cues can synchronize multiple openings. The 1,152 clean runs produced 553 distinct post-release action traces counted within stage and training seed.
+
+\textbf{Why the stage choice matters.} Eight stages can have identical opening pixels. A short prefix of 8--12 button decisions revealed which specialist to use. On the fresh starts for these eight stages, RvS cleared \textbf{288/288} after observing the probe and \textbf{174/288} when forced to keep its initial choice. The two controllers played the same probe and received the same continuation training data. The distinction depended on pixels near the right edge of the image.
+
+\textbf{What transferred.} A separate RvS experiment learned from five harder layouts and cleared 253/330 starts on five stages that reuse their geometry. The same-data Double DQN cleared 242/330. Both cleared 0/1,452 on 22 unrelated stages. The 97.0\% rate therefore describes new timings on practiced layouts.
+
+\textbf{Course verifier.} The single submission ZIP cleared \textbf{32 stages for 391,800 points} in the unchanged CPU verifier. The supplied DDQN cleared two for 38,650. An independent stage-local training experiment produced RvS option players reaching 27, 27 and 15 stages, versus 27, 0 and 1 for cloning with the same options. The selected player reached its 27-stage target on 31/31 synchronized openings and 2/10 single-button omissions. The standalone stage selector alone cleared one stage. The submitted checkpoint uses a previously demonstrated full-game route on supported 1-1 openings. It completed all 31 tested full-game openings along that route. The same ZIP, using the first roster seed, cleared 375/384 clean and 111/384 interrupted standalone starts.
+\end{document}

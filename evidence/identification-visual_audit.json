@@ -1,0 +1,1200 @@
+{
+  "records": [
+    {
+      "seed": 3601,
+      "group": 0,
+      "phase": 8,
+      "length": 9,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 1
+      }
+    },
+    {
+      "seed": 3601,
+      "group": 0,
+      "phase": 24,
+      "length": 9,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3601,
+      "group": 0,
+      "phase": 40,
+      "length": 9,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3601,
+      "group": 0,
+      "phase": 56,
+      "length": 9,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3601,
+      "group": 0,
+      "phase": 72,
+      "length": 11,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3601,
+      "group": 0,
+      "phase": 88,
+      "length": 12,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": null
+    },
+    {
+      "seed": 3601,
+      "group": 1,
+      "phase": 8,
+      "length": 9,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3601,
+      "group": 1,
+      "phase": 24,
+      "length": 8,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3601,
+      "group": 1,
+      "phase": 40,
+      "length": 9,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3601,
+      "group": 1,
+      "phase": 56,
+      "length": 9,
+      "classes": 3,
+      "start": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      }
+    },
+    {
+      "seed": 3601,
+      "group": 1,
+      "phase": 72,
+      "length": 8,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3601,
+      "group": 1,
+      "phase": 88,
+      "length": 9,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3601,
+      "group": 2,
+      "phase": 8,
+      "length": 12,
+      "classes": 2,
+      "start": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 1
+      },
+      "waiting": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      }
+    },
+    {
+      "seed": 3601,
+      "group": 2,
+      "phase": 24,
+      "length": 9,
+      "classes": 2,
+      "start": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 1
+      },
+      "waiting": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      }
+    },
+    {
+      "seed": 3601,
+      "group": 2,
+      "phase": 40,
+      "length": 9,
+      "classes": 2,
+      "start": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 1
+      },
+      "waiting": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      }
+    },
+    {
+      "seed": 3601,
+      "group": 2,
+      "phase": 56,
+      "length": 9,
+      "classes": 2,
+      "start": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 1
+      },
+      "waiting": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      }
+    },
+    {
+      "seed": 3601,
+      "group": 2,
+      "phase": 72,
+      "length": 10,
+      "classes": 2,
+      "start": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 1
+      },
+      "waiting": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      }
+    },
+    {
+      "seed": 3601,
+      "group": 2,
+      "phase": 88,
+      "length": 9,
+      "classes": 2,
+      "start": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 1
+      },
+      "waiting": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      }
+    },
+    {
+      "seed": 3602,
+      "group": 0,
+      "phase": 8,
+      "length": 11,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3602,
+      "group": 0,
+      "phase": 24,
+      "length": 9,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3602,
+      "group": 0,
+      "phase": 40,
+      "length": 9,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3602,
+      "group": 0,
+      "phase": 56,
+      "length": 9,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3602,
+      "group": 0,
+      "phase": 72,
+      "length": 9,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3602,
+      "group": 0,
+      "phase": 88,
+      "length": 11,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": null
+    },
+    {
+      "seed": 3602,
+      "group": 1,
+      "phase": 8,
+      "length": 8,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3602,
+      "group": 1,
+      "phase": 24,
+      "length": 10,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3602,
+      "group": 1,
+      "phase": 40,
+      "length": 8,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3602,
+      "group": 1,
+      "phase": 56,
+      "length": 9,
+      "classes": 3,
+      "start": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      }
+    },
+    {
+      "seed": 3602,
+      "group": 1,
+      "phase": 72,
+      "length": 9,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3602,
+      "group": 1,
+      "phase": 88,
+      "length": 8,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3602,
+      "group": 2,
+      "phase": 8,
+      "length": 9,
+      "classes": 2,
+      "start": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 1
+      },
+      "waiting": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      }
+    },
+    {
+      "seed": 3602,
+      "group": 2,
+      "phase": 24,
+      "length": 8,
+      "classes": 2,
+      "start": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 1
+      },
+      "waiting": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      }
+    },
+    {
+      "seed": 3602,
+      "group": 2,
+      "phase": 40,
+      "length": 9,
+      "classes": 2,
+      "start": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 1
+      },
+      "waiting": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      }
+    },
+    {
+      "seed": 3602,
+      "group": 2,
+      "phase": 56,
+      "length": 8,
+      "classes": 2,
+      "start": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 1
+      },
+      "waiting": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      }
+    },
+    {
+      "seed": 3602,
+      "group": 2,
+      "phase": 72,
+      "length": 8,
+      "classes": 2,
+      "start": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 1
+      },
+      "waiting": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      }
+    },
+    {
+      "seed": 3602,
+      "group": 2,
+      "phase": 88,
+      "length": 9,
+      "classes": 2,
+      "start": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 1
+      },
+      "waiting": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      }
+    },
+    {
+      "seed": 3603,
+      "group": 0,
+      "phase": 8,
+      "length": 11,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3603,
+      "group": 0,
+      "phase": 24,
+      "length": 9,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3603,
+      "group": 0,
+      "phase": 40,
+      "length": 12,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3603,
+      "group": 0,
+      "phase": 56,
+      "length": 9,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3603,
+      "group": 0,
+      "phase": 72,
+      "length": 12,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3603,
+      "group": 0,
+      "phase": 88,
+      "length": 11,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": null
+    },
+    {
+      "seed": 3603,
+      "group": 1,
+      "phase": 8,
+      "length": 9,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3603,
+      "group": 1,
+      "phase": 24,
+      "length": 9,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3603,
+      "group": 1,
+      "phase": 40,
+      "length": 10,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3603,
+      "group": 1,
+      "phase": 56,
+      "length": 10,
+      "classes": 3,
+      "start": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 1
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 1
+      }
+    },
+    {
+      "seed": 3603,
+      "group": 1,
+      "phase": 72,
+      "length": 8,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3603,
+      "group": 1,
+      "phase": 88,
+      "length": 8,
+      "classes": 3,
+      "start": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      },
+      "moving": {
+        "whole": 3,
+        "playfield": 3,
+        "center": 2
+      },
+      "waiting": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 2
+      }
+    },
+    {
+      "seed": 3603,
+      "group": 2,
+      "phase": 8,
+      "length": 9,
+      "classes": 2,
+      "start": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 1
+      },
+      "waiting": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      }
+    },
+    {
+      "seed": 3603,
+      "group": 2,
+      "phase": 24,
+      "length": 8,
+      "classes": 2,
+      "start": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 1
+      },
+      "waiting": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      }
+    },
+    {
+      "seed": 3603,
+      "group": 2,
+      "phase": 40,
+      "length": 9,
+      "classes": 2,
+      "start": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 1
+      },
+      "waiting": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      }
+    },
+    {
+      "seed": 3603,
+      "group": 2,
+      "phase": 56,
+      "length": 8,
+      "classes": 2,
+      "start": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 1
+      },
+      "waiting": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      }
+    },
+    {
+      "seed": 3603,
+      "group": 2,
+      "phase": 72,
+      "length": 8,
+      "classes": 2,
+      "start": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 1
+      },
+      "waiting": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      }
+    },
+    {
+      "seed": 3603,
+      "group": 2,
+      "phase": 88,
+      "length": 8,
+      "classes": 2,
+      "start": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      },
+      "moving": {
+        "whole": 2,
+        "playfield": 2,
+        "center": 1
+      },
+      "waiting": {
+        "whole": 1,
+        "playfield": 1,
+        "center": 1
+      }
+    }
+  ],
+  "summary": {
+    "start": {
+      "whole": 0,
+      "playfield": 0,
+      "center": 0
+    },
+    "moving": {
+      "whole": 54,
+      "playfield": 54,
+      "center": 0
+    },
+    "waiting": {
+      "whole": 0,
+      "playfield": 0,
+      "center": 0
+    }
+  },
+  "tests": 54,
+  "terminal_during_wait": 3,
+  "example_differing_pixels": 14
+}

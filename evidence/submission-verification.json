@@ -1,0 +1,266 @@
+{
+  "standalone": {
+    "clean": {
+      "flags": 375,
+      "attempts": 384,
+      "used_full": 4
+    },
+    "missed": {
+      "flags": 111,
+      "attempts": 384,
+      "used_full": 4
+    }
+  },
+  "full_games": [
+    {
+      "delay": 0,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 1,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 2,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 3,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 4,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 5,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 6,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 7,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 8,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 9,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 10,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 11,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 12,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 13,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 14,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 15,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 16,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 17,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 18,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 19,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 20,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 21,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 22,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 23,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 24,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 25,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 26,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 27,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 28,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 29,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    },
+    {
+      "delay": 30,
+      "finish": 1,
+      "stages": 32,
+      "score": 391800,
+      "steps": 13016,
+      "used_full": true
+    }
+  ],
+  "course_verifier": "STAGES CLEARED: 32\nGAME SCORE: 391800",
+  "archive": "67573aa931e5a8b727fd74ae3d2fa97cc91bd8586ed14cfb10e1c80bba9a8afc"
+}
